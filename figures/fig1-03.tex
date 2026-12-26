@@ -1,0 +1,33 @@
+% scan page 23
+\begin{tikzpicture}[scan]
+  % (a) piston in a heat bath
+  \fill[Wall] (123,208) rectangle (473,434);
+  \fill[white] (157,243) rectangle (474,397.5);
+  \draw[line width=.9pt] (473,243) -- (157,243) -- (157,397.5) -- (473,397.5);
+  \fill (328,243) rectangle (360.5,397.5);
+  \fill (360.5,312) rectangle (469,330);
+  \draw[pointer] (230,181) -- (216,241.5);
+  \draw[pointer] (501.5,291) -- (471,322.5);
+  \draw[pointer] (125,466) -- (154.5,436);
+  \draw[pointer] (325,484) .. controls (321.2,461) and (244.4,472.5) .. (244.4,415)
+    .. controls (244.4,396) and (244.1,378.4) .. (233.5,361.5);
+  \node[lab] at (272,168) {diathermal wall};
+  \node[lab,anchor=west] at (506,286) {piston};
+  \node[lab] at (118,481) {heat bath};
+  \node[lab] at (337,499) {gas};
+  \node[lab] at (295,568) {(a)};
+  % (b) P-V diagram
+  \draw[axis] (637,432) -- (637,176);
+  \draw[axis] (637,432) -- (904,432);
+  \draw[curve] (698.3,223.9) .. controls (706.1,312) and (759.5,393.4) .. (852.5,401.7);
+  \path[postaction={decorate},decoration={markings,
+    mark=between positions .031 and .985 step .0308 with {\draw[line width=.7pt] (0,-2.4pt) -- (0,2.4pt);}}]
+    (698.3,223.9) .. controls (706.1,312) and (759.5,393.4) .. (852.5,401.7);
+  \node[dot] at (698.3,223.9) {};
+  \node[dot] at (852.5,401.7) {};
+  \node[lab] at (640,153) {$P$};
+  \node[lab] at (919,433) {$V$};
+  \node[lab] at (699,200) {$(P_f,V_f)$};
+  \node[lab,anchor=west] at (867,403) {$(P_i,V_i)$};
+  \node[lab] at (766,568) {(b)};
+\end{tikzpicture}

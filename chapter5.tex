@@ -1,0 +1,450 @@
+% Source PDF 81
+\chapter{Consequences of the First Law}\label{ch:5}
+\origpage{67}%
+\begin{opening}
+\opensec{5.1}{The Gay-Lussac--Joule Experiment}
+\opensec{5.2}{The Joule--Thomson Experiment}
+\opensec{5.3}{Heat Engines and the Carnot Cycle}
+\end{opening}
+% Source PDF 82
+\origpage{68}%
+% Source PDF 83
+\origpage{69}%
+\sect{The Gay-Lussac--Joule Experiment}{THE GAY-LUSSAC--JOULE EXPERIMENT}
+
+We have postulated that in general $u = u(T, v)$. The first efforts undertaken to measure the dependence of the internal energy of a gas on its volume were made by Gay-Lussac and later by Joule in the middle of the nineteenth century. The results of the experiments showed that the internal energy is a function of $T$ only and \emph{does not} depend on the volume $v$. This, like many other properties of gases, is only approximately true for real gases and is assumed to hold exactly for ideal gases.
+
+Before describing the experiments, we consider the following arguments. Using the cyclical and reciprocal relations for partial derivatives given in Appendix~A, we can write
+\begin{equation}
+  \pdc{T}{v}{u} = -\frac{\displaystyle\pdc{u}{v}{T}}{\displaystyle\pdc{u}{T}{v}}. \eqn{5.1}
+\end{equation}
+For a reversible process, we have (Equation~\er{4.9})
+\[
+  c_v = \pdc{u}{T}{v}.
+\]
+Thus Equation~\er{5.1} gives
+\begin{equation}
+  \pdc{u}{v}{T} = -c_v\pdc{T}{v}{u}. \eqn{5.2}
+\end{equation}
+Equation~\er{5.2} implies that if we can measure the change in temperature of a gas as the volume increases while the internal energy is held constant, we can
+% Source PDF 84
+\origpage{70}%
+determine the dependence of the internal energy on the volume. The question is: how can we keep $u$ constant during the expansion? Since
+\[
+  du = \dbar q - \dbar w,
+\]
+evidently we want an adiabatic process in which no work is done.
+
+The principle used by Joule is shown schematically in Figure~\fr{5.1}. A sample of the gas under investigation is enclosed in one portion of a thermally insulated vessel, separated by a diaphragm from an initially evacuated chamber. The temperature of the gas is measured with a thermometer. When the diaphragm is ruptured, the gas undergoes a \emph{free expansion}. Here $v_0$ is the initial specific volume of the gas, $v_1$ the final specific volume; $T_0$ and $T_1$ are the initial and final temperatures, respectively. In the expansion no work is done and the internal energy is unchanged since no energy is lost or gained.\fn{Although no external work is done, $P\,dv$ is finite. However, the rupture of the diaphragm results in a rapid expansion during which the gas is so highly nonuniform that we cannot assign a distinct value to the pressure. See Section~\sr{7.7} for a further discussion of free expansion.} The final temperature, which can be measured, is
+\[
+  T_1 = T_0 + \int_{v_0}^{v_1}\pdc{T}{v}{u}dv,
+\]
+from basic mathematics. The subscript on the derivative is appropriate since the internal energy is held constant. The integrand is known as $\eta$, the Joule coefficient.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-01}
+\figcaption{5.1}{Setup for the Joule experiment prior to rupture of the diaphragm.}
+\end{figure}
+
+Joule was unable to measure any temperature change for air. Subsequent experiments using various gases indicate that the temperature decreases by at most a very small amount. Summarizing these results,
+\[
+  |\eta| = \left|\pdc{T}{v}{u}\right| < 0.001\unit{K\ kilomole\ m^{-3}}.
+\]
+% Source PDF 85
+\origpage{71}%
+It can be shown (Problem~\probr{5-3}) that for a van der Waals gas,
+\[
+  \eta = -\frac{a}{v^2c_v}.
+\]
+Since the constant $a$ is zero for an ideal gas, we conclude that $\eta$ is exactly zero in that case:
+\begin{equation}
+  \eta = \pdc{u}{v}{u} = 0 \quad\text{and}\quad u = (T) \eqn{5.3}
+\end{equation}
+for an ideal gas.\ednote{Equation~\er{5.3} is as printed; read $\eta = \spdc{T}{v}{u} = 0$ and $u = u(T)$.}
+
+This very important experimental result can be proved theoretically. Consider Equation~\er{4.8}, which is valid for any reversible process. If we divide the equation by the temperature $T$, we obtain
+\begin{equation}
+  \frac{\dbar q}{T} = \frac{1}{T}\pdc{u}{T}{v}dT + \frac{1}{T}\left[\pdc{u}{v}{T} + P\right]dv. \eqn{5.4}
+\end{equation}
+In Appendix~A we note that an inexact differential can be made exact if an integrating factor can be found. We shall see that the integrating factor $1/T$ makes the left-hand side of Equation~\er{5.4} an exact differential, a function of the state variables $T$ and $v$.\fn{This fact is intimately associated with the introduction of the concept of entropy, as will be shown in Chapter~\chr{6}.} If $dz = M\,dx + N\,dy$, then the condition that $dz$ be exact is
+\[
+  \pd{M}{y} = \pd{N}{x}.
+\]
+In this case, the condition is
+\[
+  \pd{}{v}\left(\frac{1}{T}\pd{u}{T}\right) = \pd{}{T}\left[\frac{1}{T}\left(\pd{u}{v} + P\right)\right],
+\]
+where the subscripts on the partial derivatives have been omitted for convenience. Carrying out the differentiation, we have
+\[
+  \frac{1}{T}\frac{\partial^2 u}{\partial v\,\partial T} = -\frac{1}{T^2}\left(\pd{u}{v} + P\right) + \frac{1}{T}\frac{\partial^2 u}{\partial T\,\partial v} + \frac{1}{T}\pd{P}{T},
+\]
+or
+\begin{equation}
+  \pdc{u}{v}{T} = T\pdc{P}{T}{v} - P. \eqn{5.5}
+\end{equation}
+% Source PDF 86
+\origpage{72}%
+For an ideal gas,
+\[
+  P = \frac{RT}{v},
+\]
+so that
+\begin{align}
+  \pdc{u}{v}{T} &= T\left[\pd{}{T}\left(\frac{RT}{v}\right)\right]_v - P \notag\\
+  &= \frac{RT}{v} - P = 0. \eqn{5.6}
+\end{align}
+This proves that $u$ does not depend on $v$. The proof depends on the validity of the assumption that $\dbar q/T$ is an exact differential and the applicability of the analysis to an irreversible process. These matters will be discussed in Chapter~\chr{6}.
+
+\sect{The Joule--Thomson Experiment}{THE JOULE--THOMSON EXPERIMENT}
+
+The Joule--Thomson experiment, also known as the Joule--Kelvin experiment,\fn{William Thomson became Lord Kelvin at the end of the nineteenth century.} gets the same result as the Joule experiment in a different way. It is important because the temperature drop in Joule's experiment is difficult to measure.
+
+The experiment involves a \emph{throttling process}, performed by forcing gas through a porous plug to a region of lower pressure in an insulated cylinder (Figure~\fr{5.2}). A continuous throttling process can be performed by a pump that maintains a constant high pressure on one side of a porous wall and a constant low pressure on the other side. The objective is to measure the temperature difference $T_2 - T_1$. Since the process takes place in an insulated cylinder, $\dbar q = 0$ and $u_2 - u_1 + w = 0$. The specific work done in forcing the gas through the plug is
+\[
+  w_1 = \int_{v_1}^{0} P_1\,dv = -P_1v_1,
+\]
+while the work done by the gas in the expansion is
+\[
+  w_2 = \int_{0}^{v_2} P_2\,dv = P_2v_2.
+\]
+The total work is therefore
+\begin{equation}
+  w = w_1 + w_2 = P_2v_2 - P_1v_1 = u_1 - u_2. \eqn{5.7}
+\end{equation}
+% Source PDF 87
+\origpage{73}%
+It follows that
+\[
+  u_1 + P_1v_1 = u_2 + P_2v_2,
+\]
+or
+\begin{equation}
+  h_1 = h_2. \eqn{5.8}
+\end{equation}
+Thus a throttling process occurs at constant enthalpy.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-02}
+\figcaption{5.2}{Principle of the Joule--Thomson porous plug experiment. Here (a) corresponds to the initial state and (b) to the final state, with the piston in the fully advanced position.}
+\end{figure}
+
+In the Joule--Thomson experiment, the pressure and temperature of the gas before passing through the plug are kept constant and the pressure on the other side is varied while the corresponding temperature is measured. The results give a locus of points on a $T$-$P$ diagram representing the isenthalpic state of the gas (Figure~\fr{5.3}). The numerical value of the slope of the curve at any point is called the Joule--Thomson coefficient $\mu$, where
+\begin{equation}
+  \mu \equiv \pdc{T}{P}{h}. \eqn{5.9}
+\end{equation}
+The gas is cooling when $\mu$ is positive and heating when $\mu$ is negative. The point where $\mu = 0$ is called the inversion point.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-03}
+\figcaption{5.3}{A curve of constant enthalpy for the throttling process.}
+\end{figure}
+
+The experimental result is that for most gases over a reasonably wide range of temperatures and pressures, the $T$-$P$ curve is approximately flat and
+% Source PDF 88
+\origpage{74}%
+$\mu \approx 0$. It can be shown in a manner completely parallel to the analysis of the Joule experiment that
+\[
+  \pdc{h}{P}{T} = -c_P\pdc{T}{P}{h}.
+\]
+Thus, for an ideal gas,
+\begin{equation}
+  \pdc{h}{P}{T} = 0 \quad\text{and}\quad h = h(T). \eqn{5.10}
+\end{equation}
+The results of the two experiments are equivalent; that is,
+\[
+  \pdc{u}{v}{T} = \pdc{h}{P}{T} = 0.
+\]
+Again, the result can be proved theoretically.
+
+\sect{Heat Engines and the Carnot Cycle}{HEAT ENGINES AND THE CARNOT CYCLE}
+
+The heat engine is a highly useful concept in thermodynamics and reminds one of the subject's origins. A heat engine is a system that receives an input of heat at a high temperature, does mechanical work, and gives off heat at a lower temperature.
+
+Before discussing a practical heat engine, we consider two extreme cases. In Figure~\fr{5.4}(a), work is done \emph{on} the system and is converted to heat. The heat in turn is used to raise the internal energy of a heat reservoir. In this case, the heat out (of the system M) is equal to the work applied because the state of the system is unaltered. Examples are stirring heat or the heat generated by the flow of current through a resistor.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-04}
+\figcaption{5.4}{The concept of a heat engine. In (a), work is done on the system and is converted to heat. In (b), heat is extracted from a reservoir and is converted to mechanical work. This configuration is not possible.}
+\end{figure}
+
+% Source PDF 89
+\origpage{75}%
+Case (b) is the reverse of case (a). Heat is extracted from a reservoir and is converted to mechanical work by the machine. The question is: can the work done by the system be equal to the heat in? Can the conversion be 100 percent efficient? The answer is \emph{no}. The second law of thermodynamics states \emph{unequivocally} that it is impossible to construct a perfect heat engine. (This is sometimes referred to as the Kelvin statement of the second law, which will be discussed in the next chapter.)
+
+Thus case (b) must be modified as shown in Figure~\fr{5.5}. Heat is absorbed from the higher temperature reservoir, work is done, and heat is given up by the engine to a lower temperature reservoir. The engine works in a cycle, so that the state of the system is the same at the end of the cycle as at the beginning.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-05}
+\figcaption{5.5}{Modification of Figure~\protect\fr{5.4}b to include a cold temperature reservoir.}
+\end{figure}
+
+% Source PDF 90
+\origpage{76}%
+The efficiency of the engine $\eta$ is equal to the work done by the system (the machine or working substance) divided by the heat absorbed $Q_2$:\fn{The efficiency $\eta$ is not to be mistaken for the Joule coefficient $\eta$.}
+\begin{equation}
+  \eta = \frac{W}{Q_2} = \frac{|W|}{|Q_2|} = \frac{\text{output}}{\text{input}}. \eqn{5.11}
+\end{equation}
+In other words, the efficiency is the ratio of ``what you get'' to ``what you pay.'' Applying the first law to the system, we have
+\[
+  \Delta U = Q_1 + Q_2 - W = |Q_2| - |Q_1| - |W|.
+\]
+In writing this, we are mindful of our sign convention in which the heat flow \emph{into} the system and the work done \emph{by} the system are positive quantities, whereas heat flow \emph{out} of the system and work done \emph{on} the system are inherently negative. We assume that the engine operates in a cycle. Since the state of the system is unaltered in a cyclical process, there is no change in its internal energy (recall that $U$ is a state variable and $\Delta U = 0$ in a cycle). The first law becomes\fn{Some texts write $W = Q_2 - Q_1$, meaning $W = |Q_2| - |Q_1|$. The omission of the absolute value signs often leads to confusion.}
+\begin{equation}
+  W = Q_1 + Q_2, \quad\text{or}\quad |W| = |Q_2| - |Q_1|. \eqn{5.12}
+\end{equation}
+Substituting this in Equation~\er{5.11}, we obtain
+\begin{equation}
+  \eta = \frac{Q_1 + Q_2}{Q_2} = 1 + \frac{Q_1}{Q_2} = 1 - \frac{|Q_1|}{|Q_2|}. \eqn{5.13}
+\end{equation}
+
+We now consider by far the most important case of an engine operating in a cycle---namely, the Carnot engine. We assume a four-step reversible process in which the ``working substance'' is an ideal gas. The four steps are an isothermal expansion ($a$ to $b$ in a $P$-$V$ diagram), an adiabatic expansion ($b$ to $c$), an isothermal compression ($c$ to $d$), and an adiabatic compression ($d$ to $a$), returning the gas to its original state (Figures~\fr{5.6} and~\fr{5.7}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-06}
+\figcaption{5.6}{The four steps of a Carnot cycle.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-07}
+\figcaption{5.7}{$P$-$V$ diagram for a Carnot cycle. The slopes of the isotherms and adiabats are exaggerated.}
+\end{figure}
+
+Referring to Table~\tr{5.1}, we see that the total work done in the cycle is
+\[
+  W = W_2 + W' + W_1 + W'' = \oint P\,dV.
+\]
+Note that $\oint P\,dV \ne 0$; the work must be greater than zero if the engine is to be useful. We should remind ourselves that because $P$ and $V$ are state variables, $\oint dP = 0$ and $\oint dV = 0$, but this does not imply that $\oint P\,dV = 0$.
+
+\begin{table}[htbp]\centering
+\tabcaption{5.1}{Heat transfer and work for the four steps of a Carnot cycle.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llcl@{}}
+\toprule
+ & \multicolumn{1}{c}{Process} & Heat & \multicolumn{1}{c}{Work}\\
+\midrule
+$a \to b$ & Isothermal expansion   & $Q_2 > 0$ (in)  & $W_2 > 0$ (done by system)\\
+$b \to c$ & Adiabatic expansion    & $0$             & $W' > 0$ (done by system)\\
+$c \to d$ & Isothermal compression & $Q_1 < 0$ (out) & $W_1 < 0$ (done on system)\\
+$d \to a$ & Adiabatic compression  & $0$             & $W'' < 0$ (done on system)\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+% Source PDF 91
+\origpage{77}%
+% Source PDF 92
+\origpage{78}%
+We can write the first law
+\begin{equation}
+  dU = \dbar Q - \dbar W. \eqn{5.14}
+\end{equation}
+On the isotherms, for an ideal gas $dU = 0$ since $U$ depends on the temperature alone. Thus $\dbar Q = \dbar W$. Here $Q_2 = W_2$ and $Q_1 = W_1$. Hence
+\begin{align}
+  Q_2 = W_2 &= nRT_2\ln\left(\frac{V_b}{V_a}\right), & &(> 0 \text{ since } V_b > V_a); \eqn{5.15}\\[.6ex]
+  Q_1 = W_1 &= nRT_1\ln\left(\frac{V_d}{V_c}\right), & &(< 0 \text{ since } V_d < V_c). \eqn{5.16}
+\end{align}
+Now $b$ and $c$ are on the same adiabat $PV^{\gamma} = \text{constant}$. Since $P = nRT/V$, we have
+\[
+  \frac{nRT}{V}V^{\gamma} = nRTV^{\gamma-1},
+\]
+so that $TV^{\gamma-1} = \text{constant}$ and
+\begin{equation}
+  T_2V_b{}^{\gamma-1} = T_1V_c{}^{\gamma-1}. \eqn{5.17}
+\end{equation}
+Similarly, $a$ and $d$ lie on the same adiabat, so
+\begin{equation}
+  T_2V_a{}^{\gamma-1} = T_1V_d{}^{\gamma-1}. \eqn{5.18}
+\end{equation}
+If we divide Equation~\er{5.17} by Equation~\er{5.18} and take the $1/(\gamma - 1)$th root, we obtain
+\begin{equation}
+  \left(\frac{V_b}{V_a}\right) = \left(\frac{V_c}{V_d}\right). \eqn{5.19}
+\end{equation}
+Combining Equations~\er{5.15}, \er{5.16}, and \er{5.19}, we obtain
+\begin{equation}
+  \frac{Q_1}{Q_2} = -\frac{T_1}{T_2}. \eqn{5.20}
+\end{equation}
+Using this expression in Equation~\er{5.13} gives
+\begin{equation}
+  \eta = 1 - \frac{T_1}{T_2}, \eqn{5.21}
+\end{equation}
+for an ideal gas. Since $T_1 < T_2$, it follows that $\eta < 1$.
+
+% Source PDF 93
+\origpage{79}%
+The work performed during the adiabatic steps of the cycle can be calculated using Equation~\er{4.35}. However, we note that the use of Equations \er{5.11}, \er{5.15}, and \er{5.21} yields $W$, the total work done, which is the quantity of greatest interest. It can be easily shown that this is just the area enveloped by the curves in the $P$-$V$ diagram delimiting the cyclical process.
+
+It is important to emphasize that a Carnot engine operates between only two reservoirs and that it is reversible. Also, if a working substance other than an ideal gas is used, the shape of the curves in the $P$-$V$ diagram will, of course, be different. Carnot theorized that the efficiency given by Equation~\er{5.21} is the maximum efficiency for any engine that one might design. We note that the efficiency would be 100 percent if we were able to obtain a low temperature reservoir at absolute zero. However, this is forbidden by the third law.
+
+A Carnot refrigerator is a Carnot engine in reverse (Figure~\fr{5.8}). Work is done on the engine with the result that heat is removed from a low temperature reservoir (the interior of the refrigerator) and delivered to a high temperature reservoir (the surrounding room). In this case we define a coefficient of performance $c$ as the ratio of the heat $Q_1$ extracted from the low temperature reservoir to the work done on the system---again, ``what you get'' divided by ``what you pay.'' Because $Q_1$ is positive (heat flow \emph{into} the system) and $W$ is negative (work done \emph{on} the system), we introduce a minus sign in order to make the coefficient of performance a positive quantity:
+\begin{equation}
+  c \equiv -\frac{Q_1}{W} = \frac{|Q_1|}{|W|} = \frac{|Q_1|}{|Q_2| - |Q_1|} = \frac{T_1}{T_2 - T_1}. \eqn{5.22}
+\end{equation}
+The last step follows from Equation~\er{5.20}, which applies to the Carnot refrigerator as well as to the Carnot engine. Since $T_1 < T_2$, the coefficient of performance of a refrigerator, unlike the thermal efficiency of a heat engine, can be made much larger than unity.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-08}
+\figcaption{5.8}{The concept of a Carnot refrigerator.}
+\end{figure}
+
+% Source PDF 94
+\origpage{80}%
+A schematic diagram of a typical refrigerator is shown in Figure~\fr{5.9}. The refrigerant is a substance chosen to be a saturated liquid at the pressure and temperature of the condenser. The liquid undergoes a throttling process in which it is cooled and is partially vaporized. The vaporization is completed in the evaporator; the heat of vaporization is heat absorbed by the refrigerant from the low temperature reservoir (the interior refrigerator space). The low pressure vapor is then adiabatically compressed and isobarically cooled until it becomes a liquid once again.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-09}
+\figcaption{5.9}{Schematic diagram of a typical refrigerator.}
+\end{figure}
+
+Refrigerators are designed to extract as much heat as possible from a cold reservoir with small expenditure of work. The coefficient of performance of a household refrigerator is in the range 5 to 10.
+
+\problems
+
+\begin{problem}{5-1}
+The Gay-Lussac--Joule experiments demonstrated that
+\[
+  \pdc{u}{v}{T} = 0
+\]
+for an ideal gas. Show that this result implies that
+\[
+  \pdc{h}{P}{T} = 0.
+\]
+(Hint: Write the differential $dh$ and assume that $h = h(P, T)$ and $u = u(v, T)$.)
+\end{problem}
+% Source PDF 95
+\origpage{81}%
+\begin{problem}{5-2}
+Assume that the specific internal energy of an ideal gas is given by
+\[
+  u = u_0 + c_v(T - T_0), \quad u_0 = \text{constant}.
+\]
+\begin{parts}
+\item Show that the Joule coefficient $\eta$ is zero.
+\item Show that the Joule--Thomson coefficient $\mu$ is zero.
+\end{parts}
+\end{problem}
+\begin{problem}{5-3}
+The specific internal energy of a van der Waals gas is given by
+\[
+  u = u_0 + c_vT - \frac{a}{v}, \quad u_0, a \text{ constants}.
+\]
+\begin{parts}[itemsep=.8ex]
+\item Find an expression for $\eta$. Show that $\eta = 0$ if $a = 0$.
+\item Find an expression for the specific enthalpy $h$ as a function of $v$ and $T$.
+\item Show that $\mu = \dfrac{\kappa}{c_P}\dfrac{RTv}{(v - b)} - \dfrac{v}{c_P}$.
+\item Calculate the isothermal compressibility $\kappa$ for the van der Waals gas.
+\item Show that if $a = b = 0$, $\kappa = \dfrac{v}{RT}$, and $\mu = 0$.
+\end{parts}
+\end{problem}
+\Needspace{9\baselineskip}
+\begin{problem}{5-4}
+Show that
+\begin{parts}[itemsep=1ex]
+\item $\displaystyle\pdc{h}{T}{v} = c_P\left(1 - \frac{\beta\mu}{\kappa}\right)$.
+\item $\displaystyle\pdc{h}{v}{T} = \frac{\mu c_P}{v\kappa}$.
+\item $\displaystyle\pdc{T}{v}{h} = \frac{\mu}{v(\mu\beta - \kappa)}$.
+\end{parts}
+\end{problem}
+\begin{problem}{5-5}
+\emph{Carefully} sketch a Carnot cycle for an ideal gas on
+\begin{parts}
+\item a $u$-$v$ diagram;
+\item a $u$-$T$ diagram;
+\item a $u$-$h$ diagram;
+\item a $P$-$T$ diagram.
+\end{parts}
+\end{problem}
+\begin{problem}{5-6}
+A Carnot engine is operated between two heat reservoirs at temperatures of 400~K to 300~K.
+\begin{parts}
+\item If the engine receives 1200 kilocalories from the reservoir at 400~K in each cycle, how much heat does it reject to the reservoir at 300~K?
+\item If the engine is operated as a refrigerator (i.e., in reverse) and receives 1200 kilocalories from the reservoir at 300~K, how much heat does it deliver to the reservoir at 400~K?
+\item How much work is done by the engine in each case?
+\item What is the efficiency of the engine in (a) and the coefficient of performance in (b)?
+\end{parts}
+\end{problem}
+\begin{problem}{5-7}
+Fifty kg of water at 0\degC{} must be frozen into ice in a refrigerator. The room temperature is 20\degC. The latent heat of fusion of water is $3.33 \times 10^5\unit{J\,kg^{-1}}$. What is the minimum power required if the freezing is to take place in one hour?
+\end{problem}
+\begin{problem}{5-8}
+Which gives the greater increase in the efficiency of a Carnot engine: increasing the temperature of the hot reservoir or lowering the temperature of the cold reservoir by the same amount?
+\end{problem}
+% Source PDF 96
+\origpage{82}%
+\begin{problem}{5-9}
+An ideal monatomic gas is the working substance of a Carnot engine. During the isothermal expansion the volume doubles. The ratio of the final volume to the initial volume in the adiabatic expansion is 5.7. The work output of the engine is $9 \times 10^5\unit{J}$ in each cycle. Compute the temperature of the reservoirs between which the engine operates. (Assume $n = 1$ kilomole).
+\end{problem}
+\begin{problem}{5-10}
+A heat engine having two kilomoles of an ideal monatomic gas as the working substance undergoes a reversible cycle of operations made up of the four steps shown in Figure~\fr{5.10}.\ednote{Corner 1 is not numbered in the printed figure; it is the lower end of the isochore on the left.} Here $(T_1, V_1) = (300\unit{K}, 2\unit{m^3})$, $(T_2, V_2) = (400\unit{K}, 2\unit{m^3})$, $(T_3, V_3) = (400\unit{K}, 10\unit{m^3})$, $(T_4, V_4) = (300\unit{K}, 10\unit{m^3})$. Find:
+\begin{parts}
+\item the heat flow in each step;
+\item the work done by the gas in the cycle;
+\item the thermal efficiency of the engine.
+\end{parts}
+\end{problem}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-10}
+\figcaption{5.10}{$P$-$V$ diagram for a four-step cycle.}
+\end{figure}
+
+\begin{problem}{5-11}
+During some integral number of cycles, a reversible engine works between \emph{three} heat reservoirs. It absorbs $Q_1$ joules of heat from a reservoir at $T_1$, also absorbs $Q_2$ joules of heat from a reservoir at $T_2$, delivers $Q_3$ joules of heat to a reservoir at $T_3$, and performs $W$ joules of mechanical work. If $T_1 = 400\unit{K}$, $T_2 = 200\unit{K}$, $T_3 = 300\unit{K}$, $Q_1 = 1200\unit{J}$, and $W = 200\unit{J}$, find $Q_2$ and $Q_3$.
+\end{problem}
+\begin{problem}{5-12}
+A student claims to have constructed a prototype cyclical engine that operates between two reservoirs at temperatures of 500~K and 350~K, respectively. In each cycle the engine extracts 6000~J of heat from the high temperature reservoir, rejects 3900~J of heat to the low temperature reservoir and performs 2100~J of work on the surroundings. Would you be prepared to give financial support to the development of the engine?
+\end{problem}
+\begin{problem}{5-13}
+A heat pump is a device that can be used in winter to warm a house by refrigerating the ground, the outdoor air, or the water in the mains. A Carnot engine, operating in reverse as a heat pump, extracts heat $Q_1$ from a cold reservoir at temperature $T_1$ and delivers heat $Q_2$ to a reservoir at a higher temperature $T_2$ in each cycle.
+\begin{parts}
+\item Defining the coefficient of performance $c$ as the ratio of ``what you get'' to ``what you pay,'' derive an expression for $c$ for a Carnot heat pump.
+\item On a day when the outside temperature is $32^\circ$~F, the interior of a house is maintained at a temperature of $68^\circ$~F by means of a Carnot heat pump. Calculate its coefficient of performance.
+\end{parts}
+\end{problem}
+% Source PDF 97
+\origpage{83}%
+\begin{problem}{5-14}
+The behavior of a four-stroke gasoline engine can be approximated by the so-called Otto cycle, shown in Figure~\fr{5.11}. The processes are as follows:
+
+\medskip
+{\renewcommand{\arraystretch}{1.35}%
+\noindent\begin{tabular}{@{}l@{\hspace{3em}}>{\raggedright\arraybackslash}p{.76\linewidth}@{}}
+$\text{e} \to \text{a}$ & isobaric intake (at atmospheric pressure)\\
+$\text{a} \to \text{b}$ & adiabatic compression (compression stroke)\\
+$\text{b} \to \text{c}$ & isochoric increase of temperature during ignition (Gas combustion is an irreversible process, here replaced by a reversible isochoric process in which heat is assumed to flow in from a reservoir.)\\
+$\text{c} \to \text{d}$ & adiabatic expansion (power stroke)\\
+$\text{d} \to \text{a}$ & isochoric decrease of temperature (exhaust valve opened)\\
+$\text{a} \to \text{e}$ & isobaric exhaust (at atmospheric pressure)
+\end{tabular}}
+\medskip
+\begin{parts}
+\item Assume that the working substance is an ideal gas and show that the efficiency is given by
+\[
+  \eta = 1 - \frac{T_d - T_a}{T_v - T_b} = 1 - \frac{1}{r^{\gamma-1}},
+\]
+\end{parts}
+where $r = v_a/v_b$ is the compression ratio of the engine.\ednote{In the damaged formula the first subscript of the denominator looks like $v$; $T_c$ is meant.}
+\begin{parts}[resume]
+\item Calculate $\eta$ for the realistic values $r = 5$ and $\gamma = 1.5$.
+\end{parts}
+
+\medskip
+\emph{Note:} Since $\gamma \ge 1$ we want $r$ as large as possible. The maximum practical obtainable value is approximately 7. For greater values, the rise of temperature upon compression is large enough to cause an explosion \emph{before} the advent of the spark. This is called \emph{preignition}. For diesel engines preignition is not a problem and higher compression ratios are possible. This is partly the reason that diesel engines are inherently more efficient than gasoline engines.
+\end{problem}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-11}
+\figcaption{5.11}{$P$-$V$ diagram for the Otto cycle.}
+\end{figure}
+
+% Source PDF 98
+\origpage{84}%
+\begin{problem}{5-15}
+Consider the Joule cycle, consisting of two isobars and two adiabats (Figure~\fr{5.12}). Assume that the working substance is an ideal gas with constant specific heat capacities $c_P$ and $c_v$. Show that the efficiency is
+\[
+  \eta = 1 - \left(\frac{P_1}{P_2}\right)^{(\gamma-1)/\gamma}.
+\]
+\end{problem}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-12}
+\figcaption{5.12}{$P$-$V$ diagram for the Joule cycle.}
+\end{figure}

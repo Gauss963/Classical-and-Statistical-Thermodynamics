@@ -1,0 +1,16 @@
+% scan page 52
+\begin{tikzpicture}[scan]
+  \fill[Fluid!50] (421.5,270.5) rectangle (699,293.5);
+  \draw (421.5,184) -- (421.5,567) .. controls (424,576) and (434,590) .. (445.5,593) -- (675,593)
+    .. controls (686.5,590) and (696.5,576) .. (699,567) -- (699,184);
+  \draw[line width=1pt] (421.5,270.5) -- (699,270.5) (421.5,293.5) -- (699,293.5);
+  \draw[dashes,line width=.8pt] (421.5,346) -- (699,346);
+  \draw[line width=1.9pt,-{Latex[length=3.6mm,width=2.2mm]}] (560.5,173) -- (560.5,252);
+  % brace for dx
+  \draw (407.5,295) .. controls (400.5,295) and (404,303) .. (404,310) .. controls (404,316) and (403,319) .. (399,320.5)
+    .. controls (403,322) and (404,325) .. (404,331) .. controls (404,338) and (400.5,346) .. (407.5,346);
+  \node[lab] at (560.5,153) {$F = PA$};
+  \node[lab,anchor=east] at (389,320.5) {$dx$};
+  \node[lab,anchor=base west] at (712,290.5) {final level};
+  \node[lab,anchor=base west] at (712,351) {original level};
+\end{tikzpicture}

@@ -1,0 +1,41 @@
+% scan page 36
+\begin{tikzpicture}[scan]
+% (a) isotherms
+\draw[axis] (76.8,1540.8) -- (76.8,1272.5);
+\draw[axis] (76.8,1540.8) -- (324,1540.8);
+\draw[curve] (89.3,1328.0) .. controls (93.4,1442.9) and (160.3,1508.5) .. (275.0,1522.0);
+\draw[curve] (101.5,1328.0) .. controls (122.6,1418.3) and (185.1,1472.8) .. (283.0,1496.7);
+\draw[curve] (117.0,1329.0) .. controls (159.7,1388.5) and (221.2,1444.6) .. (289.0,1477.0);
+\draw[axis,line width=.9pt] (133.8,1488) -- (222,1384);
+\node[lab] at (77,1251) {$P$};
+\node[lab] at (340,1541) {$v$};
+\node[lab] at (238,1370) {$T$};
+\node[lab,anchor=west] at (294,1472) {$T_3$};
+\node[lab,anchor=west] at (288,1497) {$T_2$};
+\node[lab,anchor=west] at (280,1522) {$T_1$};
+\node[lab] at (203,1608) {(a)};
+% (b) isochores: straight lines through the origin
+\draw[axis] (402.2,1541.6) -- (402.2,1273);
+\draw[axis] (402.2,1541.6) -- (638,1541.6);
+\draw[curve] (402.2,1541.6) -- (561,1342.5) (402.2,1541.6) -- (604.6,1396.1) (402.2,1541.6) -- (636,1459.8);
+\draw[axis,line width=.9pt] (478.5,1399.9) .. controls (532.6,1399.6) and (563.3,1451.2) .. (567.4,1508.0);
+\node[lab] at (403,1251) {$P$};
+\node[lab] at (655,1541) {$T$};
+\node[lab] at (576,1336) {$v_1$};
+\node[lab] at (620,1391) {$v_2$};
+\node[lab] at (652,1460) {$v_3$};
+\node[lab] at (569,1525) {$v$};
+\node[lab] at (528,1608) {(b)};
+% (c) isobars
+\draw[axis] (735.4,1542.1) -- (735.4,1273);
+\draw[axis] (735.4,1542.1) -- (969,1542.1);
+\draw[curve] (735.4,1542.1) -- (891.7,1344) (735.4,1542.1) -- (935.4,1397.5) (735.4,1542.1) -- (966.9,1460.8);
+\draw[axis,line width=.9pt] (810.2,1399.8) .. controls (851.5,1399.1) and (892.5,1433.3) .. (899.3,1510.5);
+\node[lab] at (740,1251) {$v$};
+\node[lab] at (986,1541) {$T$};
+\node[lab] at (908,1336) {$P_1$};
+\node[lab] at (952,1390) {$P_2$};
+\node[lab] at (984,1460) {$P_3$};
+\node[lab] at (899,1526) {$P$};
+\node[lab] at (860,1608) {(c)};
+\end{tikzpicture}

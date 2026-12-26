@@ -1,0 +1,46 @@
+% scan page 94
+\begin{tikzpicture}[scan]
+  \draw (347,216.4) rectangle (559.3,258.6) (347,582.3) rectangle (559.3,625);
+  \draw (683.2,348.6) rectangle (744.8,488.2);
+  \draw[curve,line cap=butt] (347,237.7) -- (186.5,237.7) -- (186.5,604) -- (347,604);
+  \draw[curve,line cap=butt] (559.3,604) -- (714,604) -- (714,488.2);
+  \draw[curve,line cap=butt] (714,348.6) -- (714,237.7) -- (559.3,237.7);
+  \draw (163,380.5) -- (163,424.5) -- (210,380.5) -- (210,424.5) -- cycle;
+  \draw[axis,curve] (186.5,237.7) -- (186.5,312);
+  \draw[axis,curve] (186.5,402.5) -- (186.5,522);
+  \draw[axis,curve] (714,604) -- (714,541);
+  \draw[axis,curve] (714,348.6) -- (714,293.5);
+  \draw[axis,line width=1.1pt] (810,423.6) -- (746,423.6);
+  \draw[pointer] (779.5,356.4) .. controls (760,357) and (745,373) .. (728,397);
+  \draw[pointer] (162,196) .. controls (150,212) and (152,228) .. (166.5,241.5);
+  \draw[pointer] (182.7,648) -- (221,606.5);
+  \draw[line width=1.1pt] plot[domain=0:4,samples=97,variable=\t] ({456+6*sin(360*\t)},{216+-11*\t});
+  \draw[line width=1.1pt,-{Latex[open,length=8pt,width=5.6pt,line width=.6pt]}] (456,172) -- (456,141.5);
+  \draw[line width=1.1pt] plot[domain=0:4,samples=97,variable=\t] ({456+6*sin(360*\t)},{699+-11*\t});
+  \draw[line width=1.1pt,-{Latex[open,length=8pt,width=5.6pt,line width=.6pt]}] (456,655) -- (456,626.5);
+  \node[lab,anchor=base] at (204,160.5) {refrigerant};
+  \node[lab,anchor=base] at (204,187) {(\textit{e.g.}, freon)};
+  \node[lab,anchor=base] at (110,253.6) {high};
+  \node[lab,anchor=base] at (110,279) {pressure};
+  \node[lab,anchor=base] at (110,305.5) {liquid};
+  \node[lab,anchor=base] at (110,523) {low};
+  \node[lab,anchor=base] at (110,549.5) {pressure};
+  \node[lab,anchor=base] at (110,576) {liquid/};
+  \node[lab,anchor=base] at (110,603) {vapor};
+  \node[lab,anchor=base] at (788.5,253.6) {high};
+  \node[lab,anchor=base] at (788.5,279) {pressure};
+  \node[lab,anchor=base] at (788.5,305.5) {vapor};
+  \node[lab,anchor=base] at (788.5,550) {low};
+  \node[lab,anchor=base] at (788.5,577) {pressure};
+  \node[lab,anchor=base] at (788.5,604) {vapor};
+  \node[lab,anchor=base east] at (149,408.5) {throttle};
+  \node[lab,anchor=base] at (453,244.5) {condenser};
+  \node[lab,anchor=base] at (453,611) {evaporator};
+  \node[lab,anchor=base west] at (786,362) {compressor};
+  \node[lab,anchor=base west] at (815,430.5) {$W$};
+  \node[lab,anchor=base west] at (147,667) {long capillary tube};
+  \node[lab,anchor=base west] at (468,196) {$Q_2$};
+  \node[lab,anchor=base west] at (468,682) {$Q_1$};
+  \node[lab,anchor=base west] at (546.5,187) {(heat out to surroundings)};
+  \node[lab,anchor=base west] at (516.8,667.5) {(heat in from refrigerator space)};
+\end{tikzpicture}

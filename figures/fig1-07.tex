@@ -1,0 +1,16 @@
+% scan page 28
+% The straight line runs from (121,459.5) to (575,209.5).
+\begin{tikzpicture}[scan]
+  \draw[axis] (76,459.5) -- (638,459.5);
+  \draw[axis] (431,459.5) -- (431,172);
+  \draw[curve,dash pattern=on 7pt off 3.2pt] (121,459.5) -- ($(121,459.5)!.188!(575,209.5)$);
+  \draw[curve] ($(121,459.5)!.188!(575,209.5)$) -- (575,209.5);
+  \draw[dashes] (529,459.5) -- (529,234.8);
+  \node[dot] at (121,459.5) {};
+  \node[dot] at (431,288.8) {};
+  \node[lab] at (432,149) {$P$};
+  \node[lab] at (653,460) {$T$};
+  \node[lab] at (121,484) {$-273.15$\degC};
+  \node[lab] at (432,484) {0\degC};
+  \node[lab] at (530,484) {100\degC};
+\end{tikzpicture}

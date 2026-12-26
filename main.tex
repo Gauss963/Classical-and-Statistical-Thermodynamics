@@ -1,0 +1,239 @@
+% Ashley H. Carter
+% CLASSICAL AND STATISTICAL THERMODYNAMICS
+% LaTeX transcription, re-set on A4. Compile with: tectonic main.tex
+\documentclass[11pt,a4paper,twoside,openany]{book}
+
+\PassOptionsToPackage{no-math}{fontspec}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry} % the printed page is much smaller; this one is A4
+\usepackage{amsmath,mathtools}
+\usepackage{newtxtext}              % Times text and mathematics, as in the book
+\XeTeXtracingfonts=0                % otherwise every font that is loaded is reported as a "warning"
+\usepackage[varvw]{newtxmath}       % round v, so that it cannot be mistaken for nu
+\usepackage{fontspec}
+\newfontfamily\gill{GilliusADF-Regular.otf}[ % Gill Sans of the headings
+  BoldFont=GilliusADF-Bold.otf,ItalicFont=GilliusADF-Italic.otf,BoldItalicFont=GilliusADF-BoldItalic.otf]
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.markings,patterns}
+\usepackage{caption}
+\usepackage{array,booktabs}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[perpage,symbol*]{footmisc}
+\DefineFNsymbols{book}{{\textup{*}}{\textdagger}{\textdaggerdbl}}\setfnsymbol{book}
+% Raise every footnote mark (the superior figures of newtxtext have no dagger).
+\makeatletter\renewcommand\@makefnmark{\hbox{$^{\hbox{\normalfont\fontsize{8}{8}\selectfont\@thefnmark}}$}}\makeatother
+\usepackage[hidelinks,hypertexnames=false]{hyperref} % unique anchors for \tag-ged equations
+
+% ---------- Figures ----------
+\definecolor{Wall}{gray}{.72}       % stippled walls and solids
+\definecolor{Fluid}{gray}{.86}      % stippled liquids and gases
+\tikzset{
+  every picture/.style={line cap=round,line join=round},
+  % Coordinates are pixels measured on the scanned page, scaled to a width of 1100
+  % (y downwards); 940 px is the printed text width.
+  scan/.style={x=.42pt,y=-.42pt,font=\fontsize{9.5}{11}\selectfont,line width=.7pt},
+  axis/.style={line width=.7pt,-{Latex[length=2.3mm,width=1.7mm]}},
+  curve/.style={line width=1.2pt},
+  thinline/.style={line width=.45pt},
+  dashes/.style={line width=.6pt,dash pattern=on 4pt off 2.6pt},
+  pointer/.style={line width=.5pt,-{Latex[length=1.9mm,width=1.4mm]}},
+  dot/.style={circle,fill,inner sep=0pt,minimum size=1.4mm},
+  lab/.style={inner sep=0pt,align=center},
+  % an arrowhead in the middle of a path: mid arrow or mid arrow=.3
+  mid arrow/.style={postaction={decorate},decoration={markings,
+    mark=at position #1 with {\arrow{Latex[length=2.3mm,width=1.7mm]}}}},
+  mid arrow/.default=.55,
+}
+
+% Captions as in the book: "Figure 1.2  text"; tables carry a line in sans serif.
+\captionsetup{font=small,labelfont=bf,labelsep=quad}
+\DeclareCaptionFont{gill}{\gill}
+\DeclareCaptionLabelFormat{upper}{\MakeUppercase{#1}\nobreakspace#2}
+\captionsetup[table]{font={small,gill},labelfont=bf,labelformat=upper,position=top,skip=5pt,justification=raggedright,singlelinecheck=false}
+% \figcaption{1.2}{text}, \tabcaption{8.1}{text}: captions with the numbers of the book.
+\newcommand{\figcaption}[2]{\renewcommand{\thefigure}{#1}\caption{#2}\label{fig:#1}}
+\newcommand{\tabcaption}[2]{\renewcommand{\thetable}{#1}\caption{#2}\label{tab:#1}}
+
+% ---------- Layout ----------
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.5em}
+\setlength{\emergencystretch}{2em}
+\tolerance=600
+\let\cleardoublepage\clearpage
+\raggedbottom
+\setlength{\headheight}{14pt}
+\allowdisplaybreaks[1]
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.7}
+\renewcommand{\textfraction}{.1}
+\renewcommand{\floatpagefraction}{.8}
+
+% Running heads as in the book: "4 ... Chap. 1  The Nature of Thermodynamics" on the
+% left-hand page, "Sec. 1.5  More Definitions ... 7" on the right-hand page.
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\gill\small\bfseries\thepage}
+\fancyhead[RE]{\gill\small\leftmark}
+\fancyhead[LO]{\gill\small\rightmark}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[RO,LE]{\gill\small\bfseries\thepage}\renewcommand{\headrulewidth}{0pt}}
+\renewcommand{\chaptermark}[1]{\markboth{Chap.~\thechapter\quad #1}{Chap.~\thechapter\quad #1}}
+\renewcommand{\sectionmark}[1]{\markright{Sec.~\thesection\quad #1}}
+
+% ---------- Headings ----------
+\definecolor{Opener}{gray}{.25}
+% "Chapter" with a large slanted numeral, then the title in bold italics.
+\titleformat{\chapter}[display]
+  {\gill\bfseries\raggedright}
+  {\fontsize{32}{38}\selectfont\textcolor{Opener}{Chapter}\enspace{\fontsize{64}{64}\selectfont\itshape\thechapter}}
+  {9ex}{\itshape\fontsize{27}{33}\selectfont}
+\titleformat{name=\chapter,numberless}[display]
+  {\gill\bfseries\raggedright}{}{0pt}{\itshape\fontsize{27}{33}\selectfont}
+\titlespacing*{\chapter}{0pt}{0pt}{16ex}
+\titlespacing*{name=\chapter,numberless}{0pt}{0pt}{12ex}
+% A heavy bar above every section heading.
+\newcommand{\headbar}[1]{\hrule width #1\linewidth height 3pt\nobreak\vspace{1.3ex}}
+\titleformat{\section}
+  {\headbar{.62}\gill\large\bfseries\raggedright}{\thesection}{.6em}{}
+\titlespacing*{\section}{0pt}{5.5ex plus 1.2ex minus .5ex}{2.2ex plus .3ex}
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{1}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{1.5em}{2.6em}}
+\makeatother
+% \sect{Title}{TITLE}: a section; the first form goes to the contents and running heads,
+% the second is the heading as printed. The printed number becomes the label.
+\newcommand{\sect}[2]{\section[#1]{#2}\label{sec:\thesection}}
+% The list of sections on a chapter's opening page, which is followed by a new page:
+%   \begin{opening} \opensec{1.1}{What Is Thermodynamics?} ... \end{opening}
+\newenvironment{opening}{\gill\large\setlength{\parindent}{0pt}}{\par\clearpage}
+\newcommand{\opensec}[2]{\par\vspace{2.2ex}\hangindent=3em\hangafter=1
+  \makebox[3em][l]{\bfseries #1}\hyperref[sec:#1]{#2}\hfill\pageref{sec:#1}\par}
+% P-v-T with a lower-case v, in the slanted sans serif of the headings.
+\newcommand{\PvT}{\textit{P-v-T}}
+
+% ---------- Numbered equations and references ----------
+% All numbers are given as printed.
+%   \eqn{1.2}      tags and labels an equation;  \er{1.2} prints "(1.2)", linked
+%   \fr{1.1} \tr{8.1} \sr{1.1} \chr{2} \probr{2-4}  figure, table, section, chapter, problem
+% A number becomes a link as soon as its target has been transcribed.
+\makeatletter
+\newcommand{\reflink}[2]{\@ifundefined{r@#1}{#2}{\hyperref[#1]{#2}}}
+\makeatother
+\newcommand{\eqn}[1]{\tag{#1}\label{eq:#1}}
+\newcommand{\er}[1]{\textup{(\reflink{eq:#1}{#1})}}
+\newcommand{\fr}[1]{\reflink{fig:#1}{#1}}
+\newcommand{\tr}[1]{\reflink{tab:#1}{#1}}
+\newcommand{\sr}[1]{\reflink{sec:#1}{#1}}
+\newcommand{\chr}[1]{\reflink{ch:#1}{#1}}
+\newcommand{\probr}[1]{\reflink{prob:#1}{#1}}
+
+% ---------- Lists, statements, examples and problems ----------
+\setlist[enumerate,1]{label=\textbf{\arabic*.},leftmargin=2.6em,labelsep=.6em,itemsep=.5ex,topsep=1.4ex,parsep=0pt}
+\newlist{alphalist}{enumerate}{1}  % a., b., ... in the text
+\setlist[alphalist]{label=\textbf{\alph*.},leftmargin=2.6em,labelsep=.6em,itemsep=.5ex,topsep=1.4ex,parsep=0pt}
+\newlist{parts}{enumerate}{1}      % (a), (b), ... in the problems
+\setlist[parts]{label=\textbf{(\alph*)},leftmargin=2em,labelsep=.5em,labelwidth=1.5em,align=left,itemsep=.2ex,topsep=.3ex,parsep=0pt}
+% An indented statement in italics, such as a law of thermodynamics.
+\newenvironment{statement}{\begin{quote}\itshape}{\end{quote}}
+% \example{EXAMPLE 1} opens a worked example, \exampleend closes it with a black square.
+\newcommand{\example}[1]{\par\Needspace{5\baselineskip}\vspace{3.5ex plus .8ex}%
+  \noindent{\gill\bfseries\begin{tabular}[b]{@{}l@{}}#1\\\specialrule{1.2pt}{.3ex}{0pt}\end{tabular}}%
+  \par\nobreak\vspace{1.2ex}\noindent\ignorespaces}
+\newcommand{\exampleend}{\unskip\nobreak\hfill\penalty50\hskip1em\null\nobreak\hfill
+  \rule{1.1ex}{1.1ex}{\parfillskip=0pt\finalhyphendemerits=0\par}\vspace{2.5ex plus .6ex}}
+\newcommand{\problems}{\par\Needspace{8\baselineskip}\vspace{6ex plus 1ex}%
+  \headbar{1}\noindent{\gill\large\bfseries PROBLEMS}\par\nobreak\vspace{1.6ex}\phantomsection
+  \addcontentsline{toc}{section}{\protect\numberline{}Problems}\markright{Problems}}
+% \begin{problem}{1-1} ... \end{problem}
+\newenvironment{problem}[1]
+  {\begin{list}{}{\setlength{\leftmargin}{3em}\setlength{\labelwidth}{2.6em}\setlength{\labelsep}{.4em}%
+     \setlength{\topsep}{1.3ex plus .4ex}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}%
+     \setlength{\listparindent}{0pt}\renewcommand{\makelabel}[1]{\hfil\textbf{##1}}}%
+   \item[#1]\phantomsection\label{prob:#1}\ignorespaces}
+  {\end{list}}
+
+% ---------- Notation ----------
+\newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\pdc}[3]{\left(\pd{#1}{#2}\right)_{\!#3}} % partial derivative at constant #3
+\newcommand{\spdc}[3]{(\partial #1/\partial #2)_{#3}} % the same with a slash, in the text
+\newcommand{\od}[2]{\frac{d#1}{d#2}}
+% The d with a bar of an inexact differential: \dbar Q
+\DeclareRobustCommand{\dbar}{\mathord{\mathpalette\dbaraux\relax}}
+\newcommand{\dbaraux}[2]{\ooalign{$#1d$\cr\hidewidth\raisebox{1.12ex}{\kern.2em\rule{.36em}{.055em}}\hidewidth\cr}}
+\newcommand{\degC}{\ensuremath{{}^\circ}C}
+\newcommand{\degF}{\ensuremath{{}^\circ}F}
+\newcommand{\unit}[1]{\,\mathrm{#1}}              % units in formulas
+
+% ---------- Notes and page anchors ----------
+% The book marks its footnotes *, dagger, ... afresh on every page.
+\newcommand{\fn}[1]{\footnote{#1}}
+% Editorial notes carry a section mark, distinct from the book's own footnotes.
+\newcommand{\ednote}[1]{%
+  \begingroup\renewcommand{\thefootnote}{\S}%
+  \footnote[0]{\emph{Transcription note.} #1}\endgroup}
+% Anchors at the folios of the printed edition (for the index).
+\newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
+
+\hypersetup{pdftitle={Classical and Statistical Thermodynamics},pdfauthor={Ashley H. Carter}}
+
+\begin{document}
+
+% ================= Front matter =================
+\frontmatter
+% The cover is drawn as an overlay on the current page, so no page break is forced;
+% the cover and its verso have no folios or PDF page anchors.
+\hypersetup{pageanchor=false}
+\newcommand{\coverpage}[1]{%
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[inner sep=0pt] at (current page.center)
+      {\includegraphics[width=\paperwidth,height=\paperheight]{#1}};
+  \end{tikzpicture}%
+  \null\clearpage}
+\coverpage{cover/classical-and-statistical-thermodynamics-cover.pdf}
+\thispagestyle{empty}\null\clearpage
+\hypersetup{pageanchor=true}
+\begin{titlepage}
+  \gill\raggedright
+  \vspace*{2cm}
+  {\bfseries\itshape\fontsize{38}{47}\selectfont Classical\\ and Statistical\\ Thermodynamics\par}
+  \vspace{1.2cm}
+  \headbar{.62}
+  \vspace{1.2cm}
+  {\LARGE\bfseries Ashley H.~Carter\par}
+  \vspace{.3cm}
+  {\large Drew University\par}
+  \vfill
+  {\small\normalfont This \LaTeX{} transcription was prepared for readability;
+   the text follows the printed edition, re-set on A4.\par}
+\end{titlepage}
+\setcounter{page}{4}
+
+\makeatletter\renewcommand*\@mkboth[2]{\markboth{Contents}{Contents}}\makeatother
+\tableofcontents
+
+\chapter*{Preface}
+\markboth{Preface}{Preface}
+\addcontentsline{toc}{chapter}{Preface}
+\input{preface}
+
+% ================= Main matter =================
+\mainmatter
+\input{chapter1}
+\input{chapter2}
+\input{chapter3}
+\input{chapter4}
+\input{chapter5}
+\input{chapter6}
+\input{chapter7}
+\input{chapter8}
+% \input{chapter9}
+
+\end{document}

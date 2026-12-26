@@ -1,0 +1,546 @@
+% Source PDF 65
+\chapter{Applications of the First Law}\label{ch:4}
+\origpage{51}%
+\begin{opening}
+\opensec{4.1}{Heat Capacity}
+\opensec{4.2}{Mayer's Equation}
+\opensec{4.3}{Enthalpy and Heats of Transformation}
+\opensec{4.4}{Relationships Involving Enthalpy}
+\opensec{4.5}{Comparison of \textit{u} and \textit{h}}
+\opensec{4.6}{Work Done in an Adiabatic Process}
+\end{opening}
+% Source PDF 66
+\origpage{52}%
+% Source PDF 67
+\origpage{53}%
+\sect{Heat Capacity}{HEAT CAPACITY}
+
+Consider a process in which heat $Q$ is added to a system, causing it to change from one equilibrium state to another with an accompanying rise in temperature $\Delta T$. The \emph{heat capacity} $C$ of a system is defined as the limiting ratio of the heat absorbed divided by the temperature increase:
+\begin{equation}
+  C\equiv\lim_{\Delta T\to0}\left(\frac{Q}{\Delta T}\right)=\frac{\dbar Q}{dT}.
+  \eqn{4.1}
+\end{equation}
+The heat capacity is not truly a derivative because $Q$ is not a state variable and $\dbar Q$ is not an exact differential. We interpret $\dbar Q$ as an infinitesimally small flow of heat and $dT$ as the resulting change in temperature. Furthermore, ``heat capacity'' is a misnomer because it implies that a system is capable of holding heat, which it is not; a term connoting the storage of internal energy would be more appropriate.
+
+The heat required to produce a given temperature change is proportional to the mass of the system. We define the \emph{specific heat capacity}, often abbreviated to ``specific heat,'' as the heat capacity per unit mass:
+\begin{equation}
+  c\equiv\frac{1}{n}\left(\frac{\dbar Q}{dT}\right)=\frac{\dbar q}{dT}.
+  \eqn{4.2}
+\end{equation}
+The SI units are J~kilomole$^{-1}$~K$^{-1}$.
+
+The specific heat capacity depends on the conditions under which the heating takes place---that is, on what parameters are held constant during the heating process. There are two important cases: (1) the specific heat $c_v$, where the heat is supplied at constant volume; and (2) the specific heat $c_P$, in which the heat is added at constant pressure. Thus
+\begin{equation}
+  c_v\equiv\left(\frac{\dbar q}{dT}\right)_{\!v}\quad\text{and}\quad
+  c_P\equiv\left(\frac{\dbar q}{dT}\right)_{\!P}.
+  \eqn{4.3}
+\end{equation}
+% Source PDF 68
+\origpage{54}%
+The distinction between the two heat capacities is important chiefly for gases because of the large coefficients of thermal expansion.
+
+In general, the specific heats are functions of temperature and can be regarded as constants only over limited ranges of temperature. As an example, consider the specific heats of a solid such as copper, shown in Figure~\fr{4.1}. At low temperatures, $c_P\approx c_v$ and both tend toward zero as the temperature approaches zero. For high temperatures, $c_v$ approaches the constant value of $25\times10^3$~J~kilomole$^{-1}$~K$^{-1}$. Many solids exhibit this behavior, an empirically established fact known as the law of Dulong and Petit, to be discussed in Chapter~\chr{16}.
+
+\begin{figure}[htbp]\centering
+  \input{figures/fig4-01}
+  \figcaption{4.1}{Plots of $c_v$ and $c_P$ for copper versus temperature at a pressure of one atmosphere. (Adapted from \emph{Thermodynamics, Kinetic Theory, and Statistical Thermodynamics}, 3rd edition, by F.W. Sears and G.L. Salinger.)}
+\end{figure}
+
+\sect{Mayer's Equation}{MAYER'S EQUATION}
+
+We wish to find the relationship between $c_v$ and $c_P$ for an ideal gas. For a \emph{reversible} process, the first law is
+\[
+  dU=\dbar Q-PdV,
+\]
+or, in terms of intensive variables,
+\begin{equation}
+  du=\dbar q-Pdv.
+  \eqn{4.4}
+\end{equation}
+Since $u$ is a function of the state variables, we can write, say,
+\begin{equation}
+  u=u(v,T).
+  \eqn{4.5}
+\end{equation}
+% Source PDF 69
+\origpage{55}%
+Here we assume that the equation of state is
+\begin{equation}
+  Pv=RT.
+  \eqn{4.6}
+\end{equation}
+From Equation~\er{4.5},
+\begin{equation}
+  du=\pdc{u}{v}{T}dv+\pdc{u}{T}{v}dT.
+  \eqn{4.7}
+\end{equation}
+Combining Equations~\er{4.4} and~\er{4.7}, we have
+\begin{equation}
+  \dbar q=\pdc{u}{T}{v}dT+\left[\pdc{u}{v}{T}+P\right]dv.
+  \eqn{4.8}
+\end{equation}
+To obtain $c_v$, we divide this equation by $dT$ and hold the volume constant so that $dv=0$. The result, which holds for any reversible process, is
+\begin{equation}
+  c_v\equiv\left(\frac{\dbar q}{dT}\right)_{\!v}=\pdc{u}{T}{v}.
+  \eqn{4.9}
+\end{equation}
+
+We shall see that for an ideal gas, $u=u(T)$ only. This follows from the Gay-Lussac--Joule experiment (see Chapter~\chr{5}). Thus
+\begin{equation}
+  \pdc{u}{v}{T}=0
+  \eqn{4.10}
+\end{equation}
+for an ideal gas. The substitution of Equations~\er{4.9} and~\er{4.10} in Equation~\er{4.8} gives
+\begin{equation}
+  \dbar q=c_vdT+Pdv.
+  \eqn{4.11}
+\end{equation}
+
+Differentiating Equation~\er{4.6}, we have
+\begin{equation}
+  Pdv+vdP=RdT.
+  \eqn{4.12}
+\end{equation}
+Using this in Equation~\er{4.11} leads to
+\begin{equation}
+  \dbar q=(c_v+R)dT-vdP.
+  \eqn{4.13}
+\end{equation}
+Now
+\[
+  c_P\equiv\left(\frac{\dbar q}{dT}\right)_{\!P},
+\]
+% Source PDF 70
+\origpage{56}%
+by definition. We let the pressure $P$ be constant in Equation~\er{4.13} so that $dP=0$. Then
+\[
+  \left(\frac{\dbar q}{dT}\right)_{\!P}=c_v+R=c_P,
+\]
+or
+\begin{equation}
+  c_P=c_v+R.
+  \eqn{4.14}
+\end{equation}
+This relation is known as Mayer's equation.\fn{Julius Robert von Mayer, a German physician, discovered the equivalence of heat and work and first enunciated the principle of conservation of energy (1842).} It states that over the range of variables for which the ideal gas law holds, the two specific heat capacities differ by the constant $R$.
+
+We introduce the \emph{ratio} of specific heat capacities
+\begin{equation}
+  \gamma\equiv\frac{c_P}{c_v}.
+  \eqn{4.15}
+\end{equation}
+For a monatomic gas at room temperature, $c_P=\frac{5}{2}R$, $c_v=\frac{3}{2}R$, and $\gamma=1.67$. For a diatomic gas at room temperature, $c_P=\frac{7}{2}R$, $c_v=\frac{5}{2}R$, and $\gamma=1.40$. These values will be derived in Chapters~\chr{14} and~\chr{15}. The difference $c_P-c_v$ is equal to $R=8.31\times10^3$~J~kilomole$^{-1}$~K$^{-1}$ for a wide range of temperatures. For solids the difference is about $5\times10^3$~J~kilomole~K$^{-1}$\,\ednote{The exponent is missing in the book: J~kilomole$^{-1}$~K$^{-1}$.} at 1200~K, by way of comparison.
+
+Finally, from the foregoing analysis we can calculate the internal energy of an ideal gas. From Equation~\er{4.9} we can write
+\[
+  c_v=\pdc{u}{T}{v}=\od{u}{T},
+\]
+since $u$ depends solely on $T$ in the case of an ideal gas. Then
+\[
+  du=c_vdT
+\]
+or
+\[
+  u-u_0=\int_T^Tc_vdT.\ednote{The lower limit is meant to be $T_0$.}
+\]
+If $c_v$ is independent of the temperature,
+\begin{equation}
+  u=u_0+c_v(T-T_0).
+  \eqn{4.16}
+\end{equation}
+% Source PDF 71
+\origpage{57}%
+The specific heat capacity at constant volume is nearly constant over a region of temperature extending from approximately 200~K to 1200~K for most gases. Thus Equation~\er{4.16} is applicable for many practical problems.
+
+\sect{Enthalpy and Heats of Transformation}{ENTHALPY AND HEATS OF TRANSFORMATION}
+
+The heat of transformation is the heat transfer accompanying a phase change. A change of phase is an isothermal and isobaric process and entails a change of volume, so work is always done on or by a system in a phase change. Thus
+\[
+  w=P(v_2-v_1)
+\]
+is the specific work involved in the process. Now
+\[
+  du=\dbar q-Pdv,
+\]
+or, for a finite change,
+\[
+  (u_2-u_1)=l-P(v_2-v_1),
+\]
+so that
+\begin{equation}
+  l=(u_2+Pv_2)-(u_1+Pv_1).
+  \eqn{4.17}
+\end{equation}
+Here $l$ is the latent heat of transformation per kilomole associated with a given phase change. Let
+\[
+  h\equiv u+Pv.
+\]
+The quantity $h$ is called the specific \emph{enthalpy}. The origin of the word is the Greek verb \emph{thalpein} meaning ``to heat.'' Since $u$, $P$, and $v$ are all state variables, $h$ is also a state variable. (If two variables have exact differentials, their product and sum also have exact differentials.)
+
+With this definition, Equation~\er{4.17} becomes
+\[
+  l=h_2-h_1,
+\]
+which is to say that the latent heat of transformation is equal to the difference in enthalpies of the two phases.
+
+Consider now the three possible phase changes. Let 1 denote a solid, 2 a liquid, and 3 a vapor. Then
+% Source PDF 72
+\origpage{58}%
+\begin{align*}
+  l_{12}&=h''-h'\rightarrow\text{solid to liquid (fusion),}\\
+  l_{23}&=h'''-h''\rightarrow\text{liquid to vapor (vaporization),}\\
+  l_{13}&=h'''-h'\rightarrow\text{solid to vapor (sublimation).}
+\end{align*}
+Here the \emph{first} superscript is associated with the \emph{second} subscript; that is, double prime is associated with the subscript 2 denoting a liquid, etc. This is merely a notational convention.
+
+Since enthalpy is a state function,
+\[
+  \oint dh=0;
+\]
+the change of enthalpy in a cyclical process is zero. This can be depicted in a $P$-$T$ diagram as in Figure~\fr{4.2}.
+
+\begin{figure}[htbp]\centering
+  \input{figures/fig4-02}
+  \figcaption{4.2}{Pressure-temperature plot for a substance that contracts on freezing. The circle denotes a cyclical process around the triple point for which the total change of enthalpy is zero.}
+\end{figure}
+
+Consider a cyclical process around the triple point and close enough to it so that only changes in the enthalpy occur during phase transitions. Then
+\begin{align*}
+  \text{solid}&\rightarrow\text{vapor (heat flows in),} & \Delta h_1&=l_{13}\\
+  \text{vapor}&\rightarrow\text{liquid (heat flows out),} & \Delta h_2&=l_{32}=-l_{23}\\
+  \text{liquid}&\rightarrow\text{solid (heat flows out).} & \Delta h_3&=l_{21}=-l_{12}
+\end{align*}
+Here
+\[
+  \oint dh=0=\Delta h_1+\Delta h_2+\Delta h_3,
+\]
+% Source PDF 73
+\origpage{59}%
+so
+\[
+  l_{13}-l_{23}-l_{12}=0
+\]
+or
+\begin{equation}
+  l_{13}=l_{23}+l_{12}.
+  \eqn{4.18}
+\end{equation}
+(All these latent heats are intrinsically positive.) This is an important result. Some values are given in Table~\tr{4.1}. The latent heat of sublimation for water is $538+80=618$~kcal~kg$^{-1}$.
+
+\begin{table}[htbp]\centering
+  \begin{minipage}{.66\linewidth}
+  \tabcaption{4.1}{Latent heats of vaporization and fusion for various substances.}
+  \setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}\small
+  \renewcommand{\arraystretch}{1.12}\setlength{\tabcolsep}{1.1em}
+  \newcommand{\topstrut}{\rule{0pt}{2.9ex}}\newcommand{\botstrut}{\rule[-1.4ex]{0pt}{0pt}}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{\hspace{1.1em}}|@{\hspace{1.1em}}lr}
+    \toprule
+    \multicolumn{2}{c@{\hspace{1.1em}}|@{\hspace{1.1em}}}{\topstrut Latent Heat of Vaporization} & \multicolumn{2}{c}{Latent Heat of Fusion}\\
+    \multicolumn{2}{c@{\hspace{1.1em}}|@{\hspace{1.1em}}}{\botstrut at Steam Point, 1 atm} & \multicolumn{2}{c}{at Melting Point, 1 atm}\\
+    \midrule
+    \topstrut Water & 538 kcal/kg & Water & 80 kcal/kg\\
+    Mercury & 63\phantom{ kcal/kg} & Mercury & 3\phantom{ kcal/kg}\\
+    Alcohol & 207\phantom{ kcal/kg} & Lead & 5\phantom{ kcal/kg}\\
+    \botstrut Gasoline & 95\phantom{ kcal/kg} & Aluminum & 77\phantom{ kcal/kg}\\
+    \bottomrule
+  \end{tabular*}
+  \end{minipage}
+\end{table}
+
+The SI unit for latent heat is J~kg$^{-1}$. Thus, for example,
+\[
+  538\frac{\text{kcal}}{\text{kg}}\times4184\frac{\text{J}}{\text{kcal}}=2.25\times10^6\frac{\text{J}}{\text{kg}}.
+\]
+
+\sect{Relationships Involving Enthalpy}{RELATIONSHIPS INVOLVING ENTHALPY}
+
+In Section~\sr{4.2} we assumed that $u=u(v,T)$. Whereas the selection of $v$, $T$ from among the three fundamental state variables $P$, $v$, and $T$ was arbitrary, we will find that this choice is a natural one both from an experimental and mathematical viewpoint. Similarly, the natural choice in the case of the thermodynamic variable $h$ is
+\begin{equation}
+  h=h(T,P).
+  \eqn{4.19}
+\end{equation}
+Then the analysis proceeds in a manner exactly parallel to what was done in the case of the internal energy. Here
+\begin{align}
+  \dbar q&=du+Pdv,\eqn{4.20}\\
+  h&=u+Pv,\eqn{4.21}
+\end{align}
+% Source PDF 74
+\origpage{60}%
+and
+\begin{equation}
+  dh=\pdc{h}{T}{P}dT+\pdc{h}{P}{T}dP.
+  \eqn{4.22}
+\end{equation}
+Also, from Equation~\er{4.21}, we have
+\[
+  dh=du+Pdv+vdP,
+\]
+or
+\begin{equation}
+  Pdv=dh-du-vdP.
+  \eqn{4.23}
+\end{equation}
+Substituting this result in Equation~\er{4.20}, we obtain
+\begin{equation}
+  \dbar q=dh-vdP.
+  \eqn{4.24}
+\end{equation}
+Next, substitution of Equation~\er{4.22} in Equation~\er{4.24} yields
+\begin{equation}
+  \dbar q=\pdc{h}{T}{P}dT+\left[\pdc{h}{P}{T}-v\right]dP.
+  \eqn{4.25}
+\end{equation}
+Since
+\[
+  c_P\equiv\left(\frac{\dbar q}{\partial T}\right)_{\!P},\ednote{The denominator is meant to be $dT$, as in Equation~(4.3).}
+\]
+we obtain, after setting $dP=0$ in Equation~\er{4.25}, the result
+\begin{equation}
+  c_P=\pdc{h}{T}{P}.
+  \eqn{4.26}
+\end{equation}
+From the result of the Joule--Thomson experiment (see Chapter~\chr{5}), it will be shown that
+\begin{equation}
+  \pdc{h}{P}{T}=0
+  \eqn{4.27}
+\end{equation}
+for an ideal gas. Then
+\begin{equation}
+  \dbar q=c_PdT-vdP.
+  \eqn{4.28}
+\end{equation}
+Thus, for an ideal gas,
+\[
+  c_P=\pdc{h}{T}{P}=\od{h}{T},
+\]
+% Source PDF 75
+\origpage{61}%
+since, from Equation~\er{4.27}, $h$ depends on $T$ only. Hence we can write
+\[
+  h-h_0=\int_{T_0}^Tc_PdT=c_P(T-T_0)
+\]
+if $c_P$ is a constant. For an ideal gas, then, the specific enthalpy is given by
+\begin{equation}
+  h=h_0+c_P(T-T_0).
+  \eqn{4.29}
+\end{equation}
+
+\sect{Comparison of \textit{u} and \textit{h}}{COMPARISON OF \textit{u} AND \textit{h}}
+
+Table~\tr{4.2} summarizes the parallel expressions involving the internal energy and the enthalpy.
+
+\begin{table}[htbp]\centering
+  \begin{minipage}{.76\linewidth}
+  \tabcaption{4.2}{Analogous relations involving the internal energy and the enthalpy.}
+  \small\setlength{\tabcolsep}{1.1em}\setlength{\jot}{0pt}
+  \begin{tabular*}{\linewidth}{@{\hspace{1.1em}\extracolsep{\fill}}lll}
+    \toprule
+    & Internal energy $u$ & Enthalpy $h$\\
+    \midrule
+    Reversible process: & $du=\dbar q-Pdv$ & $dh=\dbar q+vdP$\\[.6ex]
+    & $c_v=\displaystyle\pdc{u}{T}{v}$ & $c_P=\displaystyle\pdc{h}{T}{P}$\\[2.8ex]
+    Ideal gas: & $\dbar q=c_vdT+Pdv$ & $\dbar q=c_PdT-vdP$\\[.6ex]
+    & $\displaystyle\pdc{u}{v}{T}=0$ & $\displaystyle\pdc{h}{P}{T}=0$\\[2.8ex]
+    & $u-u_0=\displaystyle\int_{T_0}^Tc_vdT$ & $h-h_0=\displaystyle\int_{T_0}^Tc_PdT$\\[1.8ex]
+    \bottomrule
+  \end{tabular*}
+  \end{minipage}
+\end{table}
+
+\sect{Work Done in an Adiabatic Process}{WORK DONE IN AN ADIABATIC PROCESS}
+
+We have seen that the specific work $w$ done in an isobaric process is $P(v_2-v_1)$, where $v_1$ is the initial specific volume and $v_2$ is the final volume. Similarly, for an isothermal process in which the substance is an ideal gas,
+\begin{equation}
+  w=RT\ln\left(\frac{v_2}{v_1}\right)=P_1v_1\ln\left(\frac{v_2}{v_1}\right).
+  \eqn{4.30}
+\end{equation}
+We now wish to find the specific work done in an adiabatic process involving an ideal gas. Setting $\dbar q=0$ in Equation~\er{4.28}, we obtain
+\begin{equation}
+  vdP=c_PdT.
+  \eqn{4.31}
+\end{equation}
+% Source PDF 76
+\origpage{62}%
+We also have
+\[
+  \dbar q=c_vdT+Pdv,
+\]
+which for $\dbar q=0$ yields
+\begin{equation}
+  Pdv=-c_vdT.
+  \eqn{4.32}
+\end{equation}
+Dividing Equation~\er{4.31} by Equation~\er{4.32} gives
+\[
+  \frac{vdP}{Pdv}=-\frac{c_P}{c_v}=-\gamma,
+\]
+or
+\begin{equation}
+  \frac{dP}{P}=-\gamma\frac{dv}{v}.
+  \eqn{4.33}
+\end{equation}
+This equation can be easily integrated to give
+\begin{equation}
+  Pv^\gamma=K,
+  \eqn{4.34}
+\end{equation}
+where $K$ is a constant of integration. This is the relationship between the pressure and volume for an adiabatic process involving an ideal gas. Since $\gamma>1$, it follows that $P$ falls off more rapidly with $v$ for an adiabatic process than it does for an isothermal process (for which $Pv=\text{constant}$).
+
+The work done in the adiabatic process is
+\[
+  w=\int Pdv=K\int\limits_{v_1}^{v_2}v^{-\gamma}dv=\frac{1}{1-\gamma}(Kv^{1-\gamma})\bigg|_{v_1}^{v_2}.
+\]
+Now, $K=Pv^\gamma$ at both limits; if we use $K=P_2v_2^\gamma$ at the upper limit and $K=P_1v_1^\gamma$ at the lower limit, we obtain
+\begin{equation}
+  w=\frac{1}{1-\gamma}[P_2v_2-P_1v_1].
+  \eqn{4.35}
+\end{equation}
+For an expansion, $v_2>v_1$, $w>0$, and the work is done \emph{by} the gas; for a compression the work is done by the surroundings \emph{on} the gas. Note that for a reversible adiabatic process, $w=u_1-u_2=c_v(T_1-T_2)$, which is another useful expression for an ideal gas.
+
+% Source PDF 77
+\origpage{63}%
+As an example of an adiabatic expansion, consider an ideal monatomic gas enclosed in an insulated chamber with a movable piston. The initial values of the state variables are $P_1=8$~atm, $V_1=4$~m$^3$ and $T_1=400$~K. The final value of the pressure after the expansion is $P_2=1$~atm. We wish to find $V_2$, $T_2$, $W$, and $\Delta U$. For an ideal monatomic gas, the ratio of specific heats $\gamma$ is 5/3.
+
+For an adiabatic process,
+\[
+  P_1V_1{}^\gamma=P_2V_2{}^\gamma,\quad\text{or}\ V_2=V_1\left(\frac{P_1}{P_2}\right)^{1/\gamma}=4\left(\frac{8}{1}\right)^{3/5}=13.9\unit{m^3}.
+\]
+Then $T_2$ is found from the ideal gas law:
+\[
+  T_2=\left(\frac{P_2}{P_1}\right)\left(\frac{V_2}{V_1}\right)T_1=\left(\frac{1}{8}\right)\left(\frac{13.9}{4}\right)(400)=174\unit{K}.
+\]
+As the gas expands, the temperature and the pressure drop (no heat flows into or out of the system).
+
+The work done by the system in the expansion is
+\begin{align*}
+  W&=\frac{1}{1-\gamma}(P_2V_2-P_1V_1)\\
+   &=\frac{1}{1-1.67}[(1.013)(13.9)-(8)(1.013)(4)]\times10^5\\
+   &=2.74\times10^6\unit{J}.
+\end{align*}
+Finally, since $Q=0$, $\Delta U=-W=-2.74\times10^6$~J. The internal energy decreases. This result could also be found by using the expression $\Delta U=C_V(T_2-T_1)$:
+\begin{align*}
+  \Delta U&=n\left(\frac{3R}{2}\right)(T_2-T_1)=\frac{P_1V_1}{RT_1}\left(\frac{3R}{2}\right)(T_2-T_1)\\
+   &=\frac{(8\times1.01\times10^5\times4)}{400}\left(\frac{3}{2}\right)(174-400)\\
+   &=-2.74\times10^6\unit{J}.
+\end{align*}
+Work is done by the system at the expense of internal energy.
+
+% Source PDF 78
+\origpage{64}%
+\problems
+
+\begin{problem}{4-1}
+The specific heat capacity $c_v$ of solids at low temperature is given by the Debye T$^3$ law:
+\[
+  c_v=A\left(\frac{T}{\theta}\right)^3.
+\]
+The quantity $A$ is a constant equal to $19.4\times10^5$~J~kilomole$^{-1}$~K$^{-1}$ and $\theta$ is the Debye temperature, equal to 320~K for NaCl.
+\begin{parts}
+  \item What is the molar specific heat capacity at constant volume of NaCl at 10~K and at 50~K?
+  \item How much heat is required to raise the temperature of 2 kilomoles of NaCl from 10~K to 50~K at constant volume?
+  \item What is the mean specific heat capacity at constant volume over this temperature range?
+\end{parts}
+\end{problem}
+
+\begin{problem}{4-2}
+The equation of state of a certain gas is $(P+b)v=RT$ and its specific internal energy is given by $u=aT+bv+u_0$.
+\begin{parts}
+  \item Find $c_v$.
+  \item Show that $c_P-c_v=R$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{4-3}
+Show that
+\[
+  \pdc{u}{T}{P}=c_P-P\beta v.
+\]
+(Refer to Equation~\er{2.13}.)
+\end{problem}
+
+\begin{problem}{4-4}
+Show that
+\[
+  \pdc{u}{P}{T}=P\kappa v-(c_P-c_v)\frac{\kappa}{\beta}.
+\]
+(Refer to Equations~\er{2.13} and~\er{2.14}.)
+\end{problem}
+
+\begin{problem}{4-5}
+When a material is heated, it experiences a very slight increase in mass since $E=mc^2$. Estimate the fractional change in mass when the temperature of a block of copper is raised from 300~K to 400~K. Take $c_P$ for copper to be $2.6\times10^4$~J~kilomole$^{-1}$~K$^{-1}$. Its atomic weight is 29.\ednote{This is the atomic number of copper; its atomic weight is 63.5.}
+\end{problem}
+
+\begin{problem}{4-6}
+Consider oxygen as an ideal gas with $c_v=(5/2)R$. Suppose that the temperature of 2 kilomoles of O$_2$ is raised from 27\degC{} to 227\degC.
+\begin{parts}
+  \item What is the increase in internal energy?
+  \item What is the increase in enthalpy?
+\end{parts}
+\end{problem}
+
+\begin{problem}{4-7}
+The specific heat capacity at constant pressure of a gas varies with the temperature according to the expression
+\[
+  c_P=a+bT-\frac{c}{T^2},
+\]
+% Source PDF 79
+\origpage{65}%
+where $a$, $b$, and $c$ are constants. How much heat is transferred in an isobaric process in which a kilomole of gas experiences a temperature increase from $T$ to $2T$?
+\end{problem}
+
+\begin{problem}{4-8}
+Show that the following relations hold for a reversible adiabatic expansion of an ideal gas:
+\begin{parts}
+  \item $TV^{\gamma-1}=\text{constant}$.
+  \item $\dfrac{T}{P^{1-1/\gamma}}=\text{constant}$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{4-9}
+An ideal gas undergoes an adiabatic reversible expansion from an initial state $(T_1,v_1)$ to a final state $(T_2,v_2)$.
+\begin{parts}
+  \item Show that
+  \[
+    \ln\left(\frac{T_2}{T_1}\right)=(\gamma-1)\ln\left(\frac{v_1}{v_2}\right),
+  \]
+  where $\gamma$ is the ratio of specific heats.
+  \item If $T_2/T_1=2/5$ and $v_2/v_1=2$, show that the final state is not accessible from the initial state via any adiabatic reversible process involving any known ideal gas.
+\end{parts}
+\end{problem}
+
+\begin{problem}{4-10}
+The equation of state for radiant energy in equilibrium with the temperature of the walls of a cavity of volume $V$ is $P=aT^4/3$, where $a$ is a constant. The energy equation is $U=aT^4V$.
+\begin{parts}
+  \item Show that the heat supplied in an isothermal doubling of the volume of the cavity is $(4/3)aT^4V$.
+  \item Show that in an adiabatic process, $VT^3$ is constant.
+\end{parts}
+\end{problem}
+
+\begin{problem}{4-11}
+An ideal diatomic gas, for which $c_v=5R/2$, occupies a volume of 2~m$^3$ at a pressure of 4~atm and a temperature of 20\degC. The gas is compressed to a final pressure of 8~atm. Compute the final volume, the final temperature, the work done, the heat released, and the change in internal energy for:
+\begin{parts}
+  \item A reversible isothermal compression.
+  \item A reversible adiabatic compression.
+\end{parts}
+\end{problem}
+
+\begin{problem}{4-12}
+An ideal monatomic gas having an initial pressure $P_0$ and an initial volume $V_0$ undergoes an adiabatic expansion in which the volume is doubled.
+\begin{parts}
+  \item Show that the final pressure is $0.314\,P_0$.
+  \item Show that the change in enthalpy in the process is $-0.93\,P_0V_0$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{4-13}
+One kilogram of ice at $-20$\degC{} is heated to 0\degC{} and melted. The resulting water is heated to 100\degC, vaporizes, and the steam is further heated to 400\degC. Assume that all the processes are isobaric. Calculate the change in enthalpy in kilocalories and in joules. (The specific heats at constant pressure of ice, liquid water, and steam are 0.55, 1.00, and 0.48 kcal~kg$^{-1}$,\ednote{The unit is meant to be kcal~kg$^{-1}$~K$^{-1}$.} respectively.)
+\end{problem}
+
+\begin{problem}{4-14}
+An automobile tire is inflated to a pressure of 270~kPa at the beginning of a trip. After three hours of high-speed driving the pressure is 300~kPa. What is the internal energy change of the air in the tire between pressure measurements? Assume that air is an ideal gas with a constant specific heat capacity $c_v=5R/2$ and that the internal volume of the tire remains constant at 0.057~m$^3$.
+\end{problem}
+
+% Source PDF 80
+\origpage{66}%
+\begin{problem}{4-15}
+Shortly after detonation the fireball of a uranium fission bomb consists of a sphere of gas of radius 15~m and temperature $3\times10^5$~K. Assuming that the expansion is adiabatic and that the fireball remains spherical, estimate the radius of the ball when the temperature is 3000~K. (Take $\gamma=1.4$.)
+\end{problem}

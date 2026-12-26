@@ -1,0 +1,25 @@
+% scan page 91
+\begin{tikzpicture}[scan]
+  \draw[axis] (450,1307) -- (450,923);
+  \draw[axis] (450,1307) -- (847.5,1307);
+  \draw[curve,mid arrow=0.499] (529.2,986.2) .. controls (587.1,1060.7) and (660,1087) .. (791.6,1134.5);
+  \draw[curve,mid arrow=0.476] (793.9,1275.7) .. controls (693.2,1270.1) and (600.3,1214.3) .. (516.8,1161.2);
+  \draw[curve,mid arrow=0.470] (589,1225.9) .. controls (569.2,1146.7) and (553.5,1064.9) .. (545.9,983.4);
+  \draw[curve,mid arrow=0.560] (708.1,1060.2) .. controls (715.5,1134) and (726,1211) .. (746.7,1283.2);
+  \draw[line width=1.1pt] plot[domain=0:4,samples=97,variable=\t] ({616.8+6.7*sin(360*\t)},{969+10.8*\t});
+  \draw[line width=1.1pt,-{Latex[open,length=8pt,width=5.6pt,line width=.6pt]}] (616.8,1012.2) -- (616.8,1043);
+  \draw[line width=1.1pt] plot[domain=0:4,samples=97,variable=\t] ({603.3+6.7*sin(360*\t)},{1225+10.8*\t});
+  \draw[line width=1.1pt,-{Latex[open,length=8pt,width=5.6pt,line width=.6pt]}] (603.3,1268.2) -- (603.3,1299);
+  \node[lab,anchor=base] at (451,909) {$P$};
+  \node[lab,anchor=base west] at (855,1314) {$V$};
+  \node[lab,anchor=base] at (616.5,960) {$Q_2$};
+  \node[lab,anchor=base west] at (615.5,1266) {$Q_1$};
+  \node[lab,anchor=base] at (537,1020.5) {$a$};
+  \node[lab,anchor=base] at (727,1100) {$b$};
+  \node[lab,anchor=base] at (754,1262) {$c$};
+  \node[lab,anchor=base] at (569,1223) {$d$};
+  \node[lab,anchor=base east] at (548.5,1094) {(adiabat)};
+  \node[lab,anchor=base west] at (748.5,1179) {(adiabat)};
+  \node[lab,anchor=base west] at (798.5,1143) {$T_2$};
+  \node[lab,anchor=base west] at (802,1281) {$T_1$};
+\end{tikzpicture}

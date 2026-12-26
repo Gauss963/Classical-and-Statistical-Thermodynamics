@@ -1,0 +1,11 @@
+% scan page 104
+\begin{tikzpicture}[scan]
+\filldraw[fill=Wall,even odd rule] (446,139.5) rectangle (806,354) (474,169) rectangle (777.7,323.7);
+\draw[curve] (626.2,169) -- (626.2,323.7);
+\foreach \x/\y in {532.7/196.8,605.9/190.0,506.8/232.7,568.6/240.5,598.6/273.6,503.2/290.9,564.5/292.3}
+  \draw (\x,\y) circle (8.8);
+\draw[pointer] (481,374) -- (548,300);
+\draw[pointer] (768,368) -- (700.5,295);
+\node[lab,anchor=base] at (462,390) {gas};
+\node[lab,anchor=base] at (768.5,389) {vacuum};
+\end{tikzpicture}

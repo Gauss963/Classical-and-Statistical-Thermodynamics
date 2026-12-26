@@ -1,0 +1,587 @@
+% Source PDF 121
+\chapter{Applications of the Second Law}\label{ch:7}
+\origpage{107}%
+\begin{opening}
+\opensec{7.1}{Entropy Changes in Reversible Processes}
+\opensec{7.2}{Temperature-Entropy Diagrams}
+\opensec{7.3}{Entropy Change of the Surroundings for a Reversible Process}
+\opensec{7.4}{Entropy Change for an Ideal Gas}
+\opensec{7.5}{The \textit{Tds} Equations}
+\opensec{7.6}{Entropy Change in Irreversible Processes}
+\opensec{7.7}{Free Expansion of an Ideal Gas}
+\opensec{7.8}{Entropy Change for a Liquid or Solid}
+\end{opening}
+% Source PDF 122
+\origpage{108}%
+% Source PDF 123
+\origpage{109}%
+\sect{Entropy Changes in Reversible Processes}{ENTROPY CHANGES IN REVERSIBLE PROCESSES}
+
+To illustrate the calculation of the entropy change, we first consider reversible processes. In terms of specific quantities, the first law for a reversible process is
+\begin{equation}
+  \dbar q_r = du + P\,dv, \eqn{7.1}
+\end{equation}
+or
+\begin{equation}
+  \frac{\dbar q_r}{T} = \frac{du}{T} + \frac{P}{T}\,dv = ds. \eqn{7.2}
+\end{equation}
+We shall examine some special cases.
+\begin{enumerate}
+\item Adiabatic process: $\dbar q_r = 0$, $ds = 0$, $s = \text{constant}$. A reversible adiabatic process is an \emph{isentropic} (constant entropy) process. We note in passing that an irreversible adiabatic process is not isentropic.
+\item Isothermal process:
+\begin{equation}
+  s_2 - s_1 = \int_1^2 \frac{\dbar q_r}{T} = \frac{q_r}{T}. \eqn{7.3}
+\end{equation}
+\item Isothermal (and isobaric) change of phase:
+\begin{equation}
+  s_2 - s_1 = \frac{l}{T}. \eqn{7.4}
+\end{equation}
+Here $l$ is the latent heat of transformation.
+\item Isochoric process: We assume that $u = u(v, T)$ in general. Since $v = \text{constant}$ in an isochoric process, $u = u(T)$, as for an ideal gas, and $du = c_v\,dT$. Thus
+\[
+  s_2 - s_1 = \int_1^2 c_v\,\frac{dT}{T}.
+\]
+% Source PDF 124
+\origpage{110}%
+If $c_v$ is constant over the temperature range $T_2 - T_1$, we have
+\begin{equation}
+  s_2 - s_1 = c_v \ln\left(\frac{T_2}{T_1}\right). \eqn{7.5}
+\end{equation}
+\item Isobaric process: It is convenient to use the specific enthalpy in an isobaric process. Since
+\begin{gather*}
+  h = u + Pv,\\
+  dh = du + P\,dv + v\,dP.
+\end{gather*}
+Substitution in Equation~\er{7.2} yields
+\[
+  \frac{\dbar q_r}{T} = \frac{dh}{T} - \frac{v}{T}\,dP = ds.
+\]
+Assume $h = h(P, T)$ in general. Since $P = \text{constant}$ here, $h = h(T)$ only and $dh = c_P\,dT$. Then
+\begin{equation}
+  s_2 - s_1 = \int_1^2 c_P\,\frac{dT}{T} = c_P \ln\left(\frac{T_2}{T_1}\right), \eqn{7.6}
+\end{equation}
+if $c_P$ is constant.
+\end{enumerate}
+
+\sect{Temperature-Entropy Diagrams}{TEMPERATURE-ENTROPY DIAGRAMS}
+
+The total quantity of heat transferred in a reversible process from state 1 to state 2 is given by
+\[
+  q_r = \int_1^2 T\,ds.
+\]
+This equals the area under a curve in a $T$-$s$ diagram. For a reversible isothermal process $T$ is a constant and the curve is a horizontal line. For a reversible adiabatic (and isentropic) process, $ds = 0$ if $T \ne 0$ and the curve is a vertical line.
+
+Consider a $T$-$s$ diagram for a Carnot cycle (Figure~\fr{7.1}). Recall that $a \to b$ is an isothermal expansion, $b \to c$ an adiabatic expansion, $c \to d$ an isothermal compression, and $d \to a$ an adiabatic compression. It follows that the $T$-$s$ diagram is a simple rectangle for a Carnot cycle. The area under the curve is
+\[
+  \oint T\,ds = \oint \dbar q_r = q_{r_2} + q_{r_1}.
+\]
+% Source PDF 125
+\origpage{111}%
+Since $\oint du = 0$, it immediately follows that
+\[
+  w = \oint T\,ds = q_{r_2} + q_{r_1}.
+\]
+
+\begin{figure}[htbp]\centering\input{figures/fig7-01}\figcaption{7.1}{$T$-$s$ diagram for a Carnot cycle.}\end{figure}
+
+\sect{Entropy Change of the Surroundings for a Reversible Process}{ENTROPY CHANGE OF THE SURROUNDINGS FOR A REVERSIBLE PROCESS}
+
+In every process in which there is a reversible flow of heat between a system and its surroundings, the temperatures of the system and the surroundings are essentially equal, differing only by $dT$. The heat flow \emph{out of} the surroundings at every point is equal in magnitude and opposite in sign to the heat flow into the system (Figure~\fr{7.2}). Thus
+\[
+  ds_{\text{system}} + ds_{\text{surroundings}} = ds_{\text{universe}}.
+\]
+But\ednote{In the formula that follows, the subscript of the second term should be ``system'', and the exact differential $ds$ should have no bar.}
+\[
+  \left(\frac{\dbar q_r}{T + dT}\right)_{\!\text{surroundings}} \approx
+  -\left(\frac{\dbar q_r}{T}\right)_{\!\text{surroundings}} = (\dbar \mathrm{s})_{\text{surroundings}}.
+\]
+% Source PDF 126
+\origpage{112}%
+Thus\ednote{The vertical bars are printed so; $(ds)_{\text{surroundings}} = -(ds)_{\text{system}}$ is meant, with signs, not absolute values.}
+\[
+  |ds|_{\text{surroundings}} = -|ds|_{\text{system}} \quad\text{and}\quad |ds|_{\text{universe}} = 0.
+\]
+
+\begin{figure}[htbp]\centering\input{figures/fig7-02}\figcaption{7.2}{Heat flow into a system from its surroundings in a reversible process.}\end{figure}
+
+In any reversible process, the entropy change of the universe is always zero. This means that any change in entropy of the system will be accompanied by an entropy change in the surroundings equal in magnitude but opposite in sign. Entropy is conserved in a reversible process. Of course, only idealized processes are reversible; all natural processes are irreversible and entropy is not conserved in general.
+
+\sect{Entropy Change for an Ideal Gas}{ENTROPY CHANGE FOR AN IDEAL GAS}
+
+With $du = c_v\,dT$ in Equation~\er{7.2}, we have
+\begin{equation}
+  \frac{\dbar q_r}{T} = \frac{c_v\,dT}{T} + \frac{P}{T}\,dv = ds \eqn{7.7}
+\end{equation}
+for a reversible process. For an ideal gas, $P/T = R/v$, so
+\[
+  ds = c_v\,\frac{dT}{T} + R\,\frac{dv}{v}.
+\]
+Integrating, we have
+\begin{equation}
+  s_2 - s_1 = c_v \ln\left(\frac{T_2}{T_1}\right) + R \ln\left(\frac{v_2}{v_1}\right), \eqn{7.8}
+\end{equation}
+if $c_v$ is constant. In any thermal process, only the \emph{change} in entropy is important. In chemistry, however, it is important to be able to assign an absolute value to the entropy. Statistical thermodynamics will make such an assignment possible.
+
+Although Equation~\er{7.8} holds only for an ideal gas, it has characteristics typical of practically all solids, liquids, and gases: (1) if only the temperature is varied, the higher the temperature rise, the greater the increase in entropy; (2) if only the volume is varied, the larger the volume expansion, the greater the entropy increase.
+
+The implications of these results are important. Consider the \emph{isentropic} expansion of a gas. An increase of volume provides a positive contribution to an entropy change. From a molecular point of view, the available energy levels of the system become more closely spaced as the volume increases and the molecules tend to become more randomly distributed among them. The entropy
+% Source PDF 127
+\origpage{113}%
+tends to increase. To keep the entropy constant, there must be a compensating negative contribution to the entropy change, which is provided by a decrease in temperature. The drop in temperature that takes place when a gas expands adiabatically (and reversibly) may therefore be regarded as an effect that is needed to offset the volume increase, in order to keep the entropy constant.
+
+\sect{The \textit{Tds} Equations}{THE \textit{Tds} EQUATIONS}
+
+From the combined first and second laws, expressed as
+\begin{equation}
+  T\,ds = du + P\,dv, \eqn{7.9}
+\end{equation}
+we can obtain some powerful results known as the ``$Tds$ equations.'' They involve writing the specific entropy as a function of two independent coordinates, that is, two of the three fundamental state variables $P$, $v$, and $T$. The equations are:
+\begin{gather}
+  T\,ds = c_v\,dT + T\pdc{P}{T}{v} dv = c_v\,dT + \frac{T\beta}{\kappa}\,dv, \; (s = s(T, v)) \eqn{7.10}\\[1ex]
+  T\,ds = c_P\,dT - T\pdc{v}{T}{P} dP = c_P\,dT - Tv\beta\,dP, \; (s = s(T, P)) \eqn{7.11}\\[1ex]
+  T\,ds = c_P\pdc{T}{v}{P} dv + c_v\pdc{T}{P}{v} dP = \frac{c_P}{\beta v}\,dv + \frac{c_v\kappa}{\beta}\,dP. \; (s = s(v, P)) \eqn{7.12}
+\end{gather}
+
+The $Tds$ equations have a variety of uses: (1) they give the heat transferred in a reversible process ($\dbar q_r = T\,ds$); (2) the entropy can be obtained by dividing by $T$ and integrating; (3) the equations express the heat flow or entropy in terms of measurable properties such as $c_P$, $\beta$, $\kappa$, $T$, etc; (4) they can be used to determine the difference in the specific heat capacities $c_P$ and $c_v$; and (5) the equations can provide relations between pairs of coordinates in a reversible adiabatic process in which $ds = 0$.
+
+The derivation of the $Tds$ equations is straightforward. The key is noting that the entropy is a state variable whose partial derivatives satisfy the condition for an exact differential. The first $Tds$ equation was essentially derived in Section~\sr{6.7} in the steps leading to Equation~\er{6.26}, from which the final result can easily be found. Here we shall derive the second $Tds$ equation and leave the derivation of the third as a problem.
+
+Let $T$ and $P$ be the independent variables. Then
+\[
+  T\,ds = du + P\,dv.
+\]
+% Source PDF 128
+\origpage{114}%
+The enthalpy is $h \equiv u + Pv$, so that
+\[
+  du = dh - P\,dv - v\,dP.
+\]
+Thus
+\[
+  T\,ds = dh - v\,dP = \pdc{h}{T}{P} dT + \pdc{h}{P}{T} dP - v\,dP,
+\]
+or
+\begin{equation}
+  ds = \frac{1}{T}\pdc{h}{T}{P} dT + \frac{1}{T}\left[\pdc{h}{P}{T} - v\right] dP. \eqn{7.13}
+\end{equation}
+With $s = s(T, P)$, we have
+\begin{equation}
+  ds = \pdc{s}{T}{P} dT + \pdc{s}{P}{T} dP. \eqn{7.14}
+\end{equation}
+Since $T$ and $P$ are independent, it follows that
+\begin{equation}
+  \pdc{s}{T}{P} = \frac{1}{T}\pdc{h}{T}{P} \eqn{7.15}
+\end{equation}
+and
+\begin{equation}
+  \pdc{s}{P}{T} = \frac{1}{T}\left[\pdc{h}{P}{T} - v\right]. \eqn{7.16}
+\end{equation}
+The differential $ds$ is exact. Therefore we can equate the mixed second-order partial derivatives of $s$:
+\[
+  \left[\frac{\partial}{\partial P}\pdc{s}{T}{P}\right]_T = \frac{\partial^2 s}{\partial P\,\partial T}
+  = \frac{\partial^2 s}{\partial T\,\partial P} = \left[\frac{\partial}{\partial T}\pdc{s}{P}{T}\right]_P.
+\]
+Substituting Equations \er{7.15} and \er{7.16} and carrying out the differentiation, we get
+\[
+  \frac{1}{T}\,\frac{\partial^2 h}{\partial P\,\partial T}
+  = \frac{1}{T}\left[\frac{\partial^2 h}{\partial T\,\partial P} - \pdc{v}{T}{P}\right]
+  - \frac{1}{T^2}\left[\pdc{h}{P}{T} - v\right].
+\]
+% Source PDF 129
+\origpage{115}%
+Two of the terms cancel, and we have
+\begin{equation}
+  \pdc{h}{P}{T} = -T\pdc{v}{T}{P} + v, \eqn{7.17}
+\end{equation}
+analogous, incidentally, to Equation~\er{6.26}.
+
+For a reversible process, $\spdc{h}{T}{P} = c_P$. Using this and Equation~\er{7.17} in Equation~\er{7.13}, we obtain the result
+\[
+  T\,ds = c_P\,dT - T\pdc{v}{T}{P} dP.
+\]
+Finally, since $\spdc{v}{T}{P} = v\beta$, we have
+\[
+  T\,ds = c_P\,dT - Tv\beta\,dP.
+\]
+
+As an example, suppose that one kilomole of an ideal gas undergoes a reversible isothermal change in pressure from $P_1$ to $P_2$. We wish to find the quantity of heat transferred in the process. For an ideal gas, $\beta = 1/T$. Thus
+\[
+  T\,ds = c_P{\underbrace{dT}_{0}} - v\,dP = -\frac{RT}{P}\,dP.
+\]
+Then
+\[
+  q_r = \int T\,ds = -RT\int_{P_1}^{P_2}\frac{dP}{P} = -RT\ln\left(\frac{P_2}{P_1}\right).
+\]
+Heat is absorbed if $P_2 < P_1$ and evolved if $P_2 > P_1$.
+
+An important application of the $Tds$ equations is the determination of $c_P - c_v$, the difference in the specific heat capacities of a given substance. Equating the first and second $Tds$ equations, we have
+\begin{equation}
+  c_P\,dT - Tv\beta\,dP = c_v\,dT + \frac{T\beta}{\kappa}\,dv. \eqn{7.18}
+\end{equation}
+Solving for $dT$, we get
+\[
+  dT = \frac{T\beta}{\kappa(c_P - c_v)}\,dv + \frac{Tv\beta}{(c_P - c_v)}\,dP
+  = \pdc{T}{v}{P} dv + \pdc{T}{P}{v} dP.
+\]
+% Source PDF 130
+\origpage{116}%
+Thus
+\[
+  \pdc{T}{v}{P} = \frac{T\beta}{\kappa(c_P - c_v)},
+\]
+and
+\[
+  \pdc{T}{P}{v} = \frac{Tv\beta}{(c_P - c_v)}.
+\]
+Solving the first equation for $c_P - c_v$ and using the reciprocal relation gives
+\[
+  c_P - c_v = \frac{T\beta}{\kappa}\pdc{v}{T}{P},
+\]
+or
+\begin{equation}
+  c_P - c_v = \frac{Tv\beta^2}{\kappa}. \eqn{7.19}
+\end{equation}
+The equation for $\spdc{T}{P}{v}$ gives the same result. This equation is noteworthy since $c_P$ is measured in experiments, whereas $c_v$ is difficult to measure but can be calculated from theory; the equation affords a comparison of the two. Also, the quantities on the right-hand side of the equation are all positive, showing that $c_P$ is always greater than $c_v$. It is left to the student to show that $c_P - c_v = R$ for an ideal gas.
+
+Equation~\er{7.19} can be used to calculate the specific heat capacity $c_v$ of a solid. As an example, let us calculate $c_v$ for copper at 1000~K. At atmospheric pressure, $c_P = 29 \times 10^3\unit{J\,kilomole^{-1}\,K^{-1}}$, $\beta = 6.5 \times 10^{-5}\unit{K^{-1}}$, and $\kappa = 9.5 \times 10^{-12}\unit{Pa^{-1}}$. The specific volume in $\mathrm{m^3\,kilomole^{-1}}$ can be found from the atomic weight of copper and its density:
+\[
+  v = \frac{V}{n} = \frac{m}{n\rho} = \frac{63.6\unit{kg\,kilomole^{-1}}}{8.96 \times 10^3\unit{kg\,m^{-3}}}
+  = 7.1 \times 10^{-3}\unit{m^3\,kilomole^{-1}}.
+\]
+Hence
+\begin{align*}
+  c_v = c_P - \frac{Tv\beta^2}{\kappa}
+  &= 29 \times 10^3 - \frac{(1000)(7.1 \times 10^{-3})(6.5 \times 10^{-5})^2}{9.5 \times 10^{-12}}\\[.5ex]
+  &= 29 \times 10^3 - 3.2 \times 10^3 \approx 26 \times 10^3\unit{J\,kilomole^{-1}\,K^{-1}}.
+\end{align*}
+% Source PDF 131
+\origpage{117}%
+This high-temperature value is very nearly equal to $3R$, a result that will be explored in detail in Chapter~\chr{16}.
+
+Finally, we consider a reversible adiabatic process $ds = 0$. Equation~\er{7.12} gives
+\begin{equation}
+  \frac{c_P}{\beta v}\,dv = -\frac{c_v\kappa}{\beta}\,dP, \eqn{7.20}
+\end{equation}
+or
+\[
+  -\frac{1}{v}\pdc{v}{P}{s} = \kappa\,\frac{c_v}{c_P} = \frac{\kappa}{\gamma}.
+\]
+In analogy with the isothermal compressibility $\kappa$ we introduce the adiabatic compressibility
+\begin{equation}
+  \kappa_s \equiv -\frac{1}{v}\pdc{v}{P}{s} = \frac{\kappa}{\gamma}. \eqn{7.21}
+\end{equation}
+Since $\gamma > 1$, $\kappa_s < \kappa$; the adiabatic compressibility is less than the isothermal compressibility because the increase in pressure causes the temperature to rise. The temperature increase, in turn, results in an expansion that partially offsets the compression associated with the pressure increase. It follows that in the adiabatic case the volume change is less and $\kappa_s$ is smaller.
+
+It is interesting to note that the speed of sound in a gas is given by
+\begin{equation}
+  c = \sqrt{\frac{1}{\rho\kappa_s}} = \sqrt{\frac{\gamma}{\rho\kappa}}, \eqn{7.22}
+\end{equation}
+where $\rho$ is the density of the gas. The adiabatic compressibility is used since the process of compression and rarefaction takes place very fast; there is no time for heat to be exchanged with the surroundings.
+
+Using Equation~\er{7.22}, we can estimate the speed of sound in air. If air is regarded as an ideal diatomic gas, then $\gamma \approx 1.4$, $\kappa \approx 1/P \approx 10^{-5}\unit{Pa^{-1}}$ for atmospheric pressure, and $\rho \approx 1.2\unit{kg\,m^{-3}}$. Thus
+\[
+  c = \left[\frac{1.4}{(1.2)(10^{-5})}\right]^{1/2} \approx 340\unit{m\,s^{-1}}.
+\]
+This compares favorably with the measured value of $343\unit{m\,s^{-1}}$ at 20\degC.
+
+% Source PDF 132
+\origpage{118}%
+\sect{Entropy Change in Irreversible Processes}{ENTROPY CHANGE IN IRREVERSIBLE PROCESSES}
+
+How do we calculate the entropy change for an irreversible process when the entropy is only defined in terms of reversible heat flow? We resort again to an earlier argument. The entropy is a state variable, and the entropy difference is the same between any two equilibrium states regardless of the nature of the process. Thus, we can find $\Delta s$ for an irreversible process by choosing any convenient reversible path from the initial to the final state and be certain that it is equal to the change produced by the actual, irreversible path.
+
+Consider the example of Figure~\fr{7.3}. A body at temperature $T_1$ is in thermal contact with a single reservoir at temperature $T_2$ with $T_2 > T_1$. The system is allowed to come to thermal equilibrium with the reservoir. The process is \emph{irreversible} since there is a finite temperature difference; the process cannot be reversed by an infinitesimal change. We assume that the process is \emph{isobaric}. Then
+\[
+  \dbar q_r = c_P\,dT - v{\underbrace{dP}_{=0}}.
+\]
+Here we are using an equation representing the first law for a \emph{reversible} process. That is, we are effecting a simple heat exchange by bringing up a whole series of reservoirs between $T_1$ and $T_2$ (keeping the pressure constant) in such a way that the body passes through a series of equilibrium states. Then
+\[
+  ds = \frac{\dbar q_r}{T} = c_P\,\frac{dT}{T},
+\]
+so that
+\[
+  (\Delta s)_{\text{body}} = c_P \ln\left(\frac{T_2}{T_1}\right),
+\]
+% Source PDF 133
+\origpage{119}%
+while
+\[
+  (\Delta s)_{\text{reservoir}} = -\frac{|q_r|}{T_2} = -c_P\,\frac{(T_2 - T_1)}{T_2}.
+\]
+As far as the reservoir is concerned, the process is isothermal (the temperature of the reservoir remains constant) as well as isobaric. The heat flow out of the reservoir is $-c_P(T_2 - T_1)$.
+
+\begin{figure}[htbp]\centering\input{figures/fig7-03}\figcaption{7.3}{Body initially at temperature $T_1$ in thermal contact with a reservoir at temperature $T_2$.}\end{figure}
+
+Now
+\[
+  (\Delta s)_{\text{universe}} = (\Delta s)_{\text{body}} + (\Delta s)_{\text{reservoir}},
+\]
+or
+\begin{equation}
+  (\Delta s)_{\text{universe}} = c_P\left[\ln\left(\frac{T_2}{T_1}\right) - \frac{T_2 - T_1}{T_2}\right]. \eqn{7.23}
+\end{equation}
+It is easily seen that the entropy of the universe will always increase, whether $T_2 > T_1$ or $T_2 < T_1$. Let $x = T_2/T_1$. Then the term in brackets can be written
+\[
+  \left[\ln\left(\frac{T_2}{T_1}\right) - \frac{T_2 - T_1}{T_2}\right] = \ln x - \left(1 - \frac{1}{x}\right) \equiv f(x).
+\]
+Taking the derivative of $f(x)$ and setting it equal to zero shows that the function has a maximum or a minimum at $x = 1$, where the function is zero. At $x = 1$ the second derivative is positive, so the extreme value is a minimum. Hence $f(x)$ is always positive except when $T_2 = T_1$, in which case there is no heat exchange at all.
+
+In the example, the increase in entropy of the body is larger than the decrease in entropy of the reservoir and the entropy of the universe is greater at the end of the process than at the beginning. In all real changes, the entropy will always increase; in other words, entropy is \emph{created} in the process. The additional entropy is an onus that the actual universe must bear. For an indefinitely expanding universe, there is no known process that can cause the entropy to decrease.\fn{However, a universe that expands without limit is different from a finite, closed system. There is no final equilibrium state and energy conservation may not apply.}
+
+To illustrate the calculation of entropy changes in irreversible processes, we consider the following examples.
+
+\example{EXAMPLE 1}
+Suppose that 0.5~kg of water at 90\degC{} is cooled to 20\degC, the temperature of the surrounding room. The specific heat capacity at constant pressure of water is
+% Source PDF 134
+\origpage{120}%
+$4180\unit{J\,kg^{-1}\,K^{-1}}$. The change in entropy of the system (the water) is the change that would occur if the water were cooled reversibly from $T_1 = 363\unit{K}$ to $T_2 = 293\unit{K}$:
+\begin{align*}
+  (\Delta S)_{\text{system}} &= \int \frac{\dbar Q_r}{T} = mc_P\int_{T_1}^{T_2}\frac{dT}{T} = mc_P \ln\left(\frac{T_2}{T_1}\right)\\
+  &= (0.5)(4180)\ln\left(\frac{293}{363}\right) = -448\unit{J\,K^{-1}}.
+\end{align*}
+The entropy of the system decreases. The change in entropy of the surroundings is equal to the heat transferred to the room divided by the temperature of the room, which remains constant. The sign is positive since the heat flows \emph{into} the room:\ednote{In the two formulas that follow, $\Delta s$ is printed for the total entropy change $\Delta S$.}
+\begin{align*}
+  (\Delta s)_{\text{surroundings}} &= -\frac{mc_P}{T_2}\int_{T_1}^{T_2} dT = mc_P\left(\frac{T_1 - T_2}{T_2}\right)\\
+  &= (0.5)(4180)\,\frac{(363 - 293)}{293} = +499\unit{J\,K^{-1}}.
+\end{align*}
+Therefore
+\[
+  (\Delta s)_{\text{universe}} = (\Delta s)_{\text{system}} + (\Delta s)_{\text{surroundings}} = -448 + 499 = +51\unit{J\,K^{-1}}.
+\]
+The entropy of the universe has increased.
+\exampleend
+
+\example{EXAMPLE 2}
+Heat $Q = 4 \times 10^5\unit{J}$ flows through a diathermal wall separating a high temperature heat reservoir at $T_H = 500\unit{K}$ from a low temperature heat reservoir at $T_L = 200\unit{K}$. The pair of reservoirs constituting the system is thermally insulated from its surroundings. Then
+\begin{align*}
+  (\Delta S)_{\text{universe}} &= (\Delta S)_{\text{system}} = (\Delta S)_{\text{reservoir }H} + (\Delta S)_{\text{reservoir }L}\\
+  &= -\frac{Q_r}{T_H} + \frac{Q_r}{T_L} = -\frac{4 \times 10^5}{500} + \frac{4 \times 10^5}{200} = +1200\unit{J\,K^{-1}}.
+\end{align*}
+Note that if the two reservoirs are at the same temperature, no heat is exchanged and $(\Delta S)_{\text{universe}} = 0$.
+\exampleend
+
+% Source PDF 135
+\origpage{121}%
+\example{EXAMPLE 3}
+A 5~kg mass falls to the ground from a height of 50~m. The temperature is constant at 20\degC. The process is irreversible but we can imagine the mass being slowly and reversibly lowered by a string and pulley arrangement. Since no heat exchange is involved, $(\Delta S)_{\text{system}} = 0$, but
+\begin{align*}
+  (\Delta S)_{\text{universe}} = (\Delta S)_{\text{surroundings}} &= \frac{W_r}{T} = \frac{mgh}{T}\\[1ex]
+  &= \frac{(5)(9.8)(50)}{293} = +8.36\unit{J\,K^{-1}}.
+\end{align*}
+We note that for the surroundings, which are unchanged if the mass is small,
+\[
+  T(\Delta S) = Q_r = \Delta U + W_r = 0 + mgh.
+\]
+\exampleend
+
+\sect{Free Expansion of an Ideal Gas}{FREE EXPANSION OF AN IDEAL GAS}
+
+We have seen that in the free expansion of an ideal gas, $du = 0$ and $\dbar q = 0$ so that $\dbar w = 0$ also. Referring to Figure~\fr{7.4}, we observe that the equations describing the equilibrium end states are
+\[
+  P_0 = \frac{RT_0}{v_0} \quad\text{and}\quad P_1 = \frac{RT_1}{v_1}.
+\]
+A reversible isothermal process would be described by the equation $Pv = \text{constant}$ or $P_0v_0 = P_1v_1$. However, the latter equation does \emph{not} describe the free expansion because $P_1$ is initially zero \emph{and} the process is irreversible.
+
+\begin{figure}[htbp]\centering\input{figures/fig7-04}\figcaption{7.4}{Free expansion of an ideal gas: (a) initial state; and (b) final state.}\end{figure}
+
+% Source PDF 136
+\origpage{122}%
+Nonetheless, the entropy change can be calculated by assuming that a reversible, isothermal expansion takes place between the initial and final states of the system. Thus,
+\[
+  ds = {\underbrace{c_v\,\frac{dT}{T}}_{=0}} + R\,\frac{dv}{v},
+\]
+so
+\begin{equation}
+  (\Delta s)_{\text{system}} = R \ln\left(\frac{v_1}{v_0}\right), \eqn{7.24}
+\end{equation}
+and
+\begin{equation}
+  (\Delta s)_{\text{universe}} = (\Delta s)_{\text{system}} > 0, \eqn{7.25}
+\end{equation}
+since the system is isolated (adiabatically insulated). In an irreversible free expansion, the available energy levels become more closely spaced, leading to greater randomness and increased entropy.
+
+We note that in a reversible, isothermal expansion, the work done would be
+\[
+  w_r = RT_0 \ln\left(\frac{v_1}{v_0}\right).
+\]
+Since $du = 0$, $w_r = q_r$, so that
+\[
+  \Delta s = \frac{q_r}{T_0} = R \ln\left(\frac{v_1}{v_0}\right).
+\]
+In a free expansion no work is done but the change in entropy in the irreversible process is as if work \emph{were} done in a reversible, isothermal process between the same end points.
+
+If the situation involves the mixing of gases ($P_1 \ne 0$), the problem is quite different and will be treated in Section~\sr{9.5}.
+
+\sect{Entropy Change for a Liquid or Solid}{ENTROPY CHANGE FOR A LIQUID OR SOLID}
+
+The equation of state of a liquid or solid is, to a first approximation,
+\begin{equation}
+  v = v_0[1 + \beta(T - T_0) - \kappa(P - P_0)] \eqn{7.26}
+\end{equation}
+% Source PDF 137
+\origpage{123}%
+(see Section~\sr{2.5}). The second $Tds$ equation is:
+\begin{equation}
+  T\,ds = c_P\,dT - T\pdc{v}{T}{P} dP. \eqn{7.27}
+\end{equation}
+Setting
+\[
+  \pdc{v}{T}{P} = v_0\beta,
+\]
+we obtain
+\[
+  ds = c_P\,\frac{dT}{T} - v_0\beta\,dP.
+\]
+Integrating, we have
+\begin{equation}
+  s - s_0 = c_P \ln\left(\frac{T}{T_0}\right) - v_0\beta(P - P_0). \eqn{7.28}
+\end{equation}
+The entropy increases if the temperature increases and decreases if the pressure increases.
+
+\problems
+
+\begin{problem}{7-1}
+The latent heat of fusion of ice at a pressure of 1~atm and 0\degC{} is $3.348 \times 10^5\unit{J\,kg^{-1}}$. The density of ice under these conditions is $917\unit{kg\,m^{-3}}$ and the density of water is $999.8\unit{kg\,m^{-3}}$. If 1~kilomole of ice is melted, what will be
+\begin{parts}
+\item the work done?
+\item the change in internal energy?
+\item the change in entropy?
+\end{parts}
+\end{problem}
+
+\begin{problem}{7-2}
+Ten kg of water at 20\degC{} is converted to ice at $-10$\degC{} by being put in contact with a reservoir at $-10$\degC. The process takes place at constant pressure. The heat capacities at constant pressure of water and ice are 4180 and $2090\unit{kg^{-1}\,K^{-1}}$,\ednote{The joule is missing: $\mathrm{J\,kg^{-1}\,K^{-1}}$ is meant.} respectively. The heat of fusion of water is ${3.35 \times 10^5}\unit{J\,kg^{-1}}$. Calculate the change in entropy of the universe.
+\end{problem}
+
+\begin{problem}{7-3}
+Calculate the change in the entropy of the universe as a result of each of the following processes:
+\begin{parts}
+\item A copper block of mass 0.4~kg and heat capacity $150\unit{J\,K^{-1}}$ at 100\degC{} is placed in a lake at 10\degC.
+% Source PDF 138
+\origpage{124}%
+\item The same block at 10\degC{} is dropped from a height of 100~m into the lake.
+\item Two similar blocks at 100\degC{} and 10\degC{} are joined together. (Hint: See Problem~\probr{7-8}.)
+\item One kilomole of a gas at 0\degC{} is expanded reversibly and isothermally to twice its initial volume.
+\item One kilomole of a gas at 0\degC{} is expanded reversibly and adiabatically to twice its initial volume.
+\end{parts}
+\end{problem}
+
+\begin{problem}{7-4}
+Suppose that the specific heat capacity $c_P$ of the body discussed in Section~\sr{7.6} of the text is $10\unit{J\,kg^{-1}\,K^{-1}}$ and $T_1 = 200\unit{K}$. Assume that the mass of the body is 1~kg.
+\begin{parts}
+\item Calculate the change in entropy of the body and of the reservoir if $T_2 = 400\unit{K}$.
+\item Make the same calculations for $T_2 = 100\unit{K}$.
+\item Find the entropy change of the universe in both cases.
+\end{parts}
+\end{problem}
+
+\begin{problem}{7-5}
+One kilomole of an ideal gas undergoes a free expansion, tripling its volume. What is the entropy change of
+\begin{parts}
+\item the gas?
+\item the universe?
+\end{parts}
+\end{problem}
+
+\begin{problem}{7-6}
+An ideal gas has a specific heat given by $c_v = A + BT$, where $A$ and $B$ are constants. Show that the change in entropy per kilomole in going from state $(v_1, T_1)$ to state $(v_2, T_2)$ is
+\[
+  \Delta s = A \ln\left(\frac{T_2}{T_1}\right) + B(T_2 - T_1) + R \ln\left(\frac{v_2}{v_1}\right).
+\]
+\end{problem}
+
+\begin{problem}{7-7}
+A 50~kg bag of sand at 25\degC{} falls 10~m onto the pavement and comes to an abrupt stop. Neglect any transfer of heat between the sand and the surroundings and assume that the thermal capacity of the sand is so large that its temperature is unchanged.
+\begin{parts}
+\item What is the dissipative work done on the sand?
+\item What is the change in the internal energy of the sand?
+\item What is the entropy change associated with this $\Delta U$ at constant $T$? (The sand does no work as it deforms when it hits the pavement; only its shape changes, not its volume.)
+\end{parts}
+\end{problem}
+
+\begin{problem}{7-8}
+Two equal quantities of water, each of mass $m$ and at temperatures $T_1$ and $T_2$, are adiabatically mixed together, the pressure remaining constant.
+\begin{parts}
+\item Show that the entropy change of the universe is
+\[
+  \Delta S = 2mc_P \ln\left(\frac{T_1 + T_2}{2\sqrt{T_1T_2}}\right),
+\]
+where $c_P$ is the specific heat capacity of the water at constant pressure.
+\item Show that $\Delta S > 0$ for any finite temperatures $T_1$ and $T_2$. (Hint: $(a - b)^2 > 0$ for all real $a$ and $b$.)
+\end{parts}
+\end{problem}
+
+\begin{problem}{7-9}
+Two identical blocks of copper are held at constant volume with a constant heat capacity $C_V = 380\unit{J\,K^{-1}}$. One is at an initial temperature of 320~K, the other at a temperature of 280~K. The two blocks are thermally isolated and placed in contact with each other. What is the entropy change of the system?
+\end{problem}
+
+% Source PDF 139
+\origpage{125}%
+\begin{problem}{7-10}
+\begin{parts}
+\item Assuming that $P$ and $v$ are independent, show that in a reversible process,
+\[
+  \pdc{s}{P}{v} = \frac{c_v}{T}\pdc{T}{P}{v}
+\]
+and
+\[
+  \pdc{s}{v}{P} = \frac{c_P}{T}\pdc{T}{v}{P}.
+\]
+\item Use these results to derive the third $Tds$ equation (Equation~\er{7.12}).
+\end{parts}
+\end{problem}
+
+\begin{problem}{7-11}
+Use the first $Tds$ equation to calculate the entropy for a van der Waals gas.
+\end{problem}
+
+\begin{problem}{7-12}
+Calculate the difference in the specific heat capacities $c_P - c_v$ of copper at 300~K. Take $\beta = 4.9 \times 10^{-5}\unit{K^{-1}}$, $\kappa = 7.7 \times 10^{-12}\unit{Pa^{-1}}$, and $v = 7.1 \times 10^{-3}\unit{m^3\,kilomole^{-1}}$. How does your answer differ from the result of Section~\sr{7.5}?
+\end{problem}
+
+\begin{problem}{7-13}
+\begin{parts}
+\item Show that the difference between the isothermal and adiabatic compressibilities is
+\[
+  \kappa - \kappa_s = \frac{Tv\beta^2}{c_P}.
+\]
+\item What is this difference for a monatomic ideal gas?
+\end{parts}
+\end{problem}
+
+\begin{problem}{7-14}
+Using the fact that $dv/v$ is an exact differential, prove that
+\[
+  \pdc{\beta}{P}{T} = -\pdc{\kappa}{T}{P}.
+\]
+\end{problem}
+
+\begin{problem}{7-15}
+\begin{parts}
+\item Show that the Joule coefficient may be written
+\[
+  \eta \equiv \pdc{T}{v}{u} = \frac{1}{c_v}\left(P - \frac{T\beta}{\kappa}\right).
+\]
+\item Show that the Joule--Thomson coefficient may be written
+\[
+  \mu \equiv \pdc{T}{P}{h} = \frac{v}{c_P}(T\beta - 1).
+\]
+\item Using these results, find $\eta$ and $\mu$ for a van der Waals gas and show that both are zero for an ideal gas.
+\end{parts}
+\end{problem}
+
+\begin{problem}{7-16}
+Calculate the velocity of sound in liquid $\mathrm{He^4}$ using Equation~\er{7.22}. Take $\gamma = 1.48$, $\rho = 162\unit{kg\,m^{-3}}$, and $\kappa = 9.43 \times 10^{-8}\unit{Pa^{-1}}$.
+\end{problem}
+
+\begin{problem}{7-17}
+\begin{parts}
+\item The temperature of a block of copper is increased from $T_0$ to $T$ without any appreciable change in its volume. Show that the change in its specific entropy is
+\[
+  \Delta s = c_P \ln\left(\frac{T}{T_0}\right) - \frac{v_0\beta^2}{\kappa}(T - T_0).
+\]
+\item Calculate $\Delta s$ in units of $\mathrm{J\,kg^{-1}\,K^{-1}}$ if the temperature increases from 300~K to 310~K. Take $c_P = 390\unit{J\,kg^{-1}\,K^{-1}}$, $\beta = 4.9 \times 10^{-5}\unit{K^{-1}}$, and $\kappa = 7.7 \times 10^{-12}\unit{Pa^{-1}}$. The density of copper is $9.85 \times 10^3\unit{kg\,m^{-3}}$.\ednote{Section~\sr{7.5} gives $8.96 \times 10^3\unit{kg\,m^{-3}}$, which is the correct density.}
+\end{parts}
+\end{problem}
+% Source PDF 140
+\origpage{126}%

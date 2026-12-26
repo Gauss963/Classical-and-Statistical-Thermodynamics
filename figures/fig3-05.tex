@@ -1,0 +1,27 @@
+% scan page 55
+\begin{tikzpicture}[scan]
+  \fill[Wall] (373,193.5) rectangle (654,530);
+  \draw[curve,fill=white] (428,224) -- (598,224) .. controls (611,224) and (622,235) .. (622,250) -- (622,477)
+    .. controls (622,491) and (611,503) .. (597,503) -- (429,503) .. controls (415,503) and (404.3,491) .. (404.3,476)
+    -- (404.3,250) .. controls (404.3,235) and (415,224) .. (428,224) -- cycle;
+  % surface of the fluid, left and right of the shaft
+  \begin{scope}
+    \clip (404.3,280) rectangle (507.7,320) (519,280) rectangle (622,320);
+    \draw[line width=.9pt] (405.6,296.3)
+    .. controls +(7.8,9.5) and +(-7.8,9.5) .. (431.4,296.3)
+    .. controls +(7.8,9.5) and +(-7.8,9.5) .. (457.2,296.3)
+    .. controls +(7.8,9.5) and +(-7.8,9.5) .. (483.1,296.3)
+    .. controls +(7.8,9.5) and +(-7.8,9.5) .. (509.0,296.3)
+    .. controls +(7.8,9.5) and +(-7.8,9.5) .. (534.8,296.3)
+    .. controls +(7.8,9.5) and +(-7.8,9.5) .. (560.7,296.3)
+    .. controls +(7.8,9.5) and +(-7.8,9.5) .. (586.5,296.3)
+    .. controls +(7.8,9.5) and +(-7.8,9.5) .. (612.4,296.3)
+    .. controls +(7.8,9.5) and +(-7.8,9.5) .. (638.2,296.3);
+  \end{scope}
+  % shaft and paddle
+  \fill[white] (507.7,137) rectangle (519,377);
+  \draw[line width=.9pt] (507.7,137) -- (507.7,376.5) -- (482.8,361.7) -- (482.8,401.3) -- (507.7,387.7)
+    -- (518.8,387.7) -- (543.5,401.3) -- (543.5,361.7) -- (518.8,376.5) -- (518.8,137);
+  \draw[line width=1.3pt,-{Latex[length=2.5mm,width=2mm]}] (526.5,148.5)
+    arc[start angle=-67.5,end angle=247.5,x radius=31.4,y radius=15.7];
+\end{tikzpicture}

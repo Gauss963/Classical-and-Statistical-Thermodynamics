@@ -1,0 +1,22 @@
+% scan page 162
+\begin{tikzpicture}[scan]
+  \fill[Fluid] (606.6,348.3) -- (625.5,310.3) -- (789.6,310.3) -- (771.6,348.3) -- cycle;
+  \draw[axis] (447,509) -- (447,174);
+  \draw[axis] (447,509) -- (964,509);
+  \begin{scope}[line width=1.6pt]
+    % isotherm T + dT
+    \draw (553.3,230) .. controls (555.7,241.6) and (593.7,310.3) .. (625.5,310.3) -- (789.6,310.3)
+      .. controls (800,310.3) and (854.9,320.5) .. (886.7,387.5);
+    % isotherm T
+    \draw (524.3,251.5) .. controls (540.3,285.8) and (572.6,348.3) .. (606.6,348.3) -- (771.6,348.3)
+      .. controls (780,348.3) and (854.8,378.2) .. (864.3,427);
+    % adiabats
+    \draw (606.6,348.3) -- (625.5,310.3) (771.6,348.3) -- (789.6,310.3);
+  \end{scope}
+  \draw[pointer] (716,268.5) -- (698,308.2);
+  \draw[pointer] (680.7,390) -- (699,350.6);
+  \node[lab] at (450.5,153) {$P$};
+  \node[lab] at (981,508.5) {$v$};
+  \node[lab] at (717.5,254.5) {$T+dT=\text{const.}$};
+  \node[lab] at (683.5,402.5) {$T=\text{const.}$};
+\end{tikzpicture}%

@@ -1,0 +1,21 @@
+% scan page 29
+\begin{tikzpicture}[scan]
+  \draw[axis] (217.5,1467.5) -- (217.5,1000);
+  \draw[axis] (217.5,1467.5) -- (880,1467.5);
+  \foreach \y/\t in {1087/373.8,1182.1/373.6,1277.3/373.4,1372.4/373.2}
+    {\draw (217.5,\y) -- (235,\y); \node[lab,anchor=east] at (206,\y) {\t};}
+  \node[lab,anchor=east] at (206,1467.5) {373.0};
+  \foreach \x/\t in {309.3/20,401.1/40,492.9/60,584.7/80,676.5/100,768.3/120}
+    {\draw (\x,1467.5) -- (\x,1449); \node[lab] at (\x,1490) {\t};}
+  \node[lab] at (217.5,1490) {0};
+  \draw[curve] (217.5,1398.8) -- (756,1108.5);
+  \draw[curve] (217.5,1398.8) -- (756,1320.5);
+  \draw[curve] (217.5,1398.8) -- (756,1382);
+  \draw[curve] (217.5,1398.8) -- (756,1404);
+  \node[lab,anchor=base west] at (761,1114) {O$_2$};
+  \node[lab,anchor=base west] at (761,1328) {N$_2$};
+  \node[lab,anchor=base west] at (761,1386) {H$_2$};
+  \node[lab,anchor=base west] at (761,1414) {He};
+  \node[lab,anchor=east] at (124,1277.3) {$T_s$(K)};
+  \node[lab] at (495,1562) {$P_{TP}$(torr)};
+\end{tikzpicture}

@@ -1,0 +1,41 @@
+% scan page 24
+\begin{tikzpicture}[scan]
+  % mercury in the vessel and in the tube
+  \fill[Fluid] (444,362) arc[start angle=180,end angle=360,x radius=18.7,y radius=9.5]
+    arc[start angle=180,end angle=360,x radius=18.7,y radius=9.5]
+    arc[start angle=180,end angle=360,x radius=18.7,y radius=9.5]
+    arc[start angle=180,end angle=360,x radius=18.7,y radius=9.5]
+    -- (593.6,264.5) arc[start angle=180,end angle=360,x radius=26,y radius=27] -- (645.6,362)
+    arc[start angle=180,end angle=360,x radius=19.05,y radius=10]
+    arc[start angle=180,end angle=360,x radius=19.05,y radius=10]
+    arc[start angle=180,end angle=360,x radius=19.05,y radius=10]
+    arc[start angle=180,end angle=360,x radius=19.05,y radius=10]
+    -- (798,461) .. controls (798,482) and (780,498.5) .. (762,498.5) -- (482,498.5)
+    .. controls (463,498.5) and (444,484) .. (444,461) -- cycle;
+  % vessel
+  \draw (444,325) -- (444,461) .. controls (444,484) and (463,498.5) .. (482,498.5) -- (762,498.5)
+    .. controls (780,498.5) and (798,482) .. (798,461) -- (798,325);
+  % surface of the mercury
+  \draw (444,362) arc[start angle=180,end angle=360,x radius=18.7,y radius=9.5]
+    arc[start angle=180,end angle=360,x radius=18.7,y radius=9.5]
+    arc[start angle=180,end angle=360,x radius=18.7,y radius=9.5]
+    arc[start angle=180,end angle=360,x radius=18.7,y radius=9.5];
+  \draw (645.6,362) arc[start angle=180,end angle=360,x radius=19.05,y radius=10]
+    arc[start angle=180,end angle=360,x radius=19.05,y radius=10]
+    arc[start angle=180,end angle=360,x radius=19.05,y radius=10]
+    arc[start angle=180,end angle=360,x radius=19.05,y radius=10];
+  % tube with the meniscus
+  \draw (593.6,467) -- (593.6,172.5) arc[start angle=180,end angle=360,x radius=26,y radius=27] -- (645.6,467);
+  \draw (593.6,264.5) arc[start angle=180,end angle=360,x radius=26,y radius=27];
+  % height h
+  \draw[thinline] (510,235) -- (560,235);
+  \draw[pointer] (535.4,286) -- (535.4,235.5);
+  \draw[thinline] (535.4,318) -- (535.4,352);
+  \node[lab] at (535.4,302) {$h$};
+  \draw[pointer] (739,268) -- (739,335);
+  \node[lab] at (739,250) {$P$};
+  \draw[pointer] (682,158) -- (635,189);
+  \node[lab,anchor=west] at (687,154) {vacuum};
+  \draw[pointer] (866,402) -- (799.5,402);
+  \node[lab,anchor=west] at (872,402) {mercury};
+\end{tikzpicture}

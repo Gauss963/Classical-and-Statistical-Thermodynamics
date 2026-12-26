@@ -1,0 +1,118 @@
+% Classical and Statistical Thermodynamics (Ashley H. Carter), cover recreated in TikZ.
+% Compile with XeLaTeX or pdfLaTeX (run twice for the page-anchored overlay).
+% Page size: A4.  Every letter of the condensed display face is drawn below as a TikZ
+% shape, so no font is needed.
+\documentclass{article}
+\usepackage[a4paper,margin=0pt]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+
+\definecolor{gold}{RGB}{214,167,37}
+
+% ====================== letters ======================
+% Letter units: y upwards, origin at the left edge on the baseline;
+% cap height 768, x-height 513.  One unit = \U on the title lines.
+\newlength\U \setlength\U{0.0424286mm}
+\newcommand\defglyph[2]{\expandafter\newcommand\csname glyph#1\endcsname{\fill #2;}}
+% \glyph{letter}{x}: place a letter on the current line
+\newcommand\glyph[2]{\begin{scope}[shift={(#2,0)}]\csname glyph#1\endcsname\end{scope}}
+% \setline{x mm}{baseline mm}{scale}{x/letter, ...}
+\newcommand\setline[4]{%
+  \begin{scope}[shift={(#1,#2)},x=#3\U,y=#3\U]
+    \foreach \gx/\gc in {#4} {\glyph{\gc}{\gx}}
+  \end{scope}}
+
+% ---------- capitals ----------
+\defglyph{A}{[even odd rule] (0,0) -- (108,768) -- (160,768) -- (268,0) -- (203,0) -- (182,150) -- (83,150) -- (63,0) -- cycle
+  (90,202) -- (175,202) -- (134,520) -- cycle}
+\defglyph{C}{(230,777) -- (185,777) .. controls (64,777) and (0,615) .. (0,384) .. controls (0,153) and (64,-9) .. (185,-9)
+  -- (230,-9) -- (230,46) -- (190,46) .. controls (112,46) and (72,183) .. (72,384)
+  .. controls (72,585) and (112,722) .. (190,722) -- (230,722) -- cycle}
+\defglyph{H}{(0,0) rectangle (70,768)  (181,0) rectangle (251,768)  (-25,267) rectangle (190,317)}
+\defglyph{S}{(148,783) .. controls (70,710) and (17,620) .. (17,520) .. controls (17,410) and (105,350) .. (105,235)
+  .. controls (105,160) and (65,85) .. (0,13) -- (38,-22) .. controls (125,65) and (175,150) .. (175,245)
+  .. controls (175,360) and (87,425) .. (87,535) .. controls (87,610) and (125,685) .. (183,748) -- cycle}
+\defglyph{T}{(0,768) -- (245,768) -- (245,715) -- (158,715) -- (158,0) -- (88,0) -- (88,715) -- (0,715) -- cycle}
+
+% ---------- lower case ----------
+\defglyph{a}{[even odd rule] (42,515) -- (95,517) .. controls (165,520) and (200,470) .. (200,385) -- (200,0) -- (140,0) -- (140,12)
+  .. controls (125,-2) and (108,-10) .. (90,-10) .. controls (35,-10) and (0,65) .. (0,170)
+  .. controls (0,285) and (55,378) .. (137,408) .. controls (134,445) and (118,466) .. (85,466) -- (42,465) -- cycle
+  (137,350) .. controls (90,315) and (64,250) .. (64,170) .. controls (64,95) and (80,45) .. (105,45)
+  .. controls (120,45) and (131,56) .. (137,73) -- cycle}
+\defglyph{c}{(173,517) -- (142,517) .. controls (51,517) and (0,408) .. (0,254) .. controls (0,100) and (51,-9) .. (142,-9)
+  -- (173,-9) -- (173,46) -- (148,46) .. controls (96,46) and (66,132) .. (66,254)
+  .. controls (66,376) and (96,467) .. (148,467) -- (173,467) -- cycle}
+\defglyph{d}{[even odd rule] (143,768) -- (210,768) -- (210,0) -- (146,0) -- (146,14) .. controls (132,-3) and (120,-10) .. (103,-10)
+  .. controls (42,-10) and (0,95) .. (0,235) .. controls (0,370) and (55,480) .. (143,510) -- cycle
+  (143,455) .. controls (92,415) and (62,330) .. (62,235) .. controls (62,120) and (85,45) .. (113,45)
+  .. controls (127,45) and (137,55) .. (143,73) -- cycle}
+\defglyph{e}{[even odd rule] (65,190) .. controls (78,100) and (112,46) .. (152,46) -- (163,46) -- (163,-9) -- (143,-9)
+  .. controls (58,-9) and (0,115) .. (0,265) .. controls (0,420) and (45,527) .. (112,527)
+  .. controls (170,527) and (208,475) .. (208,395) .. controls (208,290) and (155,210) .. (65,190) -- cycle
+  (65,245) .. controls (115,262) and (143,320) .. (143,400) .. controls (143,445) and (133,470) .. (112,470)
+  .. controls (84,470) and (62,390) .. (65,245) -- cycle}
+\defglyph{h}{(0,0) -- (0,768) -- (67,768) -- (67,505) .. controls (80,517) and (93,522) .. (108,522)
+  .. controls (170,522) and (206,465) .. (206,375) -- (206,0) -- (138,0) -- (138,385)
+  .. controls (138,440) and (125,468) .. (104,468) .. controls (87,468) and (74,455) .. (67,430) -- (67,0) -- cycle}
+\defglyph{i}{(0,0) rectangle (65,513)  (4,607) rectangle (63,705)}
+\defglyph{l}{(0,0) rectangle (66,768)}
+\defglyph{m}{(0,0) -- (0,513) -- (60,513) -- (60,500) .. controls (75,515) and (89,522) .. (105,522)
+  .. controls (132,522) and (153,510) .. (170,487) .. controls (190,511) and (212,524) .. (239,524)
+  .. controls (303,524) and (342,465) .. (342,375) -- (342,0) -- (275,0) -- (275,385) .. controls (275,440) and (261,468) .. (240,468)
+  .. controls (215,468) and (201,440) .. (201,385) -- (201,0) -- (135,0) -- (135,385) .. controls (135,440) and (123,468) .. (102,468)
+  .. controls (78,468) and (65,440) .. (65,385) -- (65,0) -- cycle}
+\defglyph{n}{(0,0) -- (0,513) -- (62,513) -- (62,500) .. controls (77,515) and (92,522) .. (108,522)
+  .. controls (170,522) and (206,465) .. (206,375) -- (206,0) -- (138,0) -- (138,385)
+  .. controls (138,440) and (125,468) .. (104,468) .. controls (79,468) and (66,440) .. (66,385) -- (66,0) -- cycle}
+\defglyph{o}{[even odd rule] (113,527) .. controls (45,527) and (0,415) .. (0,258) .. controls (0,102) and (45,-10) .. (113,-10)
+  .. controls (182,-10) and (227,102) .. (227,258) .. controls (227,415) and (182,527) .. (113,527) -- cycle
+  (113,470) .. controls (141,470) and (161,385) .. (161,258) .. controls (161,130) and (141,45) .. (113,45)
+  .. controls (86,45) and (66,130) .. (66,258) .. controls (66,385) and (86,470) .. (113,470) -- cycle}
+\defglyph{r}{(0,0) -- (0,513) -- (60,513) -- (60,485) .. controls (75,505) and (92,514) .. (115,514) -- (145,514) -- (145,463)
+  -- (125,463) .. controls (85,463) and (62,430) .. (62,375) -- (62,0) -- cycle}
+\defglyph{s}{(90,532) .. controls (35,485) and (0,435) .. (0,378) .. controls (0,288) and (59,238) .. (59,158)
+  .. controls (59,110) and (38,65) .. (-3,22) -- (29,-25) .. controls (90,35) and (125,95) .. (125,165)
+  .. controls (125,248) and (63,295) .. (63,372) .. controls (65,415) and (85,455) .. (125,497) -- cycle}
+\defglyph{t}{(0,613) -- (62,613) -- (62,513) -- (133,513) -- (133,462) -- (62,462) -- (62,175)
+  .. controls (62,90) and (80,48) .. (120,48) -- (145,48) -- (145,-8) -- (110,-8) .. controls (38,-8) and (0,55) .. (0,170)
+  -- (0,462) -- (-24,462) -- (-24,513) -- (0,513) -- cycle}
+\defglyph{y}{(0,513) -- (66,513) -- (66,235) .. controls (66,160) and (78,125) .. (104,125) .. controls (126,125) and (140,145) .. (140,185)
+  -- (140,513) -- (205,513) -- (205,-30) .. controls (205,-125) and (170,-172) .. (105,-172) -- (62,-172) -- (62,-122)
+  -- (85,-122) .. controls (125,-122) and (140,-95) .. (140,-35) -- (140,86) .. controls (125,78) and (112,75) .. (95,75)
+  .. controls (35,75) and (0,130) .. (0,230) -- cycle}
+\defglyph{.}{(0,0) rectangle (72,109)}
+
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,
+    shift={(current page.north west)}]
+
+  % background (slightly oversized, so no white hairline shows at the edges)
+  \fill[black] (-1,-1) rectangle (211,298);
+
+  % ---------- gold bars ----------
+  \fill[gold] (-1,-1) rectangle (7.75,148.1);          % left
+  \fill[gold] (103.95,-1) rectangle (211,8);         % top
+  \fill[gold] (201.4,148.1) rectangle (211,298);        % right
+  \fill[gold] (103.95,288.1) rectangle (211,298);        % bottom
+
+  % ---------- title ----------
+  \begin{scope}[gold]
+    % Classical
+    \setline{8.91}{68.73}{1}{75/C, 328/l, 428/a, 680/s, 818/s, 995/i, 1104/c, 1270/a, 1523/l}
+    % and Statistical
+    \setline{8.91}{108.32}{1}{63/a, 305/n, 545/d, 919/S, 1153/t, 1291/a, 1546/t, 1713/i, 1840/s,
+      2020/t, 2188/i, 2297/c, 2461/a, 2714/l}
+    % Thermodynamics
+    \setline{8.91}{147.99}{1}{42/T, 303/h, 541/e, 775/r, 943/m, 1318/o, 1572/d, 1835/y, 2083/n, 2312/a,
+      2556/m, 2950/i, 3041/c, 3235/s}
+  \end{scope}
+
+  % ---------- author ----------
+  \begin{scope}[white]
+    % Ashley H. Carter
+    \setline{100.42}{268.49}{0.394}{208/A, 508/s, 694/h, 963/l, 1083/e, 1317/y, 1777/H, 2082/.,
+      2305/C, 2538/a, 2792/r, 2975/t, 3127/e, 3371/r}
+  \end{scope}
+\end{tikzpicture}
+\end{document}

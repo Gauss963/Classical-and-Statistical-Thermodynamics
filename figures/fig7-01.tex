@@ -1,0 +1,23 @@
+% scan page 125
+\begin{tikzpicture}[scan]
+  \fill[Wall] (586.5,280) rectangle (847,445);
+  \draw[axis] (481.5,504.5) -- (481.5,173);
+  \draw[axis] (481.5,504.5) -- (891,504.5);
+  \draw[dashes] (481.5,280) -- (586.5,280);
+  \draw[dashes] (481.5,445) -- (586.5,445);
+  \draw[curve,line join=miter] (586.5,280) -- (847,280) -- (847,445) -- (586.5,445) -- cycle;
+  \begin{scope}[-{Latex[length=2.3mm,width=1.9mm]},line width=1.2pt]
+    \draw (650,280) -- (716,280);
+    \draw (847,310) -- (847,371);
+    \draw (780,445) -- (708,445);
+    \draw (586.5,420) -- (586.5,354);
+  \end{scope}
+  \node[lab] at (485,152) {$T$};
+  \node[lab] at (907,504.5) {$s$};
+  \node[lab] at (461,280) {$T_2$};
+  \node[lab] at (458,446) {$T_1$};
+  \node[lab] at (578,265) {$a$};
+  \node[lab] at (856,265) {$b$};
+  \node[lab] at (856,464) {$c$};
+  \node[lab] at (577,464) {$d$};
+\end{tikzpicture}

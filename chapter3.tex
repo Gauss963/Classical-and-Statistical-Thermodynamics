@@ -1,0 +1,441 @@
+% Source PDF 49
+\chapter{The First Law of Thermodynamics}\label{ch:3}
+\origpage{35}%
+\begin{opening}
+\opensec{3.1}{Configuration Work}
+\opensec{3.2}{Dissipative Work}
+\opensec{3.3}{Adiabatic Work and Internal Energy}
+\opensec{3.4}{Heat}
+\opensec{3.5}{Units of Heat}
+\opensec{3.6}{The Mechanical Equivalent of Heat}
+\opensec{3.7}{Summary of the First Law}
+\opensec{3.8}{Some Calculations of Work}
+\end{opening}
+% Source PDF 50
+\origpage{36}%
+% Source PDF 51
+\origpage{37}%
+\sect{Configuration Work}{CONFIGURATION WORK}
+
+Configuration work is the work in a \emph{reversible} process given by the product of some intensive variable ($P$, for example) and the \emph{change} in some extensive variable ($V$, for example). Let $y$ represent such an intensive variable and $X$ the corresponding extensive variable. In the most general case, where more than one pair of variables may be involved,
+\begin{equation}
+  \dbar W = \sum_i y_i\,dX_i, \quad i = 1, 2, \ldots\, n. \eqn{3.1}
+\end{equation}
+Here $\dbar W$ represents the work done by virtue of infinitesimal changes in the extensive variables $X_i$; $\dbar W$ is not an exact differential, as indicated by the notation (see Appendix~A). The variables $X_1$, $X_2$, etc., are said to determine the \emph{configuration} of the system, and
+\[
+  \sum_i y_i\,dX_i
+\]
+is called \emph{configuration work.}
+
+Consider the configuration work done by the system consisting of a gas enclosed in a cylindrical container by a piston (Figure~\fr{3.1}). The gas expands against the pressure associated with the external force $F$ (possibly due to the weight of the movable part of the piston). The work done by the gas is
+\[
+  \dbar W = F\,dx = PA\,dx = P\,dV.
+\]
+Here $dx$ is the displacement of the piston, $A$ is its cross-sectional area, $P$ is the pressure (the intensive variable), and $V$ is the volume (the extensive variable). Since $P$ and $dV$ are positive, $\dbar W > 0$, denoting work done \emph{by} the system. This sign convention will be used throughout the text. We assume that the process is reversible and that the system is in equilibrium at all times. No friction (dissipation) is involved. The integration is nontrivial since $P = P(V)$ in general.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig3-01}
+\figcaption{3.1}{Expansion of an enclosed gas against the pressure produced by an external force.}
+\end{figure}
+
+% Source PDF 52
+\origpage{38}%
+\begin{table}[htbp]
+\centering
+\begin{minipage}{.94\linewidth}
+\tabcaption{3.1}{Various examples of configuration work.}
+\small
+\begin{tabular*}{\linewidth}{@{\hspace{1em}}l@{\extracolsep{\fill}}lll@{\hspace{1em}}}
+\toprule
+System & Intensive Variable & Extensive Variable & $\dbar W$ \\
+\midrule
+gas, liquid, or solid & $P$ (pressure) & $V$ (volume) & $P\,dV$ \\
+film & $\Gamma$ (surface tension) & $A$ (area) & $\Gamma\,dA$ \\
+electrolytic cell & $\mathcal{E}$ (electromotive force) & $q$ (charge) & $\mathcal{E}\,dq$ \\
+magnetic material & $B$ (magnetic field) & $\mathcal{M}$ (magnetization) & $B\,d\mathcal{M}$ \\
+dielectric material & $E$ (electric field) & $\mathcal{P}$ (polarization) & $E\,d\mathcal{P}$ \\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{table}
+
+In thermodynamics configuration work is often called ``$P\,dV$'' work for obvious reasons. However, there are many examples of configuration work, some of which are listed in Table~\tr{3.1}. For a surface film of liquid, the reversible work required to increase isothermally the surface area of the film by an amount $dA$ is $\dbar W = \Gamma\,dA$, where $\Gamma$ is the surface tension. In an electrolytic cell such as a lead storage battery, the configuration work is the product of the electromotive force $\mathcal{E}$ of the cell and the amount of charge transferred in the chemical reaction. Magnetic work is done on a magnetizable material by a magnetic field. If, for example, the material is placed in a solenoid that generates a field $B$, the incremental work done is $B\,d\mathcal{M}$, where $d\mathcal{M}$ is the change in total magnetization of the material. Analogously, an electrically susceptible material inserted between the plates of a parallel-plate capacitor experiences a change of total electrical polarization $d\mathcal{P}$; the work is $E\,d\mathcal{P}$, where $E$ is the electric field strength in the region between the plates.
+
+The configuration work done in the change of volume of an ideal gas can be easily calculated in some special cases. For an isochoric process, $dV = 0$, so $\dbar W = 0$. For an isobaric process,
+\begin{equation}
+  W = \int P\,dV = P\int_{V_a}^{V_b} dV = P(V_b - V_a). \eqn{3.2}
+\end{equation}
+% Source PDF 53
+\origpage{39}%
+Here $V_a$ is the initial volume and $V_b$ the final volume. The work done is evidently the area under the curve in a $P$-$V$ diagram. This is the shaded rectangle of Figure~\fr{3.2} for the case of an isobaric process.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig3-02}
+\figcaption{3.2}{Work done in an isobaric process.}
+\end{figure}
+
+For an isothermal process, the temperature is constant, the $P$-$V$ curve for an ideal gas is a hyperbola, and
+\begin{equation}
+  W = nRT\int_{V_a}^{V_b}\frac{dV}{V} = nRT\ln\!\left(\frac{V_b}{V_a}\right), \eqn{3.3}
+\end{equation}
+(Figure~\fr{3.3}).
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig3-03}
+\figcaption{3.3}{Work done in an isothermal process involving an ideal gas.}
+\end{figure}
+
+In both the isobaric and the isothermal process, if $V_b > V_a$, the process is an \emph{expansion,} and work is done \emph{by} the system $(W > 0)$. If $V_b < V_a$, the process is a \emph{compression,} and work is done \emph{on} the system $(W < 0)$. This important sign convention will be followed throughout the text.
+
+% Source PDF 54
+\origpage{40}%
+It must be emphasized that work is not a property of the system: $W$ is not a state variable. This is easily seen in Figure~\fr{3.4}. Since $\int P\,dV$ is the area under the curve, different results are obtained for paths A and B. Thus
+\begin{alphalist}
+  \item $\dbar W$ is not exact.
+  \item $W$ depends on the path of integration.
+  \item The integral around a closed path is not zero; that is, $\oint \dbar W \neq 0$.
+\end{alphalist}
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig3-04}
+\figcaption{3.4}{Work is path-dependent; the area under curve A is different from the area under curve B.}
+\end{figure}
+
+\sect{Dissipative Work}{DISSIPATIVE WORK}
+
+Dissipative work is work done in an \emph{irreversible} process. Such work is always done \emph{on} the system. In the general case, both configuration work and dissipative work may be done in a process. The total work is the algebraic sum of the two kinds of work. If a process is to be \emph{reversible,} the dissipative work must be zero. Since a reversible process is necessarily quasistatic, then to specify that a process is reversible implies that the process is quasistatic.
+
+There are two well-known examples of dissipative work. The first is stirring work. Consider a stirrer immersed in a fluid. The stirrer and the fluid together constitute the system. The stirrer is attached to a shaft projecting through the wall of the container and an external torque is applied at the outer end of the shaft (Figure~\fr{3.5}).
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig3-05}
+\figcaption{3.5}{Stirring work. A stirrer is immersed in a fluid and an external torque is applied.}
+\end{figure}
+
+Regardless of the sense of rotation of the shaft, the external torque is always in the same direction as the angular displacement of the shaft, and the work done by the external torque is always \emph{negative} (work is always done \emph{on} the system). The work is given by
+\begin{equation}
+  \dbar W = -\tau\,d\theta. \eqn{3.4}
+\end{equation}
+% Source PDF 55
+\origpage{41}%
+Clearly, reversing the sense of the torque $\tau$ reverses the direction of the angular displacement $d\theta$.
+
+A second example of dissipative work is the work needed to maintain an electric current $I$ in a resistor of resistance $R$ (Figure~\fr{3.6}). Quantitatively,
+\begin{equation}
+  \dbar W = -I^2R\,dt. \eqn{3.5}
+\end{equation}
+Here $\dbar W$ is the work done in time $dt$ on the system comprising the current and the resistor. Reversing the direction of current flow does not affect the sign of the work.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig3-06}
+\figcaption{3.6}{Electrical work. A current is passed through a resistor.}
+\end{figure}
+
+\sect{Adiabatic Work and Internal Energy}{ADIABATIC WORK AND INTERNAL ENERGY}
+
+A fundamental result of the greatest importance is arrived at by considering adiabatic processes between two equilibrium states of a system. Having defined configuration work and dissipative work, we can think of different adiabatic paths between two states a and b of the system. In the $P$-$V$ diagram of Figure~\fr{3.7}, the path labeled 1, denoted by the solid line, could represent stirring work (at constant volume), followed by an adiabatic compression of the fluid. (The system is assumed to be thermally insulated from its surroundings.)
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig3-07}
+\figcaption{3.7}{Three different adiabatic paths representing processes in which an isolated system is carried from state a to state b.}
+\end{figure}
+
+% Source PDF 56
+\origpage{42}%
+Correspondingly, path 2, portrayed by the dashed line, could depict an adiabatic compression followed by electrical work at constant volume. The dotted line of path 3 could delineate some combination of mechanical and electrical work performed simultaneously.
+
+Now, it is an experimental fact that the work done in the three processes is the same. To be sure, experiments have not been performed for all possible adiabatic processes between all equilibrium states of all possible systems. However, the whole edifice of thermodynamics is consistent with the conclusion that
+\begin{statement}
+The total work done in all adiabatic processes between any two equilibrium states is independent of the path.
+\end{statement}
+That is,
+\[
+  W_{\text{ad}} = \int_a^b \dbar W_{\text{ad}}
+\]
+is path-independent and $\dbar W_{\text{ad}}$ is an exact differential. (We can remove the bar from the differential, but only if we restrict ourselves to adiabatic work.) It follows that we can define a property of the system, a state variable $U$, such that
+\[
+  \int_a^b dU = U_b - U_a = -\int_a^b \dbar W_{\text{ad}} = -W_{\text{ad}}.
+\]
+In differential form,
+\begin{equation}
+  dU = -\dbar W_{\text{ad}}. \eqn{3.6}
+\end{equation}
+We note that $dU$ is the negative of the adiabatic work done \emph{by} the system, so it is the adiabatic work done \emph{on} the system. We define $U$ as the \emph{internal energy} of the system. Thus Equation~\er{3.6} states that the increase in internal energy is
+% Source PDF 57
+\origpage{43}%
+equal to the work done on the system in any adiabatic process. Alternatively, the work done on the system (with no heat flow) results in an increase in its internal energy.
+
+To summarize, experiments show that an energy function of state can be defined by the amount of work done in an adiabatically enclosed system. This is not to say, however, that \emph{any} two states of a system can be coupled by an adiabatic path.
+
+\sect{Heat}{HEAT}
+
+We wish now to extend our ideas to processes that are not adiabatic. If the system is not contained within adiabatic walls, it is nevertheless possible to bring about a given change of state in quite different ways. A beaker of water may be brought from 20\degC{} to 100\degC{} by electrical work performed on a resistor immersed in it, or, alternatively, by lighting a Bunsen burner under it. The latter process involves \emph{no work at all} (Figure~\fr{3.8}).
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig3-08}
+\figcaption{3.8}{Two ways of raising the temperature of water: (a) by electrical work; (b) by applying heat.}
+\end{figure}
+
+For any change between given states, $dU$ can always be uniquely determined by carrying out an experiment under adiabatic conditions, for which $dU = -\dbar W_{\text{ad}}$. If the conditions are not so specialized, then $dU \neq -\dbar W_{\text{ad}}$, in general. Instead we may write the equation
+\[
+  dU = \dbar Q - \dbar W,
+\]
+or
+\[
+  \dbar Q = \dbar W - \dbar W_{\text{ad}}.
+\]
+% Source PDF 58
+\origpage{44}%
+In other words, we can define heat flow as follows:
+\begin{statement}
+Heat flow into the system is equal to the total work done by the system minus the adiabatic work done.
+\end{statement}
+Then
+\begin{equation}
+  \dbar Q = dU + \dbar W, \eqn{3.7}
+\end{equation}
+which is the first law of thermodynamics in differential form. In words, the first law states that
+\begin{statement}
+The heat supplied is equal to the increase in internal energy of the system plus the work done by the system. Energy is conserved if heat is taken into account.
+\end{statement}
+Note that heat is not a property (state variable) of the system; only the internal energy is.
+
+It can be shown that the quantity $\dbar Q$ exhibits the properties that are commonly associated with heat. These properties are summarized as follows:
+\begin{enumerate}
+  \item The addition of heat to a body changes its state.
+  \item Heat may be conveyed from one body to another by conduction, convection, or radiation.
+  \item In a calorimetric experiment by the method of mixtures, heat is conserved if the experimental bodies are adiabatically enclosed.
+\end{enumerate}
+
+We note that since $U$ is a state variable,
+\[
+  \oint dU = 0.
+\]
+That is, in a \emph{cyclic} process, the change in internal energy is zero so that the work performed is equal to the heat absorbed by the system.
+
+One useful way of looking at the first law follows from transposing the terms in Equation~\er{3.7}:
+\[
+  dU = \dbar Q - \dbar W.
+\]
+The increase in internal energy of a system equals the heat flow into the system minus the work done by the system. Think of a bank: $\dbar Q$ is a deposit, $\dbar W$ a withdrawal. What's left in the bank is $dU$. The sign convention for $\dbar Q$ is $\dbar Q > 0$ for heat flow \emph{into} a system, and $\dbar Q < 0$ for heat flow \emph{out of} the system.
+
+% Source PDF 59
+\origpage{45}%
+The temperature of a body alone is what determines whether heat will be transferred from it to another body with which it is in contact, or vice versa. A large block of ice at 0\degC{} has far more internal energy than a cup of hot water; yet when the water is poured on the ice some of the ice melts and the water becomes cooler, which signifies that energy has passed from the water to the ice.
+
+When the temperature of a body increases, it is customary to say that \emph{heat} has been added to it; when the temperature decreases, it is customary to say that heat has been removed form\ednote{Read ``from.''} it. When no work is done, $\Delta U = Q$, which says that the internal energy change of the body is equal to the heat transferred to it from the surroundings. One definition of heat is:
+\begin{statement}
+Heat is energy transferred across the boundary of a system as a result of a temperature difference only.
+\end{statement}
+This definition is not entirely satisfactory, however. Changes of state (e.g., from ice to water or from water to steam) involve the transfer of heat to or from a body \emph{without} any change in temperature. It should also be kept in mind that heat transfer is not the \emph{only} way to change the temperature of matter: a body that has work done on it may become hotter as a result, and a body that \emph{does} work on something else may become cooler. A more precise definition of heat is:
+\begin{statement}
+Heat is the change in internal energy of a system when no work is done on or by the system.
+\end{statement}
+
+\sect{Units of Heat}{UNITS OF HEAT}
+
+Since heat is a form of energy, the correct SI unit of heat is the joule (J). However, the kilocalorie is widely used. It is defined as follows:
+\begin{align*}
+  \text{1 kilocalorie (kcal)} \equiv{} & \text{the heat required to raise the temperature}\\
+  & \text{of 1 kg of water from 14.5\degC{} to 15.5\degC.}
+\end{align*}
+The relationship between the joule and the kilocalorie is:
+\begin{gather*}
+  1\unit{J} = 2.39 \times 10^{-4}\unit{kcal},\\
+  1\unit{kcal} = 4184\unit{J}.
+\end{gather*}
+
+The \emph{calorie} that dieticians use is the same as the kilocalorie and is sometimes written ``Calorie'' to distinguish it from the ordinary, smaller calorie associated with the cgs system of units.
+
+% Source PDF 60
+\origpage{46}%
+\sect{The Mechanical Equivalent of Heat}{THE MECHANICAL EQUIVALENT OF HEAT}
+
+We have noted that if the configuration work \emph{and} the dissipative work are both zero,
+\[
+  \Delta U = Q,
+\]
+or the heat flow \emph{in} increases the internal energy. Suppose, on the other hand, that the configuration work is zero and that work is done with a stirrer immersed in a fluid kept at constant volume and thermally insulated. Then
+\[
+  \Delta U = |W_{\text{d}}|,
+\]
+where $W_{\text{d}}$ is the dissipative work done \emph{on} the system and is inherently negative. The right-hand sides of the equations in the two examples give rise to the same change in internal energy. Thus work and heat are ``equivalent'' in this sense.
+
+However, heat and work can be differentiated from a microscopic viewpoint. When energy is added to a system in the form of heat, the \emph{random} motion of the constituent molecules is increased. Consider gas in a cylinder. If heat is added through diathermal walls, this increases the random kinetic energy of the molecules which means a rise in temperature. Now let the gas be confined in a cylindrical piston with adiabatic walls. When the piston is pushed in, the molecules striking the piston are accelerated in the direction of its travel. However, any organized motion initially imparted to these molecules is rapidly randomized by collisions, either with the walls or with other gas molecules. Again, the increase in random kinetic energy appears as an increase in temperature.
+
+\sect{Summary of the First Law}{SUMMARY OF THE FIRST LAW}
+
+\begin{enumerate}
+  \item Energy is conserved. Heat is energy transferred to a system causing a change in its internal energy minus any work done in the process.
+  \item The quantity $U$ is a generalized store of energy possessed by a thermodynamic system which can be changed by adding or subtracting energy in any form.
+  \item The internal energy $U$ is a state variable; it is extensive.
+  \item The first law can be expressed in differential form as
+  \[
+    \dbar Q = dU + \dbar W.
+  \]
+  \item For a reversible process, $\dbar W$ is solely configuration (``$P\,dV$'') work, so that
+  \[
+    \dbar Q = dU + P\,dV.
+  \]
+\end{enumerate}
+
+% Source PDF 61
+\origpage{47}%
+\sect{Some Calculations of Work}{SOME CALCULATIONS OF WORK}
+
+The first law can be written
+\[
+  \dbar W = \dbar Q - dU.
+\]
+For a reversible process involving a fluid or solid, $\dbar W = P\,dV$. Let the equation of state of the substance be $V = V(T, P)$. Then
+\[
+  dV = \pdc{V}{T}{P} dT + \pdc{V}{P}{T} dP.
+\]
+Recall that the expansivity and isothermal compressibility are given, respectively, by
+\begin{align*}
+  \beta &= \frac{1}{V}\pdc{V}{T}{P},\\
+  \kappa &= -\frac{1}{V}\pdc{V}{P}{T}.
+\end{align*}
+Thus
+\[
+  dV = \beta V\,dT - \kappa V\,dP,
+\]
+and
+\begin{equation}
+  \dbar W = \beta PV\,dT - \kappa PV\,dP \eqn{3.8}
+\end{equation}
+for a reversible process. For the special case of an ideal gas, $\beta = 1/T$ and $\kappa = 1/P$, and
+\begin{equation}
+  \dbar W = nR\,dT - nRT\,\frac{dP}{P}. \eqn{3.9}
+\end{equation}
+In general, Equation~\er{3.9} can be integrated, but that does not mean that the result will be independent of the path.
+
+For an isothermal expansion, $dT = 0$ and
+\[
+  W = -nRT\int_{P_a}^{P_b}\frac{dP}{P} = nRT\ln\!\left(\frac{P_a}{P_b}\right),
+\]
+where $P_a$ is the initial value of the pressure and $P_b$ is its final value. For an expansion, $P_a > P_b$, so $W > 0$ and work is done by the system.
+
+% Source PDF 62
+\origpage{48}%
+If the expansion is isobaric, $dP = 0$ and
+\[
+  W = nR(T_b - T_a) = P(V_b - V_a).
+\]
+Again, work is done by the system.
+
+Equation~\er{3.8} is especially useful for determining the work done in compressing a solid. Suppose that a 10~g block of copper is isothermally (and quasistatically) compressed at a temperature of 0\degC. If the initial pressure is 1~atm and the final pressure is 1000~atm, how much work is done on the block of copper? We assume that whereas the pressure change is large, the volume change is small, $V_b \approx V_a = V$. Then
+\[
+  \dbar W = -\kappa PV\,dP,
+\]
+and
+\begin{equation}
+  W = -\kappa V\int_{P_a}^{P_b} P\,dP = -\frac{\kappa V}{2}\bigl(P_b^{\,2} - P_a^{\,2}\bigr). \eqn{3.10}
+\end{equation}
+For copper, $\kappa = 7.5 \times 10^{-12}\unit{Pa^{-1}}$ at 0\degC{} and the density $\rho$ is $8.93\unit{g(cm)^{-3}}$. Thus
+\[
+  V = \frac{m}{\rho} = \frac{10\unit{g}}{8.93\unit{g/cm^3}} \times \frac{1\unit{m^3}}{10^6\unit{cm^3}} = 1.12 \times 10^{-6}\unit{m^3}.
+\]
+Since $P_a^{\,2} \ll P_b^{\,2}$, and $P_b = 1.01 \times 10^8\unit{Pa}$ we find that
+\[
+  W = -\frac{1}{2}(7.5 \times 10^{-12})(1.12 \times 10^{-6})(1.01 \times 10^8)^2 = -4.3 \times 10^{-2}\unit{J},
+\]
+a comparatively small amount of work.
+
+At this stage of our study, we cannot say much about what happens to the heat and the internal energy in these processes. We need some more basic concepts, which we shall introduce in subsequent chapters.
+
+\problems
+
+\begin{problem}{3-1}
+Ten kilomoles of an ideal gas are compressed isothermally and reversibly from a pressure of 1 atmosphere to 10 atmospheres at 300~K. How much work is done?
+\end{problem}
+
+\begin{problem}{3-2}
+Steam at a constant pressure of 30 atmospheres is admitted to the cylinder of a steam engine. The length of the stroke is 0.5~m and the diameter of the cylinder is 0.4~m. How much work is done by the steam per stroke?
+\end{problem}
+
+% Source PDF 63
+\origpage{49}%
+\begin{problem}{3-3}
+An ideal gas originally at a temperature $T_1$ and pressure $P_1$ is compressed reversibly against a piston to a volume equal to one-half its original volume. The temperature of the gas is varied during the compression so that at each instant the relation $P = AV$ is satisfied, $A = {}$constant.
+\begin{parts}
+  \item Draw a diagram of the process in the $P$-$V$ plane.
+  \item Find the final temperature $T_2$ in terms of $T_1$.
+  \item Find the work done on the gas in terms of $n$, $R$, and $T_1$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{3-4}
+Ice at 0\degC{} and at a pressure of 1 atmosphere has a density of $916.23\unit{kg\,m^{-3}}$, while water under these conditions has a density of $999.84\unit{kg\,m^{-3}}$. How much work is done against the atmosphere when 10~kg of ice melts into water?
+\end{problem}
+
+\begin{problem}{3-5}
+\begin{parts}
+  \item Derive the general expression for the work per kilomole of a van der Waals gas in expanding reversibly and at a constant temperature $T$ from a specific volume $v_1$ to a specific volume $v_2$.
+  \item Find the work done when 2 kilomoles of steam expand from a volume of $30\unit{m^3}$ to a volume of $60\unit{m^3}$ at a temperature of 100\degC. Take $a = 5.80 \times 10^5\unit{J\,m^3(kilomole)^{-2}}$ and $b = {3.19 \times 10^{-2}}\unit{m^3(kilomole)^{-1}}$.
+  \item Find the work of an ideal gas in the same expansion.
+\end{parts}
+\end{problem}
+
+\begin{problem}{3-6}
+The temperature of an ideal gas at an initial pressure $P_1$ and volume $V_1$ is increased at constant volume until the pressure is doubled. The gas is then expanded isothermally until the pressure drops to its original value, where it is compressed at constant pressure until the volume returns to its initial value.
+\begin{parts}
+  \item Sketch these processes in the $P$-$V$ plane and in the $P$-$T$ plane.
+  \item Compute the work in each process and the net work done in the cycle if $n = 2$ kilomoles, $P_1 = 2$~atm, and $V_1 = 4\unit{m^3}$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{3-7}
+Two kilomoles of a monatomic ideal gas are at a temperature of 300~K. The gas expands reversibly and isothermally to twice its original volume. Calculate (a) the work done by the gas; (b) the heat supplied. (Note that for an ideal gas $U \propto T$, so $\Delta U = 0$ in an isothermal process.)
+\end{problem}
+
+\begin{problem}{3-8}
+A gas is contained in a cylinder fitted with a frictionless piston and is taken from the state $a$ to the state $b$ along the path $acb$ shown in Figure~\fr{3.9}. 80~J of heat flow into the system and the system does 30~J of work.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig3-09}
+\figcaption{3.9}{$P$-$V$ diagram for Problem~\probr{3-8}.}
+\end{figure}
+
+% Source PDF 64
+\origpage{50}%
+\begin{parts}
+  \item How much heat flows into the system along the path $adb$ if the work done by the gas is 10~J?
+  \item When the system is returned from $b$ to $a$ along the curved path, the work done on the system is 20~J. What is the heat transfer?
+  \item If $U_a = 0$ and $U_d = 40$~J, find the heat absorbed in the processes $ad$ and $db$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{3-9}
+A volume of $10\unit{m^3}$ contains 8~kg of oxygen at a temperature of 300~K. Find the work necessary to decrease the volume to $5\unit{m^3}$
+\begin{parts}
+  \item At constant pressure.
+  \item At constant temperature.
+  \item What is the temperature at the end of the process in (a)?
+  \item What is the pressure at the end of the process in (b)?
+  \item Sketch both processes in the $P$-$V$ plane.
+\end{parts}
+\end{problem}
+
+\begin{problem}{3-10}
+The pressure on 100~g of nickel is increased quasistatically and isothermally from zero pressure to 500~atm. Calculate the work done on the material, assuming that the density and isothermal compressibility remain constant at the values of $8.90 \times 10^3\unit{kg\,m^{-3}}$ and $6.75 \times 10^{-12}\unit{Pa^{-1}}$, respectively.
+\end{problem}
+
+\begin{problem}{3-11}
+During the ascent of a meteorological balloon its volume increases from $1\unit{m^3}$ to $1.8\unit{m^3}$, and the pressure of the ideal gas inside the balloon decreases from 1~bar to $\tfrac{1}{2}$~bar (1~bar${} = 10^5$~Pa). The internal energy of the gas is $U = 800T$ joules, where $T$ is in kelvins.
+\begin{parts}
+  \item Assume that in this process (the ascent) $V = AP + B$. Find $A$ and $B$.
+  \item If the initial temperature is 300~K, what is the final temperature?
+  \item How much work is done by the gas in the balloon?
+  \item How much heat does it absorb?
+\end{parts}
+\end{problem}

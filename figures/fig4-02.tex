@@ -1,0 +1,37 @@
+% scan page 72
+% (the scan is turned by 0.8 degrees; the coordinates below are set upright)
+\begin{tikzpicture}[scan,
+    turn/.style={curve,-{Latex[length=2.3mm,width=1.7mm]}}]
+  \coordinate (O) at (449.3,1688);
+  \coordinate (TP) at (575.9,1583);
+  \coordinate (CP) at (792,1396.8);
+  \draw[axis] (O) -- (449.3,1254);
+  \draw[axis] (O) -- (862,1688);
+  % phase boundaries
+  \draw[curve] (449.3,1688)
+    .. controls (459.9,1683.9) and (470.5,1679.8) .. (480.7,1674.8) .. controls (491.8,1669.3) and (502.3,1662.7) .. (512.4,1655.4) .. controls (526.2,1645.5) and (539.2,1634.4) .. (550,1621.5)
+    .. controls (559.9,1609.7) and (567.9,1596.3) .. (575.9,1583);
+  \draw[curve] (575.9,1583)
+    .. controls (581.9,1564) and (587.9,1545) .. (593.2,1525.8) .. controls (600.5,1499.3) and (606.4,1472.4) .. (612.1,1445.5) .. controls (617.7,1418.8) and (623,1392.1) .. (627.5,1365.3)
+    .. controls (631.6,1340.8) and (635,1316.2) .. (638.4,1291.6);
+  \draw[curve] (575.9,1583)
+    .. controls (600,1570.4) and (624.1,1557.7) .. (646.9,1543.1) .. controls (672.9,1526.4) and (697.4,1507.2) .. (720.2,1486.1) .. controls (734.4,1473) and (748.1,1459.1) .. (760,1444)
+    .. controls (771.8,1429.1) and (781.9,1413) .. (792,1396.8);
+  % cycle around the triple point, starting in the solid phase
+  \draw[curve] (TP) circle[radius=54];
+  % arrowheads: chords as long as the head, so that they lie on the circle
+  \draw[turn] (TP) ++(-83.5:54) coordinate (a) (TP) ++(-100.5:54) coordinate (b) (a) -- (b);
+  \draw[turn] (TP) ++(174:54) coordinate (c) (TP) ++(157:54) coordinate (d) (c) -- (d);
+  \draw[thinline] (TP) ++(-102:40.5) -- ++(-102:27);
+  \node[dot] at (TP) {};
+  \node[dot] at (CP) {};
+  % labels
+  \node[lab] at (449.3,1234) {$P$};
+  \node[lab] at (875,1688) {$T$};
+  \node[lab] at (545,1391) {solid};
+  \node[lab] at (675,1451) {liquid};
+  \node[lab] at (742,1597) {vapor};
+  \node[lab] at (811,1381) {CP};
+  \node[lab,anchor=east] at (551,1517) {START};
+  \node[lab] at (600,1605) {TP};
+\end{tikzpicture}

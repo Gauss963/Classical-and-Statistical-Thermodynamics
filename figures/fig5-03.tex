@@ -1,0 +1,13 @@
+% scan page 88
+\begin{tikzpicture}[scan]
+  \draw[axis] (450,498.3) -- (450,169);
+  \draw[axis] (450,498.3) -- (946.5,498.3);
+  \draw[curve] (498.5,275.4) .. controls (620.4,220.9) and (760.7,225.5) .. (879.2,287.1);
+  \draw[dashes] (677.5,237.5) -- (677.5,498.3);
+  \foreach \x/\y in {556.9/254.1,622.0/240.9,727.0/240.4,784.0/250.9,828.1/264.5} \draw[line width=.6pt] (\x-5.5,\y-5.5) -- (\x+5.5,\y+5.5) (\x-5.5,\y+5.5) -- (\x+5.5,\y-5.5);
+  \draw[pointer] (632,287) .. controls (650,284) and (669,268) .. (675.5,241.5);
+  \node[lab,anchor=base] at (451,154) {$T$};
+  \node[lab,anchor=base west] at (955.5,505) {$P$};
+  \node[lab,anchor=base] at (582,296.5) {inversion};
+  \node[lab,anchor=base] at (582,322.5) {point};
+\end{tikzpicture}

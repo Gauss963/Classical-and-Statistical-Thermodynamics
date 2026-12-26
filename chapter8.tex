@@ -1,0 +1,733 @@
+% Source PDF 141
+\chapter{Thermodynamic Potentials}\label{ch:8}
+\origpage{127}%
+\begin{opening}
+\opensec{8.1}{Introduction}
+\opensec{8.2}{The Legendre Transformation}
+\opensec{8.3}{Definition of the Thermodynamic Potentials}
+\opensec{8.4}{The Maxwell Relations}
+\opensec{8.5}{The Helmholtz Function}
+\opensec{8.6}{The Gibbs Function}
+\opensec{8.7}{Application of the Gibbs Function to Phase Transitions}
+\opensec{8.8}{An Application of the Maxwell Relations}
+\opensec{8.9}{Conditions of Stable Equilibrium}
+\end{opening}
+% Source PDF 142
+\origpage{128}%
+% Source PDF 143
+\origpage{129}%
+\sect{Introduction}{INTRODUCTION}
+
+In the context of the first law, we have defined two functions of the state variables with the dimensions of energy: the internal energy $U$ and the enthalpy $H$. Since neither of these is well suited to the analysis of certain processes, it will be convenient to introduce two additional functions---the Helmholtz function $F$ and the Gibbs function $G$. Because of their role in determining the equilibrium states of systems under prescribed constraints, they are known as \emph{thermodynamic potentials,} in analogy with the potential energy in mechanics.
+
+The enthalpy, Helmholtz function, and Gibbs function, are all related to the internal energy and can be derived from it using a procedure known as a Legendre differential transformation. To see how this is done, we consider the combined first and second laws, written as
+\begin{equation}
+dU = TdS - PdV. \eqn{8.1}
+\end{equation}
+The two independent variables $S$ and $V$ are intrinsically extensive quantities. The two \emph{intensive} variables, $T$ and $-P$, are said to be \emph{canonically conjugate} to them. That is, the canonically conjugate pairs are
+\[
+T, S \quad\text{and}\quad {-P}, V.
+\]
+Note that $T$ and $S$ are thermal variables, whereas $P$ and $V$ are by nature mechanical variables.
+
+In Equation~\er{8.1} we assume $U = U(S, V)$ so that
+\begin{equation}
+dU = \pdc{U}{S}{V}dS + \pdc{U}{V}{S}dV. \eqn{8.2}
+\end{equation}
+Comparing Equations \er{8.1} and \er{8.2}, we see that
+\begin{equation}
+\pdc{U}{S}{V} = T, \quad \pdc{U}{V}{S} = -P. \eqn{8.3}
+\end{equation}
+% Source PDF 144
+\origpage{130}%
+However, the selection of the two independent variables is a matter of choice. There are four possible ways in which a thermal variable can be paired with a mechanical variable:
+\begin{equation}
+S, V \quad S, P \quad T, V \quad T, P. \eqn{8.4}
+\end{equation}
+We consider the feasibility of defining a thermodynamic potential for each of the four pairs.
+
+\sect{The Legendre Transformation}{THE LEGENDRE TRANSFORMATION}
+
+Consider the function $Z = Z(x, y)$ and write the differential
+\begin{equation}
+dZ(x, y) = X\,dx + Y\,dy, \eqn{8.5}
+\end{equation}
+where $x$, $X$ and $y$, $Y$ are, by definition, canonically conjugate pairs. We wish to replace $(x, y)$ by $(X, Y)$ as independent variables. To do this we transform the function $Z$ to a function $M$. The equation of transformation is
+\begin{equation}
+M(X, Y) \equiv Z - xX - yY. \eqn{8.6}
+\end{equation}
+Then
+\[
+dM = dZ - X\,dx - Y\,dy - x\,dX - y\,dY.
+\]
+Since, by Equation~\er{8.5} the first three terms on the right-hand side sum to zero, we have
+\begin{equation}
+dM = -x\,dX - y\,dY. \eqn{8.7}
+\end{equation}
+Thus Equation~\er{8.6} is the transformation that takes us from a function of one pair of variables to the other. Equations \er{8.5} and \er{8.7} give \emph{reciprocity} relations as follows:
+\begin{gather}
+\pd{Z}{x} = X, \quad \pd{Z}{y} = Y, \eqn{8.8}\\
+\pd{M}{X} = -x, \quad \pd{M}{Y} = -y. \eqn{8.9}
+\end{gather}
+
+If we wish to replace only \emph{one} of the variables, say $y$, by its canonically conjugate variable $Y$, we must consider the function
+\begin{equation}
+N(x, Y) = Z - yY. \eqn{8.10}
+\end{equation}
+% Source PDF 145
+\origpage{131}%
+Then
+\[
+dN = dZ - Y\,dy - y\,dY,
+\]
+and, using Equation~\er{8.5}, we obtain
+\begin{equation}
+dN = X\,dx - y\,dY, \eqn{8.11}
+\end{equation}
+with reciprocity relations
+\begin{equation}
+\pd{N}{x} = X, \quad \pd{N}{Y} = -y.\footnotemark \eqn{8.12}
+\end{equation}
+
+The\footnotetext{It is noteworthy that in classical mechanics, the transformation from the Lagrangian to the Hamiltonian is a Legendre transformation:
+\[
+H(q_k, p_k) = \sum_k p_k\dot{q}_k - L(q_k, \dot{q}_k).
+\]
+Here the $q_k$, $\dot{q}_k$, and $p_k$ are generalized coordinates, velocities, and momenta, respectively.} equations of transformation, Equations \er{8.6} and \er{8.10}, may look mysterious at first glance. However, they are based on a very simple idea: a curve in a plane can be equally well represented by pairs of coordinates (point geometry), or as the envelope of a family of tangent lines (line geometry), as depicted in Figure~\fr{8.1}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig8-01}
+\figcaption{8.1}{A curve represented as the envelope of a family of tangent lines.}
+\end{figure}
+
+Suppose that the curve is given by the relation $Z = Z(y)$, where $y$ is the independent variable. Consider a tangent line that goes through the point $(y, Z)$ and has a slope $dZ/dy \equiv Y$. If the $Z$ intercept is $N$, the equation of the line is
+\[
+Y = \frac{Z - N}{y - 0},
+\]
+% Source PDF 146
+\origpage{132}%
+or
+\[
+N = Z - yY,
+\]
+which is Equation~\er{8.10}. If now we differentiate this expression, we have
+\[
+dN = dZ - y\,dY - Y\,dy.
+\]
+But $dZ = Y\,dy$, so
+\[
+dN = -ydY,
+\]
+which is the reciprocal relation
+\[
+y = -\od{N}{Y}
+\]
+Thus the Legendre transformation is a mapping from a $(y, Z)$ space to a $(Y, N)$ space, from a point representation of a curve to a tangent line representation. The extension of the transformation to functions of more than one independent variable is straightforward, as shown.
+
+\sect{Definition of the Thermodynamic Potentials}{DEFINITION OF THE THERMODYNAMIC POTENTIALS}
+
+\begin{enumerate}
+\item To transform the internal energy $U(S, V)$ to the enthalpy $H(S, P)$, we replace $V$ by its conjugate variable $-P$. Thus
+\[
+U(S, V) \rightarrow H(S, P).
+\]
+Since
+\[
+dU = TdS + (-P)dV,
+\]
+we make the following associations with the variables of Equations \er{8.5} and \er{8.10}:
+\[
+Z = U, \quad X = T, \quad x = S, \quad Y = -P, \quad y = V, \quad N = H.
+\]
+Equations \er{8.10}, \er{8.11}, and \er{8.12} immediately give
+% Source PDF 147
+\origpage{133}%
+\begin{equation}
+\begin{gathered}
+H = U + PV,\\
+dH = TdS + VdP,\\
+\pdc{H}{S}{P} = T, \quad \pdc{H}{P}{S} = V.
+\end{gathered} \eqn{8.13}
+\end{equation}
+These are the fundamental relations involving the enthalpy.
+\item Next we replace the thermal variable $S$ in the function $U(S, V)$ by its conjugate variable $T$. This leads to a new potential, the Helmholtz function $F$. The Legendre transformation is
+\[
+U(S, V) \rightarrow F(T, V).
+\]
+With the identification
+\[
+Z = U, \quad X = -P, \quad x = V, \quad Y = T, \quad y = S, \quad N = F,
+\]
+we obtain the expressions
+\begin{equation}
+\begin{gathered}
+F = U - ST,\\
+dF = -P\,dV - S\,dT,\\
+\pdc{F}{V}{T} = -P, \quad \pdc{F}{T}{V} = -S.
+\end{gathered} \eqn{8.14}
+\end{equation}
+\item Finally, in $U(S, V)$ we replace $S$ by its conjugate $T$ and $V$ by its conjugate $-P$, yielding the Gibbs function $G$, the last thermodynamic potential required by the pairing of thermal and mechanical variables. The transformation
+\[
+U(S, V) \rightarrow G(T, P)
+\]
+is effected by using Equations \er{8.5} and \er{8.6} and setting
+\[
+Z = U, \quad X = T, \quad x = S, \quad Y = -P, \quad y = V, \quad M = G.
+\]
+The resulting expressions are
+\begin{equation}
+\begin{gathered}
+G = U - ST + PV,\\
+dG = -S\,dT + V\,dP,\\
+\pdc{G}{T}{P} = -S, \quad \pdc{G}{P}{T} = V.
+\end{gathered} \eqn{8.15}
+\end{equation}
+\end{enumerate}
+
+% Source PDF 148
+\origpage{134}%
+These potentials have interesting properties, which will be discussed later in this chapter.
+
+\sect{The Maxwell Relations}{THE MAXWELL RELATIONS}
+
+Each of the four thermodynamic potentials is a state variable whose differential is exact. We can use the condition for exactness discussed in Appendix~A, which states that the value of a mixed second partial derivative is independent of the order in which the differentiation is applied. As an example, we consider
+\[
+dU = TdS + (-P)dV = \pdc{U}{S}{V}dS + \pdc{U}{V}{S}dV.
+\]
+The exactness of $dU$ immediately gives
+\[
+\frac{\partial^2 U}{\partial V\,\partial S} = \pdc{T}{V}{S}
+ = \frac{\partial^2 U}{\partial S\,\partial V} = -\pdc{P}{S}{V}.
+\]
+The equality of the first derivatives,
+\[
+\pdc{T}{V}{S} = -\pdc{P}{S}{V},
+\]
+is known as a \emph{Maxwell relation.} Its utility lies in the fact that each of the partials is a state variable that can be integrated along any convenient reversible path to obtain differences in values of the fundamental state variables between given equilibrium states.
+
+A summary of relationships involving the thermodynamic potentials, including the Maxwell relations, is presented in Table~\tr{8.1}.
+
+\begin{table}[htbp]
+\newcommand{\Tpdc}[3]{\displaystyle\pdc{#1}{#2}{#3}}
+\newcommand{\Tmix}[3]{\displaystyle\frac{\partial^2 #1}{\partial #2\,\partial #3}}
+\hrule height .08em \vspace{1ex}
+\tabcaption{8.1}{Relationships involving the thermodynamic potentials.}
+\centering\small
+\setlength{\tabcolsep}{0pt}\renewcommand{\arraystretch}{1.1}
+\setlength{\aboverulesep}{1.1ex}\setlength{\belowrulesep}{1.3ex}
+\begin{tabular*}{\linewidth}{@{\hspace{.8em}\extracolsep{\fill}}c c r@{\extracolsep{0pt}}l@{\extracolsep{\fill}} r@{\extracolsep{0pt}}l@{\hspace{.8em}}}
+\toprule
+Thermodynamic & Independent & \multicolumn{2}{c}{Reciprocity} & \multicolumn{2}{c}{Maxwell}\\
+Potential & Variables & \multicolumn{2}{c}{Relations} & \multicolumn{2}{c}{Relations}\\
+\midrule
+\textbf{Internal energy} & $S, V$
+ & $T$ & ${}= \Tpdc{U}{S}{V}$ & $\Tpdc{T}{V}{S}$ & ${}= -\Tpdc{P}{S}{V}$\\[2.6ex]
+$U$ & $dU = T\,dS - P\,dV$
+ & $-P$ & ${}= \Tpdc{U}{V}{S}$ & & ${}= \Tmix{U}{V}{S}$\\
+\midrule
+\textbf{Enthalpy} & $S, P$
+ & $T$ & ${}= \Tpdc{H}{S}{P}$ & $\Tpdc{T}{P}{S}$ & ${}= \Tpdc{V}{S}{P}$\\[2.6ex]
+$H = U + PV$ & $dH = T\,dS + V\,dP$
+ & $V$ & ${}= \Tpdc{H}{P}{S}$ & & ${}= \Tmix{H}{P}{S}$\\
+\midrule
+\textbf{Helmholtz function} & $T, V$
+ & $S$ & ${}= -\Tpdc{F}{T}{V}$ & $\Tpdc{S}{V}{T}$ & ${}= \Tpdc{P}{T}{V}$\\[2.6ex]
+$F = U - TS$ & $dF = -S\,dT - P\,dV$
+ & $-P$ & ${}= \Tpdc{F}{V}{T}$ & & ${}= -\Tmix{F}{V}{T}$\\
+\midrule
+\textbf{Gibbs function} & $T, P$
+ & $S$ & ${}= -\Tpdc{G}{T}{P}$ & $\Tpdc{S}{P}{T}$ & ${}= -\Tpdc{V}{T}{P}$\\[2.6ex]
+$G = U - TS + PV$ & $dG = -SdT + V\,dP$
+ & $V$ & ${}= \Tpdc{G}{P}{T}$ & & ${}= -\Tmix{G}{P}{T}$\\
+$\phantom{G} = H - TS\phantom{{}+PV}$\\
+\end{tabular*}
+\end{table}
+
+\sect{The Helmholtz Function}{THE HELMHOLTZ FUNCTION}
+
+We have seen that a key property of the internal energy is that the change in $U$ is the heat flow in an isochoric reversible process. Similarly, the change in the enthalpy $H$ is the heat flow in an isobaric reversible process. We ask: With what quantities can we associate changes in $F$ and $G$ as a result of reversible processes?
+
+Suppose that a system is in thermal contact with a reservoir environment that is at a constant temperature $T$. Let the system undergo a process from some initial state to a final state. According to the second law,
+\[
+\Delta S + \Delta S_0 \geq 0,
+\]
+% Source PDF 149
+\origpage{135}%
+where $\Delta S$ is the entropy change of the system and $\Delta S_0$ is the entropy change of the reservoir. If the reservoir transfers heat to the system, then $\Delta S_0 = -Q/T$ and therefore,
+\[
+Q \leq T\,\Delta S,
+\]
+where the equality sign applies if the process is reversible. If we substitute this in the first law expressed in the form
+\[
+W = -\Delta U + Q,
+\]
+we obtain
+\[
+W \leq -\Delta U + T\,\Delta S,
+\]
+or, since $F = U - TS$,
+\begin{equation}
+W \leq -\Delta F \quad \text{(no change in $T$).} \eqn{8.16}
+\end{equation}
+Thus the change in the Helmholtz function in an isothermal reversible process is the work done on or by the system. More generally, the decrease in $F$ equals
+% Source PDF 150
+\origpage{136}%
+the maximum energy that can be freed in an isothermal process and made available for work.\fn{Actually, it is not necessary that the temperature remain constant during the process; it is only required that the two end points be at temperature $T$.} The function is therefore often called the Helmholtz free energy. (Elsewhere it is frequently given the symbol $A$, an abbreviation for the German word for work, \emph{Arbeit.})
+
+If the system held in thermal contact with the reservoir has a uniform pressure throughout its volume and the latter is also held constant, then the work performed will be zero and
+\begin{equation}
+(\Delta F)_{T,V} \leq 0, \eqn{8.17}
+\end{equation}
+or
+\begin{equation}
+F_f \leq F_i, \eqn{8.18}
+\end{equation}
+where $i$ and $f$ denote the initial and final values, respectively. Hence, if the Helmholtz function is a minimum, any change in the state of the system would increase $F$, which would be contradictory to Equation~\er{8.18}. It follows that the condition for \emph{equilibrium} in a system in thermal contact with a reservoir and kept at constant volume is
+\begin{equation}
+dF = 0, \eqn{8.19}
+\end{equation}
+with $F$ a \emph{minimum.} Since $T$ and $V$ are the most convenient fundamental state variables for the purposes of statistical mechanics, as we shall see, the Helmholtz function becomes a very significant means of specifying a system's properties.
+
+\sect{The Gibbs Function}{THE GIBBS FUNCTION}
+
+The Gibbs function is useful in problems in which $T$ and $P$ are the fundamental variables. Consider a system in a surrounding environment that constitutes a temperature and pressure reservoir. By this we mean that the reservoir is so large that its temperature and pressure remain unchanged. Most chemical reactions and some phase changes (ice melting in a beaker exposed to the atmosphere, for example) take place in this way. As before,
+\[
+Q \leq T\,\Delta S,
+\]
+with
+\[
+Q = \Delta U + P\Delta V,
+\]
+% Source PDF 151
+\origpage{137}%
+where it is assumed that the work done by the system on the surroundings is reversible.
+
+Combining these expressions, we have
+\[
+\Delta U + P\,\Delta V - T\,\Delta S \leq 0.
+\]
+Since
+\[
+G = U + PV - TS,
+\]
+and $T$ and $P$ are constant here, we obtain
+\begin{equation}
+(\Delta G)_{T,P} \leq 0, \eqn{8.20}
+\end{equation}
+or
+\begin{equation}
+G_f \leq G_i. \eqn{8.21}
+\end{equation}
+Spontaneous processes occur in the direction of decreasing $G$. A system in thermal contact with a heat and pressure reservoir moves to a state of \emph{minimum $G$} for which
+\begin{equation}
+dG = 0. \eqn{8.22}
+\end{equation}
+
+It can be shown that if nonmechanical forces (electric forces, magnetic forces, etc.)\ act on a system, doing work $W_{nm}$, then
+\begin{equation}
+W_{nm} \leq -\Delta G \quad \text{(no change in $T$ or $P$).} \eqn{8.23}
+\end{equation}
+The decrease in the Gibbs function is equal to the maximum energy that can be freed in an isothermal, isobaric process and made available for nonmechanical work. Again, $T$ and $P$ need not be fixed throughout the process; they need only have the same initial and final values.
+
+Table~\tr{8.2} lists the applicable conditions for various system states or processes.
+
+\begin{table}[htbp]\centering
+\begin{minipage}{.9\linewidth}
+\hrule height .08em \vspace{1ex}
+\captionsetup{labelsep=none}
+\tabcaption{8.2}{\textup{*}\quad Conditions on thermodynamic variables for different systems or processes.}
+\small
+\setlength{\tabcolsep}{0pt}\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{\linewidth}{@{\hspace{.8em}\extracolsep{\fill}}lccl@{\hspace{.8em}}}
+\toprule
+State of System & Valid & Valid & \multicolumn{1}{c@{\hspace{.8em}}}{Equilibrium}\\
+or Type of Process & Equation & Inequality & \multicolumn{1}{c@{\hspace{.8em}}}{Condition}\\
+\midrule
+$S$ and $V$ constant & $dS = dV = 0$ & $dU \leq 0$ & Minimum $U$\\
+$S$ and $P$ constant & $dS = dP = 0$ & $dH \leq 0$ & Minimum $H$\\
+$T$ and $V$ constant & $dT = dV = 0$ & $dF \leq 0$ & Minimum $F$\\
+$T$ and $P$ constant & $dT = dP = 0$ & $dG \leq 0$ & Minimum $G$\\
+Adiabatic & $\dbar Q = dU + P\,dV = 0$ & $dS \geq 0$ & Maximum $S$\\
+\bottomrule
+\end{tabular*}\par
+\vspace{1ex}\footnotesize
+\textup{*}\,Adapted from Table 7.2 in \emph{Thermodynamics and Statistical Mechanics} by P.~L.~Landsberg, Dover Publications, New York, 1990.
+\end{minipage}
+\end{table}
+
+\sect{Application of the Gibbs Function to Phase Transitions}{APPLICATION OF THE GIBBS FUNCTION TO PHASE TRANSITIONS}
+
+Consider a system consisting of the liquid and vapor phases of some substance in equilibrium at temperature $T$ and pressure $P$. Let $n_1''$ be the number of kilomoles in the liquid phase and $n_1'''$ the number of kilomoles in the vapor
+% Source PDF 152
+\origpage{138}%
+phase.\footnote[2]{The notation is that used in section~\sr{4.3}: one, two, and three primes denote the solid, liquid, and vapor phases, respectively. Here 1 refers to the initial state and 2 to the final state.} The state of the system is defined in terms of the variables $(T, P, n_1'', n_1''')$. Consider a second state differing from the first only in the number of kilomoles of liquid and vapor and defined by $(T, P, n_2'', n_2''')$ (Figure~\fr{8.2}). Mass is conserved so that
+\begin{equation}
+n_1'' + n_1''' = n_2'' + n_2'''. \eqn{8.24}
+\end{equation}
+We define $g''$ and $g'''$ as the specific Gibbs functions of the liquid and vapor, respectively, associated with the particular substance under investigation. Noting that the Gibbs function is an extensive variable, we have for the two states:
+\begin{align}
+G_1 &= n_1''\,g'' + n_1'''\,g''', \eqn{8.25}\\
+G_2 &= n_2''\,g'' + n_2'''\,g'''. \eqn{8.26}
+\end{align}
+% Source PDF 153
+\origpage{139}%
+Suppose that a reversible transition takes place from state 1 to state 2. Since $(\Delta G)_{T,P} = 0$ for a reversible process, it follows that $G_1 = G_2$. Equating Equations \er{8.25} and \er{8.26} and using Equation~\er{8.24}, we find that
+\begin{equation}
+g'' = g'''. \eqn{8.27}
+\end{equation}
+The specific Gibbs function is the same for the two phases. This is true for all phases in equilibrium, that is, for all points on the curve of the phase transformation (Figure~\fr{8.3}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig8-02}
+\figcaption{8.2}{Liquid and vapor phases of a substance in equilibrium at temperature $T$ and pressure $P$; (a) initial state; (b) final state.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig8-03}
+\figcaption{8.3}{Relationship between temperature and pressure for a liquid and vapor in equilibrium. The derivative $dP/dT$ is the slope of the vaporization curve.}
+\end{figure}
+
+Since at a temperature $T + dT$ and a pressure $P + dP$ we still have equilibrium, it follows that $g'' + dg'' = g''' + dg'''$. Combining this with Equation~\er{8.27}, we have
+\[
+dg'' = dg'''.
+\]
+Using the expression for the differential previously derived, we can write
+\[
+-s''\,dT + v''\,dP = -s'''\,dT + v'''\,dP,
+\]
+or
+\[
+(s''' - s'')dT = (v''' - v'')dP.
+\]
+Thus
+\begin{equation}
+\od{P}{T} = \frac{s''' - s''}{v''' - v''}. \eqn{8.28}
+\end{equation}
+% Source PDF 154
+\origpage{140}%
+From the definition of entropy,
+\begin{equation}
+s''' - s'' = \frac{\ell_{23}}{T}, \eqn{8.29}
+\end{equation}
+where $\ell_{23}$ is the latent heat of vaporization. Since heat is absorbed as a liquid becomes a vapor, $\ell_{23}$ is positive and $s''' > s''$. Substituting Equation~\er{8.29} in Equation~\er{8.28} gives
+\begin{equation}
+\left(\od{P}{T}\right)_{\!23} = \frac{\ell_{23}}{T(v''' - v'')} \quad \text{(liquid-vapor).} \eqn{8.30}
+\end{equation}
+This is the famous Clausius-Clapeyron equation. It gives the \emph{slope} of the curve denoting the boundary between the liquid and vapor phases, that is, the vaporization curve. Similar expressions hold for the sublimation and fusion curves:
+\begin{align}
+\left(\od{P}{T}\right)_{\!13} &= \frac{\ell_{13}}{T(v''' - v')} \quad \text{(solid-vapor),} \eqn{8.31}\\
+\left(\od{P}{T}\right)_{\!12} &= \frac{\ell_{12}}{T(v'' - v')} \quad \text{(solid-liquid).} \eqn{8.32}
+\end{align}
+The latent heats in these expressions are positive, and the slopes are all positive for substances that expand on melting. A notable exception is water, which contracts when ice melts into liquid; for this case $(dP/dT)_{12} < 0$.
+
+The Clausius-Clapeyron equation, combined with the appropriate equations of state, can in principle yield equations for the phase transformation curves. A simple example is the vaporization curve describing, say, the conversion of liquid water to steam. Here $v''' \gg v''$ (see Chapter~\chr{2}), and so
+\[
+\left(\od{P}{T}\right)_{\!23} \approx \frac{\ell_{23}}{Tv'''}.
+\]
+If we treat the vapor as an ideal gas,
+\[
+v''' \approx \frac{RT}{P},
+\]
+so that
+\[
+\od{P}{T} \approx \frac{\ell_{23}}{R}\,\frac{P}{T^2}.
+\]
+% Source PDF 155
+\origpage{141}%
+If $\ell_{23}$ is assumed to be temperature-independent, upon integrating we obtain
+\begin{equation}
+P = P_0 \exp\left[-\frac{\ell_{23}}{R}\left(\frac{1}{T} - \frac{1}{T_0}\right)\right], \eqn{8.33}
+\end{equation}
+where $(T_0, P_0)$ denotes some fixed point on the curve.\fn{The more general solution is
+\[
+P = P_0 \exp\left[\frac{1}{R}\int \frac{\ell_{23}(T)}{T^2}\,dT\right].
+\]}
+
+The Clausius-Clapeyron equation can also help us understand why the ice point of water (273.15~K) is 0.01~K below the triple point (273.16~K). Solving for $dT$ in Equation~\er{8.32}, we have
+\[
+dT = \frac{T(v'' - v')}{\ell_{12}}\,dP.
+\]
+For the small temperature change involved, we can write
+\[
+\Delta T = \frac{T(v'' - v')}{\ell_{12}}\,\Delta P
+\]
+and assume that the specific volumes $v''$ and $v'$ are constant. This equation gives the change in temperature as the pressure is increased from the low value at the triple point ($P_{TP} = 4.58$~Torr) to atmospheric pressure, the pressure at which the normal melting point of water is defined.
+
+The density of pure liquid water is $1000\unit{kg\,m^{-3}}$ and the density of ice is $916\unit{kg\,m^{-3}}$. Noting that the specific volume in $\mathrm{m^3\,kg^{-1}}$ is just the reciprocal of the density, we have $v'' = 1.00 \times 10^{-3}\unit{m^3\,kg^{-1}}$ and $v' = 1.09 \times 10^{-3}\unit{m^3\,kg^{-1}}$, to three significant figures. The latent heat of melting for water is $\ell_{12} = 3.34 \times 10^5\unit{J\,kg^{-1}}$. Writing $P_{TP}$ in Pascals, we have
+\[
+\Delta P = P_{\text{atm}} - P_{TP} = 1.01 \times 10^5\unit{Pa} - 610\unit{Pa} \approx 1.01 \times 10^5\unit{Pa}.
+\]
+Then
+\[
+\Delta T = \frac{273(1.00 \times 10^{-3} - 1.09 \times 10^{-3})(1.01 \times 10^5)}{3.34 \times 10^5} = -0.0074\unit{K}.
+\]
+The presence of dissolved air in a mixture of ice and water further lowers the temperature at which ice melts by 0.0023~K. The total reduction of temperature below the triple point of water is therefore 0.0097~K, or approximately 0.01~K.
+
+% Source PDF 156
+\origpage{142}%
+\sect{An Application of the Maxwell Relations}{AN APPLICATION OF THE MAXWELL RELATIONS}
+
+As an example of the use of a Maxwell relation, consider an ideal gas that undergoes an isothermal reversible change from pressure $P_0$ to pressure $P$. By definition of the entropy,
+\[
+\dbar Q_r = T\,dS.
+\]
+We express $S$ as a function of the fundamental state variables of the problem---namely, $T$ and $P$:
+\[
+S = S(T, P).
+\]
+Then
+\[
+dS = \pdc{S}{T}{P}dT + \pdc{S}{P}{T}dP.
+\]
+Since the process is isothermal, $dT = 0$, and
+\[
+\dbar Q_r = T\pdc{S}{P}{T}dP.
+\]
+From Table 7.1,\ednote{Table~\tr{8.1} of the present chapter is meant.} we select the Maxwell relation
+\[
+\pdc{S}{P}{T} = -\pdc{V}{T}{P}.
+\]
+Thus
+\[
+\dbar Q_r = -T\pdc{V}{T}{P}dP.
+\]
+For an ideal gas,
+\begin{gather*}
+PV = nRT,\\
+\pdc{V}{T}{P} = \frac{nR}{P},
+\end{gather*}
+and
+\[
+Q_r = -nRT\int_{P_0}^{P}\frac{dP}{P} = -nRT\ln\left(\frac{P}{P_0}\right).
+\]
+% Source PDF 157
+\origpage{143}%
+If $P > P_0$, the negative sign indicates that heat flows \emph{out} of the system in the process.
+
+\sect{Conditions of Stable Equilibrium}{CONDITIONS OF STABLE EQUILIBRIUM}
+
+The second law states that in spontaneous processes the entropy increases. Maximum entropy corresponds to thermodynamic equilibrium. Furthermore, maximum entropy is a point of \emph{stable} equilibrium: if the system is perturbed slightly from its equilibrium state, it will return to that state spontaneously. We wish to examine the implications of this fundamental law of nature.
+
+Since $U = U(S, V)$, it follows that $S = S(U, V)$. The maximization of $S$ is a problem in multivariate calculus.\fn{See, for example, \emph{Calculus: One and Several Variables,} 4th edition, by S.~L.~Salas and E.~Hille, Wiley, New York, 1982, pp.~792 ff.} A theorem states that the function $f(x, y)$ has an absolute maximum if, for all points in the domain,
+\begin{enumerate}
+\item $f_{xx} < 0$,
+\item $D > 0$,
+\end{enumerate}
+where
+\[
+D \equiv \begin{vmatrix} f_{xx} & f_{xy}\\ f_{yx} & f_{yy} \end{vmatrix} = f_{xx}f_{yy} - (f_{xy})^2.
+\]
+(In this section, the subscripts indicate differentiation; for example, $f_{xy} = \partial^2 f/\partial x\,\partial y$.) Thus the conditions on $S$ are
+\begin{enumerate}
+\item $S_{UU} < 0$,
+\item $D = S_{UU}\,S_{VV} - (S_{UV})^2 > 0$.
+\end{enumerate}
+
+From the combined first and second laws,
+\begin{equation}
+dS = S_U\,dU + S_V\,dV = \frac{1}{T}dU + \frac{P}{T}dV. \eqn{8.34}
+\end{equation}
+Thus
+\begin{equation}
+S_U = \frac{1}{T}, \quad S_V = \frac{P}{T}. \eqn{8.35}
+\end{equation}
+Taking the differential of the first of these equations, we obtain
+\[
+S_{UU}\,dU + S_{VU}\,dV = -\frac{dT}{T^2}.
+\]
+% Source PDF 158
+\origpage{144}%
+Then
+\[
+S_{UU}\pdc{U}{T}{V} = -\frac{1}{T^2}.
+\]
+Since
+\[
+C_V = \pdc{U}{T}{V},
+\]
+it follows that
+\begin{equation}
+S_{UU} = -\frac{1}{C_V T^2}. \eqn{8.36}
+\end{equation}
+The temperature $T$ is always positive. Therefore the first condition for stability, $S_{UU} < 0$, implies that
+\begin{equation}
+C_V > 0. \eqn{8.37}
+\end{equation}
+
+Now let's take the differentials of the \emph{two} equations labeled Equation~\er{8.35}:
+\begin{align*}
+S_{UU}\,dU + S_{VU}\,dV &= -\frac{dT}{T^2},\\
+S_{VU}\,dU + S_{VV}\,dV &= -\frac{P}{T^2}dT + \frac{dP}{T}.
+\end{align*}
+We can solve for $dV$ (or $dU$) using Cramer's rule:
+\begin{equation}
+dV = \frac{\begin{vmatrix*}[l]
+S_{UU} & -\dfrac{dT}{T^2}\\[2.4ex]
+S_{VU} & -\dfrac{P}{T^2}dT + \dfrac{dP}{T}
+\end{vmatrix*}}{D}, \eqn{8.38}
+\end{equation}
+where $D \equiv S_{UU}\,S_{VV} - (S_{UV})^2$. Expanding the determinant in the numerator and rearranging terms, we obtain
+\[
+D\,dV = \frac{S_{UU}}{T}dP + (S_{VU} - S_{UU}\,P)\frac{dT}{T^2}.
+\]
+% Source PDF 159
+\origpage{145}%
+Then
+\[
+D\pdc{V}{P}{T} = \frac{S_{UU}}{T},
+\]
+or
+\[
+D = \frac{S_{UU}}{T}\pdc{P}{V}{T}.
+\]
+Now
+\[
+\kappa \equiv -\frac{1}{V}\pdc{V}{P}{T}, \quad\text{and}\quad S_{UU} = -\frac{1}{C_V T^2}
+\]
+from Equation~\er{8.36}, so that
+\begin{equation}
+D = \frac{1}{C_V\,\kappa T^2 V}.\ednote{The three preceding relations give $T^3$ instead of $T^2$; the conclusion is not affected.} \eqn{8.39}
+\end{equation}
+Since $C_V$, $T$, and $V$ are all positive, the second condition for stability, $D > 0$, implies that
+\begin{equation}
+\kappa > 0. \eqn{8.40}
+\end{equation}
+
+We conclude that for \emph{thermal} stability, the addition of heat to a body causes the temperature to increase:
+\[
+C_V \equiv \left(\frac{\dbar Q}{dT}\right)_{\!V} > 0.
+\]
+For \emph{mechanical} stability, a decrease of pressure causes an increase in volume:
+\[
+\kappa \equiv -\frac{1}{V}\pdc{V}{P}{T} > 0.
+\]
+That is, for a closed system, stable \emph{thermodynamic} equilibrium consists of thermal and mechanical equilibrium.
+
+There are a few exceptions to this otherwise general result. At critical points the heat capacities and the compressibility can diverge and the stability conditions are then violated. It is also interesting to note that long-range forces can give rise to negative heat capacities. Such modifications have by no means been fully investigated as yet.
+
+% Source PDF 160
+\origpage{146}%
+\problems
+
+\begin{problem}{8-1}
+A van der Waals gas and an ideal gas are originally at the same pressure, temperature, and volume. If each gas undergoes a reversible isothermal compression, which gas will experience the greater change in entropy?
+\end{problem}
+
+\begin{problem}{8-2}
+Show that for the an\ednote{The word ``the'' is superfluous.} ideal gas
+\begin{parts}
+\item $\displaystyle f = c_v(T - T_0) - c_vT\ln\left(\frac{T}{T_0}\right) - RT\ln\left(\frac{v}{v_0}\right) - s_0T.$
+\item $\displaystyle g = c_P(T - T_0) - c_PT\ln\left(\frac{T}{T_0}\right) + RT\ln\left(\frac{P}{P_0}\right) - s_0T.$
+\end{parts}
+\end{problem}
+
+\begin{problem}{8-3}
+A cylinder contains a piston on each side of which is one kilomole of an ideal gas. The walls of the cylinder are diathermal and the system is in contact with a heat reservoir at a temperature of 0\degC. The initial volumes of the gaseous subsystems on either side of the piston are 12~liters and 2~liters, respectively. The piston is now moved reversibly so that the final volumes are each 7~liters. What is the change in the Hemholtz\ednote{Misprint for ``Helmholtz.''} potential? (Note that this is the work delivered to the system by the reservoir.)
+\end{problem}
+
+\begin{problem}{8-4}
+Derive the following equations:
+\begin{parts}
+\item $\displaystyle F = U + T\pdc{F}{T}{V};$
+\item $\displaystyle C_V = -T\left(\frac{\partial^2 F}{\partial T^2}\right)_{\!V} \quad \text{(reversible process);}$
+\item $\displaystyle H = G - T\pdc{G}{T}{P};$
+\item $\displaystyle C_P = -T\left(\frac{\partial^2 G}{\partial T^2}\right)_{\!P} \quad \text{(reversible process);}$
+\end{parts}
+(The third relation is the Gibbs-Helmholtz equation, alluded to in Chapter~\chr{10}.)
+\end{problem}
+
+\begin{problem}{8-5}
+The Helmholtz function of a certain gas is
+\[
+F = -\frac{n^2a}{V} - nRT\ln(V - nb) + J(T),
+\]
+where $J$ is a function of $T$ only. Derive an expression for the pressure of the gas.
+\end{problem}
+
+\begin{problem}{8-6}
+The Gibbs function of a certain gas is
+\[
+G = nRT\ln P + A + BP + \frac{CP^2}{2} + \frac{DP^3}{3},
+\]
+where $A$, $B$, $C$, and $D$ are constants. Find the equation of state of the gas.
+\end{problem}
+
+% Source PDF 161
+\origpage{147}%
+\begin{problem}{8-7}
+The specific Gibbs function of a gas is given by
+\[
+g = RT\ln\left(\frac{P}{P_0}\right) - AP,
+\]
+where $A$ is a function of $T$. Find expressions for:
+\begin{parts}
+\item the equation of state;
+\item the specific entropy;
+\item the specific Helmholtz function.
+\end{parts}
+\end{problem}
+
+\begin{problem}{8-8}
+\begin{parts}
+\item A van der Waals gas undergoes an isothermal expansion from specific volume $v_1$ to specific volume $v_2$. Calculate the change in the specific Helmholtz function.
+\item Calculate the change in the specific internal energy in terms of $v_1$ and $v_2$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{8-9}
+Start with the first Maxwell relation listed in Table~\tr{8.1} and derive the second by using the cyclical and recipirocal\ednote{Misprint for ``reciprocal.''} relations (Appendix~A) and the identity
+\[
+\pdc{x}{y}{f}\pdc{y}{z}{f}\pdc{z}{x}{f} = 1.
+\]
+(The remaining Maxwell relations can be derived in a similar manner.)
+\end{problem}
+
+\begin{problem}{8-10}
+\begin{parts}
+\item Prove that
+\[
+c_P = T\pdc{s}{T}{P},
+\]
+and use the result to show that
+\[
+\pdc{c_P}{P}{T} = -T\left(\frac{\partial^2 v}{\partial T^2}\right)_{\!P}.
+\]
+\item Prove that $c_P$ for an ideal gas is a function of $T$ only.
+\end{parts}
+\end{problem}
+
+\begin{problem}{8-11}
+In Figure~\fr{2.2} depicting the isotherms for a van der Waals gas, the shaded areas were shown by Maxwell to be equal. The path $bcd$ is the segment of an isotherm along which liquid and vapor are in equilibrium. Prove Maxwell's result by noting that $\Delta g = 0$ for a phase change ($P$ and $T$ constant) and calculating $\Delta f$.
+\end{problem}
+
+\begin{problem}{8-12}
+The $P$-$v$ diagram in Figure~\fr{8.4} shows two neighboring isotherms in the region of a liquid-gas phase transition. By considering a Carnot cycle between temperatures $T$ and $T + dT$ in the region shown, derive the Clausius-Clapeyron equation $dP/dT = \ell_{23}/T(\Delta v)$. Here $\Delta v$ is the specific volume change between gas and liquid.
+\end{problem}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig8-04}
+\figcaption{8.4}{$P$-$v$ diagram for an infinitesimal Carnot cycle.}
+\end{figure}
+
+\begin{problem}{8-13}
+The equations of the sublimation and the vaporization curves of a particular material are given by
+\begin{align*}
+\ln P &= 0.04 - 6/T \quad \text{(sublimation),}\\
+\ln P &= 0.03 - 4/T \quad \text{(vaporization),}
+\end{align*}
+% Source PDF 162
+\origpage{148}%
+where $P$ is in atmospheres.
+\begin{parts}
+\item Find the temperature of the triple point.
+\item Show that the specific latent heats of vaporization and sublimation are $4R$ and $6R$, respectively. (You may assume that the specific volume in the vapor phase is much larger than the specific volume in the liquid and solid phases.)
+\item Find the latent heat of fusion.
+\end{parts}
+\end{problem}
+
+\begin{problem}{8-14}
+\begin{parts}
+\item Calculate the slope of the fusion curve of ice in $\mathrm{Pa\,K^{-1}}$ at the normal melting point. At this temperature, the heat of fusion is $3.34 \times 10^5\unit{J\,kg^{-1}}$ and the change in specific volume on melting is $-9.05 \times 10^{-5}\unit{m^3\,kg^{-1}}$.
+\item Ice at $-2$\degC{} and atmospheric pressure is compressed isothermally. Find the pressure at which the ice starts to melt (in atmospheres).
+\end{parts}
+\end{problem}

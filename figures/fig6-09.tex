@@ -1,0 +1,34 @@
+% scan page 107
+\begin{tikzpicture}[scan,flow/.style={curve,-{Latex[length=2.3mm,width=1.7mm]}}]
+\draw (77.5,139) -- (77.5,222.3) -- (470.5,222.3) -- (470.5,139);
+\draw (77.5,569) -- (77.5,484.5) -- (470.5,484.5) -- (470.5,569);
+\draw (140.5,355.5) circle (35) (408.3,355.5) circle (35);
+\draw[curve] (140.5,222.3) -- (140.5,320.5) (140.5,390.5) -- (140.5,484.5)
+  (408.3,222.3) -- (408.3,320.5) (408.3,390.5) -- (408.3,484.5);
+\draw[flow] (140.5,315) -- (140.5,265.5);
+\draw[flow] (140.5,480) -- (140.5,432);
+\draw[flow] (408.3,228) -- (408.3,273.5);
+\draw[flow] (408.3,396) -- (408.3,440);
+\draw[flow] (443.3,355.5) -- (518,355.5);
+\node[lab] at (142,355.5) {M$'$};
+\node[lab] at (408.3,355.5) {M};
+\node[lab] at (277,184) {$T_2$};
+\node[lab] at (274.5,531) {$T_1$};
+\node[lab,anchor=base east] at (126.5,279) {$Q_1$};
+\node[lab,anchor=base east] at (125.5,445) {$Q_1$};
+\node[lab,anchor=base west] at (422,280) {$Q_2$};
+\node[lab,anchor=base west] at (421,446) {$Q_1$};
+\node[lab,anchor=base west] at (522.5,363.5) {$W$};
+\node[lab] at (272.5,635) {(a)};
+% (b)
+\draw (576.5,141) -- (576.5,223.7) -- (702.5,223.7) -- (702.5,141);
+\draw (638.2,356.5) circle (35);
+\draw[curve] (638.2,223.7) -- (638.2,321.5);
+\draw[flow] (638.2,229) -- (638.2,274.5);
+\draw[flow] (673.2,356.5) -- (747.5,356.5);
+\node[lab] at (638.2,356.5) {M};
+\node[lab] at (640.5,185) {$T_2$};
+\node[lab,anchor=base west] at (652,281) {$Q_2 + Q_1$};
+\node[lab,anchor=base west] at (751.5,364.5) {$W$};
+\node[lab] at (636.5,635) {(b)};
+\end{tikzpicture}

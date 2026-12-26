@@ -1,0 +1,584 @@
+% Source PDF 99
+\chapter{The Second Law of Thermodynamics}\label{ch:6}
+\origpage{85}%
+\begin{opening}
+\opensec{6.1}{Introduction}
+\opensec{6.2}{The Mathematical Concept of Entropy}
+\opensec{6.3}{Irreversible Processes}
+\opensec{6.4}{Carnot's Theorem}
+\opensec{6.5}{The Clausius Inequality and the Second Law}
+\opensec{6.6}{Entropy and Available Energy}
+\opensec{6.7}{Absolute Temperature}
+\opensec{6.8}{Combined First and Second Laws}
+\end{opening}
+% Source PDF 100
+\origpage{86}%
+% Source PDF 101
+\origpage{87}%
+\sect{Introduction}{INTRODUCTION}
+
+The first law of thermodynamics is remarkable in its generality, simplicity, and utility. Yet our statement of it is in some respects less than satisfactory. Furthermore, in our discussion of heat engines in the previous chapter, we hinted that the first law does not constitute a complete theory because certain processes that it permits do not occur in nature.
+
+The problems are as follows. First, classical thermodynamics is concerned with states of equilibrium and various processes connecting them. We have seen that there is a very substantial advantage in dealing with state variables, changes that are expressible as exact differentials. Then the exact process by which a final state is reached from a given initial state is immaterial; the transition is independent of the particular path taken. However, two of the three quantities appearing in our statement of the first law---the work performed and the heat exchanged---are inexact differentials. The question arises: Is there any way in which we can write the first law in terms of state variables only?
+
+A second concern is that our theory emphasizes \textit{reversible} processes---that is, quasi-static processes in which no dissipative forces such as friction are present. But reversible processes are idealizations whereas real processes are irreversible, and the first law draws no distinction between them. This leads us to ask: Is there some state variable by which we can distinguish between a reversible and an irreversible process?
+
+Finally, in Chapter~\chr{5} we noted that certain processes are impossible that are by no means prohibited by the first law. It is not possible to construct a machine that converts all the heat it extracts from a reservoir into useful mechanical work. It is not possible to transfer heat from a cold body to a hot body without supplying energy in the form of work. The first law says nothing about these prohibitions, these ``principles of impotency,'' as they have been called. Is there, then, something missing from our theory? Do we require a second fundamental law for a complete description of our world as it actually is?
+
+The answer is \textit{yes} to all of these questions. We will begin by introducing the concept of entropy as a useful mathematical variable. Phenomenological observations will give the concept its physical meaning.
+
+% Source PDF 102
+\origpage{88}%
+\sect{The Mathematical Concept of Entropy}{THE MATHEMATICAL CONCEPT OF ENTROPY}
+
+The first law in its most general form (for a closed system) is
+\begin{equation}
+dU = \dbar Q - \dbar W. \eqn{6.1}
+\end{equation}
+Neither $\dbar Q$ nor $\dbar W$ is an exact differential; only their difference is exact. We saw that for a reversible process the work is configuration work alone, which can be expressed as
+\[
+\dbar W_r = P\,dV,
+\]
+where the subscript denotes a reversible process. Thus
+\begin{equation}
+\frac{\dbar W_r}{P} = dV. \eqn{6.2}
+\end{equation}
+Now, the volume $V$ is a state variable and $dV$ is an exact differential. By multiplying $\dbar W_r$ by the \textit{integrating factor} $1/P$, we have replaced an inexact differential with an exact one.
+
+Is there an integrating factor for $\dbar Q$ or $\dbar Q_r$ that will lead to an exact differential? We note that $P$ is an intensive state variable while $\dbar W_r$ is an extensive variable. The quantity $\dbar W_r/P$ is therefore extensive. Also, two of the three fundamental state variables $P$, $V$, and $T$ appear in Equation~\er{6.2}. This leaves $T$ as the ``unused'' fundamental state variable and suggests the relation
+\begin{equation}
+\frac{\dbar Q_r}{T} \equiv dS. \eqn{6.3}
+\end{equation}
+That is, the reciprocal of the absolute temperature is an integrating factor that permits the replacement of the inexact differential $\dbar Q_r$ by the exact differential $dS$. Equation~\er{6.3} is in fact Clausius's definition of the \textit{entropy} $S$. The term is derived from the Greek word \textit{en-} + \textit{trepein} for ``turning'' or ``changing.''
+
+When we substitute Equations~\er{6.2} and \er{6.3} in Equation~\er{6.1} we obtain
+\begin{equation}
+dU = T\,dS - P\,dV \eqn{6.4}
+\end{equation}
+for a \textit{reversible process}. Thus we have succeeded in writing the first law entirely in terms of state variables.
+
+There are two remaining concerns: (1) we have not proved that $dS$ is an exact differential; and (2) Equation~\er{6.4} appears to hold for reversible processes only. This would seem to indicate that we have replaced a completely general statement of the first law with one that is restricted to a special case. Both of these problems will be addressed later in this chapter.
+
+% Source PDF 103
+\origpage{89}%
+\sect{Irreversible Processes}{IRREVERSIBLE PROCESSES}
+
+We have already encountered irreversible processes in discussing dissipative work. Consider the following processes and the results observed in nature:
+\begin{enumerate}
+\item A battery will discharge through a resistor, releasing energy (Figure~\fr{6.1}). The reverse will not happen: adding energy to the resistor by heating will not cause the battery to charge itself.
+\item Two gases, initially in separate adjoining chambers, will mix uniformly when the partition separating the chambers is removed (Figure~\fr{6.2}). The gases will not separate spontaneously once mixed.
+\item A gas in one portion of a chamber is allowed to undergo a free expansion into an evacuated section of the chamber (Figure~\fr{6.3}). The gas will not compress itself back into its original volume.
+\item Heat flows from a high temperature body to a low temperature reservoir in the absence of other effects (Figure~\fr{6.4}). The reverse process does not take place. If $T_2 > T_1$ initially, the body comes to temperature $T_1$.
+\end{enumerate}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-01}
+\figcaption{6.1}{Battery discharging current through a resistor in a medium to which heat can be supplied.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-02}
+\figcaption{6.2}{Two different gases, (a) before mixing, and (b) after mixing.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-03}
+\figcaption{6.3}{Free expansion of a gas into an evacuated chamber.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-04}
+\figcaption{6.4}{Body in contact with a lower temperature reservoir before equilibrium is reached.}
+\end{figure}
+
+% Source PDF 104
+\origpage{90}%
+In processes such as these, the impossibility of the occurrence of the reverse process was first encountered in two famous statements of the second law:
+\begin{statement}
+Clausius statement: It is impossible to construct a device that operates in a cycle and whose sole effect is to transfer heat from a cooler body to a hotter body (Figure~\fr{6.5}).
+
+\medskip
+Kelvin-Planck statement: It is impossible to construct a device that operates in a cycle and produces no other effect than the performance of work and the exchange of heat with a single reservoir (Figure~\fr{6.6}).
+\end{statement}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-05}
+\figcaption{6.5}{Schematic diagram of a device forbidden by the Clausius statement of the second law. If $T_2 > T_1$ then $Q_2 = Q_1$, with $W = 0$, is impossible.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-06}
+\figcaption{6.6}{Schematic diagram of a device forbidden by the Kelvin-Planck statement of the second law. It is impossible to have $W = Q$.}
+\end{figure}
+
+% Source PDF 105
+\origpage{91}%
+\sect{Carnot's Theorem}{CARNOT'S THEOREM}
+
+We have said that Carnot argued that efficient engines must operate as closely as possible to a Carnot cycle. Using the Clausius statement of the second law, we can prove Carnot's theorem which states:
+\begin{statement}
+No engine operating between two reservoirs can be more efficient than a Carnot engine operating between those same two reservoirs.
+\end{statement}
+
+We consider two engines, M (Carnot) and M$'$ (hypothetical), and assume $\eta' > \eta$. That is,
+\begin{equation}
+\frac{W'}{Q_2'} > \frac{W}{Q_2}. \eqn{6.5}
+\end{equation}
+The engines are depicted schematically in Figure~\fr{6.7}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-07}
+\figcaption{6.7}{Two engines: (a) a Carnot engine M and (b) a hypothetical engine M$'$ with efficiency assumed to exceed that of the Carnot engine.}
+\end{figure}
+
+Since a Carnot engine is reversible, it may be driven backward (as a \textit{refrigerator}) by the work from M$'$. We can arrange the position of the adiabats
+% Source PDF 106
+\origpage{92}%
+so that in one cycle of each engine, M uses exactly as much work as M$'$ produces. Thus $|W| = |W'|$. The ``composite'' engine is shown in Figure~\fr{6.8}. Paying careful attention to signs, we note that
+\[
+|W'| = |Q_2'| - |Q_1'|
+\]
+and
+\[
+-|W| = |Q_1| - |Q_2|,
+\]
+or
+\[
+|W| = |Q_2| - |Q_1|.
+\]
+The equality $|W| = |W'|$ therefore gives
+\[
+|Q_2| - |Q_1| = |Q_2'| - |Q_1'|
+\]
+or
+\[
+|Q_2| - |Q_2'| = |Q_1| - |Q_1'|.
+\]
+Taking account of the signs in Equation~\er{6.5} and noting that $|W| = |W'|$, we see that $|Q_2| > |Q_2'|$ and therefore $|Q_1| > |Q_1'|$. We conclude that the composite engine does no work, but extracts heat $|Q_1| - |Q_1'|$ from the cold reservoir and delivers an amount $|Q_2| - |Q_2'|$ to the hot reservoir. This conclusion violates the Clausius statement, so our hypothetical engine cannot exist. It follows that $\eta \ge \eta'$.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-08}
+\figcaption{6.8}{The two engines of Figure~\fr{6.7} harnessed together, with the hypothetical engine driving the Carnot engine configured as a refrigerator.}
+\end{figure}
+
+We can show that if the Clausius statement is violated, the Kelvin-Planck statement is also violated. In this sense the two statements are equivalent.
+% Source PDF 107
+\origpage{93}%
+Referring to Figure~\fr{6.9}, we consider a hypothetical machine M$'$ that, in violation of the Clausius statement, extracts heat from a cold reservoir and delivers the same amount of heat to the hot reservoir (no work is done on the machine). The Carnot engine M absorbs heat $Q_2$ from the hot reservoir, does work $W$, and rejects heat $Q_1$. The work done is $W = Q_2 + Q_1$. For the \textit{composite} engine, \textit{no} heat is exchanged at the cold reservoir, but heat $Q_2 + Q_1$ is extracted from the hot reservoir and an equal amount of work is done. This violates the Planck-Kelvin statement.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-09}
+\figcaption{6.9}{(a) A composite engine in violation of the Clausius statement; and (b) the equivalent engine, in violation of the Kelvin-Planck statement.}
+\end{figure}
+
+Continuing the proof of Carnot's theorem, we have shown that $\eta \ge \eta'$. Suppose that the hypothetical engine were \textit{reversible}. Then
+\begin{equation}
+\eta_{\text{C}} \ge \eta_r, \eqn{6.6}
+\end{equation}
+where the subscript C denotes the Carnot engine and $r$ the reversible hypothetical engine. Since \textit{both} engines are reversible, the Carnot engine could have been used to drive the other engine backward (as a refrigerator), and we would have the result
+\begin{equation}
+\eta_{\text{C}} \le \eta_r. \eqn{6.7}
+\end{equation}
+If both Equations~\er{6.6} and \er{6.7} are to be satisfied,
+\begin{equation}
+\eta_{\text{C}} = \eta_r. \eqn{6.8}
+\end{equation}
+% Source PDF 108
+\origpage{94}%
+That is to say, \textit{all} reversible engines operating between the same reservoirs have the same efficiency $\eta = 1 - T_1/T_2$. Irreversible engines will have a lesser efficiency. This is Carnot's theorem.
+
+\sect{The Clausius Inequality and the Second Law}{THE CLAUSIUS INEQUALITY AND THE SECOND LAW}
+
+For a Carnot cycle we have seen that (Equation~\reflink{eq:5.20}{5.20}):
+\begin{equation}
+\frac{Q_2}{T_2} + \frac{Q_1}{T_1} = 0. \eqn{6.9}
+\end{equation}
+The quantity $Q/T$ is known as the \textit{Carnot ratio}. From this we deduced the efficiency $\eta = 1 - T_1/T_2$ and proved that the efficiency of all reversible cycles has this value. Applying the Carnot ratio to an infinitely narrow Carnot diagram (finite temperature difference but infinitesimally small quantities of heat extracted and rejected), we obtain
+\begin{equation}
+\frac{\dbar Q_2}{T_2} + \frac{\dbar Q_1}{T_1} = 0. \eqn{6.10}
+\end{equation}
+
+We consider an arbitrary reversible cycle and represent it as a continuous contour in a $P$--$V$ diagram. We replace the process by infinitely narrow Carnot cycles (Figure~\fr{6.10}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-10}
+\figcaption{6.10}{$P$-$V$ diagram of a reversible cycle. The process is replaced by infinitesimal Carnot cycles.}
+\end{figure}
+
+The fact that the continuous contour is replaced by a sequence of infinitesimal saw-toothed steps is not problematical; the adjacent adiabats cancel each other, leaving only the contributions at the boundary. By an extension of Equation~\er{6.10}, we obtain
+\begin{equation}
+\sum_i \frac{\dbar Q_i}{T_i} \rightarrow \oint \frac{\dbar Q_r}{T} = 0, \eqn{6.11}
+\end{equation}
+% Source PDF 109
+\origpage{95}%
+where the integration is carried out over the whole contour. The subscript $r$ emphasizes the reversible nature of the cycle. Since the integrand is the differential $dS$ of the entropy, it instantly follows that $dS$ is an \textit{exact} differential and $S$ is a state variable.
+
+Consider next an irreversible cycle. An irreversible Carnot cycle that operates between the same temperatures and produces the same work has a smaller efficiency $\eta'$ than the efficiency $\eta$ of a reversible Carnot cycle. That is, $\eta' < \eta$, which implies that
+\[
+\frac{Q_1'}{Q_2'} < \frac{Q_1}{Q_2} = -\frac{T_1}{T_2},
+\]
+or
+\begin{equation}
+\frac{Q_2'}{T_2} + \frac{Q_1'}{T_1} < 0. \eqn{6.12}
+\end{equation}
+For an infinitely narrow Carnot diagram we have
+\[
+\frac{\dbar Q_2'}{T_2} + \frac{\dbar Q_1'}{T_1} < 0
+\]
+instead of Equation~\er{6.10}. Following the same reasoning as before, it is clear that for an arbitrary cycle that is partly or wholly irreversible, we must have
+\begin{equation}
+\oint \frac{\dbar Q'}{T} < 0. \eqn{6.13}
+\end{equation}
+Combining Equations~\er{6.11} and \er{6.13} we obtain the famous \textit{Clausius inequality}
+\begin{equation}
+\oint \frac{\dbar Q}{T} \le 0, \eqn{6.14}
+\end{equation}
+where the equal sign holds for reversible processes. Equation~\er{6.14} is sometimes taken as a statement of the second law.
+
+Finally, we consider the change in entropy in an irreversible process. Let $1 \rightarrow 2$ be an irreversible change and $2 \rightarrow 1$ be any reversible path connecting the two states in the $P$-$V$ diagram of Figure~\fr{6.11}. Then Equation~\er{6.14} gives
+\[
+\oint \frac{\dbar Q}{T} = \underbrace{\int_1^2 \frac{\dbar Q}{T}} + \int_2^1 \frac{\dbar Q_r}{T} \le 0.
+\]
+% Source PDF 110
+\origpage{96}%
+Changing the order of integration and the sign of the second term, we have
+\[
+\underbrace{\int_1^2 \frac{\dbar Q}{T}}_{\text{(irreversible)}} \le \int_1^2 \frac{\dbar Q_r}{T} \equiv S_2 - S_1.
+\]
+Thus
+\[
+\Delta S \equiv S_2 - S_1 \ge \int_1^2 \frac{\dbar Q}{T},
+\]
+or, in differential form,
+\begin{equation}
+dS \ge \frac{\dbar Q}{T}. \eqn{6.15}
+\end{equation}
+Again, the equality sign holds for a reversible process, and the inequality is appropriate for an irreversible process.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-11}
+\figcaption{6.11}{An irreversible change (dashed line) and a reversible path connecting states 1 and 2.}
+\end{figure}
+
+Suppose now that the system is isolated. Then $\dbar Q = 0$ and $dS \ge 0$ or
+\begin{equation}
+\Delta S \equiv S_2 - S_1 \ge 0 \quad \text{(isolated system)} \eqn{6.16}
+\end{equation}
+for a finite process. We conclude that
+\begin{statement}
+The entropy of an isolated system increases in any irreversible process and is unaltered in any reversible process. This is the principle of increasing entropy.
+\end{statement}
+
+It is to be noted that this statement refers to \textit{net} entropy changes. It does not say that the entropy of part of the system cannot decrease. If, for example, heat flows from body $A$ to body $B$ at a lower temperature, with both bodies contained in an adiabatic enclosure, $\Delta S_A$ is then negative (because of the sign of $\dbar Q_A$), but $\Delta S = \Delta S_A + \Delta S_B$ will still be positive (Figure~\fr{6.12}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-12}
+\figcaption{6.12}{Two bodies in thermal contact in an adiabatic enclosure.}
+\end{figure}
+
+% Source PDF 111
+\origpage{97}%
+The adiabatic enclosure contains everything that interacts during the process and we can define this assembly as our \textit{universe}. (This is not to be confused with the real universe, which may or may not constitute an isolated system.) If, then, our universe consists of a system and its surroundings, it follows that
+\begin{equation}
+\Delta S_{\text{universe}} = \Delta S_{\text{system}} + \Delta S_{\text{surroundings}} \ge 0. \eqn{6.17}
+\end{equation}
+
+The fact that the entropy of an isolated system can never decrease in a process provides a direction for the sequence of natural events. The laws of mechanics are second-order equations in time $t$ and are unaltered by the replacement of $t$ with $-t$. As far as these equations are concerned, all physical processes can run backward as well as forward. Clearly this is not so; the story of Humpty Dumpty illustrates that processes go only in the direction of increasing entropy. It is for this reason that the law of increasing entropy is often described as providing ``the arrow of time'' for the evolution of natural processes.
+
+\sect{Entropy and Available Energy}{ENTROPY AND AVAILABLE ENERGY}
+
+Another way of expressing the results of the second law is in terms of what is known as \textit{available energy}. It is impossible to utilize all the internal energy of a body for the production of mechanical work, since work can only be obtained by extracting heat from the body and giving it to an engine whose efficiency is less than unity. Suppose that the temperature of a body is $T_2$ and that a reversible engine works between $T_2$ and $T_1$, which is the temperature of a large reservoir to which the engine can give up heat and is also the lowest temperature available (Figure~\fr{6.13}). Then, if the body gives an amount of heat $\dbar Q$ to the engine, only part of it---namely, $\dbar Q(1 - T_1/T_2)$---can be converted into mechanical work. If the engine is irreversible, still less work can be obtained. The available energy is defined to be $\dbar Q(1 - T_1/T_2)$, while the unavailable energy is $T_1\dbar Q/T_2$.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-13}
+\figcaption{6.13}{Diagram showing the amount of heat available to do mechanical work: $\protect\dbar W = \protect\dbar Q(1 - T_1/T_2)$.}
+\end{figure}
+
+% Source PDF 112
+\origpage{98}%
+Corresponding to the principle that the entropy always increases in a spontaneous process there is the principle that the available energy always decreases in an irreversible cycle. We could state that
+\begin{statement}
+There exists no process that can increase the available energy in the universe.
+\end{statement}
+\noindent The property of increasing entropy is equivalent to saying that energy is always being degraded into forms that are more and more difficult to use for the production of work.
+
+The significance of entropy becomes clearer when we consider heat to be the energy of molecular motion. The lack of complete availability of that energy for the production of work is due to the randomness of the molecular motion. It is impossible to reduce the motion of each molecule simultaneously to zero by the action of forces acting on the body as a whole, and so it is impossible to extract all the heat energy from a body. Thus the property of increasing entropy means that the molecular motion of an isolated system always tends to become more random, and the entropy can be thought of as a measure of the ``randomness'' of the internal motion of a system. This connection between entropy and randomness will be made quantitative by means of statistical thermodynamics.
+
+\sect{Absolute Temperature}{ABSOLUTE TEMPERATURE}
+
+The Carnot cycle together with Carnot's theorem can serve as the basis for defining an absolute temperature scale. Carnot's theorem shows that the ratio $Q_1/Q_2$ has the same value for all reversible engines that operate between the same temperatures. The special fact about a reversible Carnot cycle is that the efficiency is independent of the nature of the working substance. It can therefore be used to define an absolute scale of temperature as follows.
+
+% Source PDF 113
+\origpage{99}%
+Let $\theta$ denote an empirical temperature, based on the expansion of an ideal gas. Divide a Carnot cycle into two subcycles, each using the same material (Figures~\fr{6.14} and \fr{6.15}).\ednote{In Figure~\fr{6.15} the lowest reservoir is labeled $T_1$ in the book; $\theta_1$ is meant.}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-14}
+\figcaption{6.14}{Representation in the $\theta$-$V$ plane of a Carnot cycle divided into two sub-cycles.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-15}
+\figcaption{6.15}{The two Carnot engines in series depicted in the $\theta$-$V$ diagram of Figure~\fr{6.14}.}
+\end{figure}
+
+Let the path $a \rightarrow b$ in a $\theta$-$V$ diagram represent an isothermal expansion during which heat $Q_2$ flows into the system. Similarly, $c \rightarrow d$ is an isothermal compression during which heat $Q_1$ flows out of the system. For the cycle \textit{abcda},
+\[
+\frac{Q_1}{Q_2} = f(\theta_2,\theta_1),
+\]
+% Source PDF 114
+\origpage{100}%
+where $f$ is an unknown function of the two temperatures $\theta_1$ and $\theta_2$. Our challenge is to find $f$. To do this, consider cycle \textit{abefa}. For this subcycle,
+\[
+\frac{Q_i}{Q_2} = f(\theta_2,\theta_i).
+\]
+Similarly, for the subcycle \textit{fecdf},
+\[
+\frac{Q_1}{Q_i} = f(\theta_i,\theta_1).
+\]
+Thus
+\[
+\frac{Q_1}{Q_i}\cdot\frac{Q_i}{Q_2} = \frac{Q_1}{Q_2},
+\]
+or
+\[
+f(\theta_i,\theta_1)f(\theta_2,\theta_i) = f(\theta_2,\theta_1).
+\]
+Because the right-hand\ednote{Read ``right-hand side.''} is a function of $\theta_1$ and $\theta_2$ only, the left-hand side must also depend on these variables alone. This is only possible if
+\[
+f(\theta_i,\theta_1) = \frac{\phi(\theta_1)}{\phi(\theta_i)} \quad\text{and}\quad f(\theta_2,\theta_i) = \frac{\phi(\theta_i)}{\phi(\theta_2)}.
+\]
+Then
+\[
+\frac{Q_1}{Q_2} = f(\theta_2,\theta_1) = \frac{\phi(\theta_1)}{\phi(\theta_2)},
+\]
+independent of the properties of any given substance. Here $\phi$ is another unknown function. Since the scale of temperature is arbitrary, we can introduce a thermodynamic temperature scale using $\phi$ itself instead of $\theta$. Kelvin suggested
+\begin{equation}
+T = A\phi(\theta), \quad A = \text{constant}, \eqn{6.18}
+\end{equation}
+so that
+\begin{equation}
+\frac{|Q_1|}{|Q_2|} = \frac{T_1}{T_2}. \eqn{6.19}
+\end{equation}
+This ratio is the same as the ratio of the temperatures obtained in our analysis of the Carnot cycle, in which the working substance is an ideal gas.
+
+% Source PDF 115
+\origpage{101}%
+The problem remains to determine the function $\phi(\theta)$. The proof is long, but is worth the effort. Using the definition of the entropy, we can write the first law in the following form (in terms of intensive variables):
+\begin{equation}
+ds = \frac{1}{T}(du + P\,dv). \eqn{6.20}
+\end{equation}
+This equation is true in general, as will be discussed in Section~\sr{6.8}. We take $T$ and $v$ to be the fundamental independent variables and let $u = u(T,v)$. Then
+\begin{equation}
+du = \pdc{u}{T}{v}\,dT + \pdc{u}{v}{T}\,dv. \eqn{6.21}
+\end{equation}
+Substituting this expression in Equation~\er{6.20}, we have
+\begin{equation}
+ds = \frac{1}{T}\pdc{u}{T}{v}\,dT + \frac{1}{T}\left[\pdc{u}{v}{T} + P\right]dv. \eqn{6.22}
+\end{equation}
+But also, $s = s(T,v)$, so that
+\begin{equation}
+ds = \pdc{s}{T}{v}\,dT + \pdc{s}{v}{T}\,dv. \eqn{6.23}
+\end{equation}
+It follows from Equations~\er{6.22} and \er{6.23} that
+\begin{equation}
+\pdc{s}{T}{v} = \frac{1}{T}\pdc{u}{T}{v}, \eqn{6.24}
+\end{equation}
+and
+\begin{equation}
+\pdc{s}{v}{T} = \frac{1}{T}\left[\pdc{u}{v}{T} + P\right]. \eqn{6.25}
+\end{equation}
+Now
+\[
+\left[\pd{}{v}\pdc{s}{T}{v}\right]_T = \left[\pd{}{T}\pdc{s}{v}{T}\right]_v,
+\]
+since the second derivatives are independent of the order of differentiation. We can therefore differentiate Equation~\er{6.24} with respect to $v$ and Equation~\er{6.25} with respect to $T$ and equate the resulting expressions. This leads to the important relation
+% Source PDF 116
+\origpage{102}%
+\begin{equation}
+\pdc{u}{v}{T} = T\pdc{P}{T}{v} - P. \eqn{6.26}
+\end{equation}
+Given Equation~\er{6.18}, we can write
+\begin{equation}
+\pdc{u}{v}{T} = \pdc{u}{v}{\theta}, \eqn{6.27}
+\end{equation}
+and, by the chain rule,
+\[
+\pdc{P}{T}{v} = \pdc{P}{\theta}{v}\left(\od{\theta}{T}\right).
+\]
+The last derivative is a total derivative, as seen from Equation~\er{6.18}. Thus Equation~\er{6.26} becomes
+\[
+\pdc{u}{v}{\theta} = T\pdc{P}{\theta}{v}\left(\od{\theta}{T}\right) - P,
+\]
+or
+\begin{equation}
+\frac{dT}{T} = \frac{\displaystyle\pdc{P}{\theta}{v}\,d\theta}{\displaystyle\pdc{u}{v}{\theta} - P}. \eqn{6.28}
+\end{equation}
+For an ideal gas, $Pv/\theta = K$ (a constant), and $u = u(\theta)$. Thus
+\[
+\pdc{P}{\theta}{v} = \frac{K}{v} = \frac{1}{v}\left(\frac{Pv}{\theta}\right) = \frac{P}{\theta},
+\]
+and
+\[
+\pdc{u}{v}{\theta} = 0.
+\]
+Substituting these relations in Equation~\er{6.28},\ednote{The denominator on the right of Equation~\er{6.28} should be $\spdc{u}{v}{\theta} + P$, as follows from the preceding equation; the result below is obtained with this sign.} we obtain the result
+\[
+\frac{dT}{T} = \frac{d\theta}{\theta},
+\]
+or
+\begin{equation}
+T = A'\theta, \eqn{6.29}
+\end{equation}
+% Source PDF 117
+\origpage{103}%
+where $A'$ is a constant of proportionality. An appropriate choice of $A'$ makes $\theta$ \textit{equal} to $T$; we can then use $T$ to represent both the empirical temperature and the equivalent thermodynamic temperature. The definition of the Kelvin scale is completed by assigning to $T_1$ in Equation~\er{6.19} the value of 273.16~K, the temperature of the triple point of water. For a Carnot engine operating between temperatures $T$ and $T_1$, we have
+\begin{equation}
+T = 273.16\unit{K}\,\frac{|Q|}{|Q_1|}. \eqn{6.30}
+\end{equation}
+The smaller the value of $Q$, the lower the corresponding value $T$. The smallest value of $Q$ is zero and the corresponding value of $T$ is zero, called \textit{absolute zero}. In a Carnot cycle, heat is transferred during the isothermal processes. Hence, if a system undergoes a reversible isothermal process without heat transfer, the temperature at which the process takes place is absolute zero. This is a fundamental definition of absolute zero.
+
+\sect{Combined First and Second Laws}{COMBINED FIRST AND SECOND LAWS}
+
+We saw early in the chapter that for a reversible process,
+\begin{equation}
+dU = \dbar Q_r - \dbar W_r = T\,dS - P\,dV, \eqn{6.31}
+\end{equation}
+where $\dbar Q_r = T\,dS$ and $\dbar W_r = P\,dV$. In its most general form, the first law can be written
+\begin{equation}
+dU = \dbar Q - \dbar W \quad \text{(general)}. \eqn{6.32}
+\end{equation}
+The second law states that $T\,dS = \dbar Q_r > \dbar Q$ for an irreversible process. We can write
+\begin{equation}
+\dbar Q_r = \dbar Q + \varepsilon \quad \text{(irreversible)}, \eqn{6.33}
+\end{equation}
+where $\varepsilon$ is a positive quantity. Substituting this in Equation~\er{6.31} gives
+\begin{equation}
+dU = \dbar Q + \varepsilon - \dbar W_r \quad \text{(irreversible)}. \eqn{6.34}
+\end{equation}
+Comparing Equation~\er{6.34} with Equation~\er{6.32} we see that $\dbar W < \dbar W_r$, or, more specifically,
+\begin{equation}
+\dbar W = \dbar W_r - \varepsilon \quad \text{(irreversible)}. \eqn{6.35}
+\end{equation}
+This is exactly what we expect: the total work done by the system is the reversible configuration work (the useful mechanical work) plus the (negative)
+% Source PDF 118
+\origpage{104}%
+dissipative work associated with frictional forces. The latter appears as heat in Equation~\er{6.33}. Therefore,
+\begin{equation}
+dU = \dbar Q - \dbar W = \dbar Q_r - \varepsilon - (\dbar W_r - \varepsilon), \eqn{6.36}
+\end{equation}
+or
+\begin{equation}
+dU = T\,dS - P\,dV \quad \text{(general)}. \eqn{6.37}
+\end{equation}
+Evidently Equation~\er{6.37} has the same universality as Equation~\er{6.32}. It's just that $\dbar Q$ is identifiable with $T\,dS$ and $\dbar W$ with $P\,dV$ only for a \textit{reversible} process. In fact, Equation~\er{6.37} is not restricted to a process at all; it simply expresses a relationship among the state variables of a system and the difference between the values of these variables for two neighboring equilibrium states.
+
+Consider two irreversible processes. For the free expansion of a gas, $\dbar W = 0$ but $P\,dV$ is finite. Similarly, $\dbar Q = 0$ but $T\,dS$ has a nonzero value (the entropy increases in the process). For adiabatic stirring, $\dbar Q = 0$ but $T\,dS \ne 0$ and $dS > 0$. Also, $dV = 0$ but $\dbar W \ne 0$, since stirring work is done.
+
+Equation~\er{6.37} is by far the most important relation in classical thermodynamics.
+
+\problems
+
+\begin{problem}{6-1}
+A Carnot engine operates on 1~kg of methane (CH$_4$), which we shall consider to be an ideal gas. Take $\gamma = 1.35$. The ratio of the maximum volume to the minimum volume ($c$ and $a$ on the Carnot cycle diagram of Figure~\fr{5.7}) is 4 and the cycle efficiency is 25 percent. Find the entropy increase of the methane during the isothermal expansion.
+\end{problem}
+
+\begin{problem}{6-2}
+Find the change in entropy of the system during the following processes:
+\begin{parts}
+\item 1~kg of water is heated reversibly by an electric heating coil from 20\degC{} to 80\degC{} ($c_P = 1\unit{cal\,g^{-1}\,{}^\circ C^{-1}} = 4.18 \times 10^3\unit{J\,kg^{-1}\,K^{-1}}$).
+\item 1~kg of ice at 0\degC{} and 1~atm pressure melts at the same temperature and pressure. (The latent heat of fusion is $3.34 \times 10^5\unit{J\,kg^{-1}}$.)
+\item 1~kg of steam at 100\degC{} and 1~atm pressure condenses to water at the same temperature and pressure. (The latent heat of vaporization is $2.26 \times 10^6\unit{J\,kg^{-1}}$.)
+\end{parts}
+\end{problem}
+
+\begin{problem}{6-3}
+The low temperature specific heat of a diamond varies with temperature according to
+\[
+c_v = 1.88 \times 10^6\left(\frac{T}{\theta}\right)^3\unit{J\,kilomole^{-1}\,K^{-1}},
+\]
+% Source PDF 119
+\origpage{105}%
+where the Debye temperature $\theta = 2230$~K. What is the entropy change of 1~g of diamond when it is heated at constant volume from 4~K to 300~K? (The atomic weight of carbon is 12.)
+\end{problem}
+
+\begin{problem}{6-4}
+An electric current of 1~A flows for 10~s in a resistor of resistance 25~ohms. The resistor is submerged in a large volume of water, the temperature of which is 280~K. What is the change in the entropy of the resistor? Of the water?
+\end{problem}
+
+\begin{problem}{6-5}
+A thermally insulated resistor of 20~ohms has a current of 2~A passed through it for 1~second. It is initially at 20\degC. The mass of the resistor is 5~g; $c_P$ for the resistor is $850\unit{J\,kg^{-1}\,K^{-1}}$.
+\begin{parts}
+\item What is the temperature rise?
+\item What is the entropy change of the resistor and the universe?
+\end{parts}
+(Hint: In the actual process, dissipative work is done on the resistor. Imagine a reversible process taking it between the same equilibrium states.)
+\end{problem}
+
+\begin{problem}{6-6}
+An inventor claims to have developed an engine that takes in $10^8$~J at a temperature of 400~K, rejects $4 \times 10^7$~J at a temperature of 200~K, and delivers 15~kilowatt hours of mechanical work. Would you advise investing money to put this engine on the market?
+\end{problem}
+
+\begin{problem}{6-7}
+Derive an expression for the entropy of an ideal gas
+\begin{parts}
+\item As a function of $T$ and $V$.
+\item As a function of $T$ and $P$.
+\end{parts}
+Assume that the specific heats of the gas are constants.
+\end{problem}
+
+\begin{problem}{6-8}
+An ideal monatomic gas undergoes a reversible expansion from specific volume $v_1$ to specific volume $v_2$.
+\begin{parts}
+\item Calculate the change in specific entropy $\Delta s$ if the expansion is isobaric.
+\item Calculate $\Delta s$ if the process is isothermal.
+\item Which is larger? By how much?
+\end{parts}
+\end{problem}
+
+\begin{problem}{6-9}
+A kilomole of an ideal gas undergoes a reversible isothermal expansion from a volume of 5~liters to a volume of 10~liters at a temperature of 20\degC.
+\begin{parts}
+\item What is the change in entropy of the gas? Of the universe?
+\item What are the corresponding changes of entropy if the process is a free expansion?
+\end{parts}
+\end{problem}
+
+\begin{problem}{6-10}
+\begin{parts}
+\item Show that for reversible changes in temperature at constant volume, $c_v = T\spdc{s}{T}{v}$.
+\item Assume that $c_v = aT + bT^3$ for a metal at low temperatures. Calculate the variation of the specific entropy with temperature.
+\end{parts}
+\end{problem}
+
+% The number of this problem is printed with a point.
+\begin{problem}{6.11}\label{prob:6-11}%
+Consider a van der Waals gas.
+\begin{parts}
+\item Show that $c_v$ is a function of $T$ only. (Hint: use Equation~\er{6.26}).
+\item Show that the specific internal energy is
+\[
+u = \int c_v dT - a/v + u_o.
+\]
+\item Show that the specific entropy is
+\[
+s = \int \frac{c_v}{T}dT + R\ln(v - b) + s_o.
+\]
+\end{parts}
+\end{problem}
+
+% Source PDF 120
+\origpage{106}%
+\begin{problem}{6-12}
+When there is a heat flow out of a system during a reversible isothermal process, the entropy of the system decreases. Why doesn't this violate the second law?
+\end{problem}
+
+\begin{problem}{6-13}
+One kilomole of a monatomic ideal gas is carried around the reversible closed cycle shown in Figure~\fr{6.16}. Here $P_1 = 10$~atm, $V_1 = 2\unit{m^3}$, and $V_2 = 4\unit{m^3}$. Calculate the change in entropy for each leg of the cycle and hence show that the entropy change for the complete cycle is zero.
+\end{problem}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-16}
+\figcaption{6.16}{$P$-$V$ diagram for Problem~\reflink{prob:6-13}{6.13}.}
+\end{figure}

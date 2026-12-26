@@ -1,0 +1,19 @@
+% scan page 22
+% The scan is turned by 1.3 degrees; the coordinates are turned back about the origin of the axes.
+\begin{tikzpicture}[scan]
+  \draw[axis] (591,466.4) -- (591,170);
+  \draw[axis] (591,466.4) -- (911,466.4);
+  \draw[axis] (591,466.4) -- (493.5,571.8);
+  \draw[curve] (639,293.1) .. controls (670.6,227.6) and (700.3,192.1) .. (778.4,192.1)
+    .. controls (769.6,245.9) and (834.9,307.5) .. (874.7,331.5)
+    .. controls (823.8,352.4) and (764.6,387.7) .. (740.7,439.5)
+    .. controls (695.7,403.2) and (656.3,348.4) .. cycle;
+  \node[dot] at (756.1,268.8) {};
+  \draw[pointer] (810.1,204) .. controls (778.1,205.8) and (755.5,227.9) .. (756.1,262);
+  \draw[pointer] (887.3,415.2) .. controls (850.4,410) and (833.5,394.5) .. (833.2,354.5);
+  \node[lab] at (591,147) {$T$};
+  \node[lab] at (927,466.4) {$V$};
+  \node[lab] at (475,588) {$P$};
+  \node[lab,anchor=west] at (817,204) {equilibrium state};
+  \node[lab,anchor=west] at (897,415.5) {$f(P,V,T)$};
+\end{tikzpicture}

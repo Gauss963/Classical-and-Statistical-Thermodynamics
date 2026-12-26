@@ -1,0 +1,396 @@
+% Source PDF 33
+\chapter{Equations of State}\label{ch:2}
+\origpage{19}%
+\begin{opening}
+\opensec{2.1}{Introduction}
+\opensec{2.2}{Equation of State of an Ideal Gas}
+\opensec{2.3}{Van Der Waals' Equation for a Real Gas}
+\opensec{2.4}{\PvT{} Surfaces for Real Substances}
+\opensec{2.5}{Expansivity and Compressibility}
+\opensec{2.6}{An Application}
+\end{opening}
+
+% Source PDF 34
+\origpage{20}%
+% Source PDF 35
+\origpage{21}%
+\sect{Introduction}{INTRODUCTION}
+
+In thermodynamics, we add to the basic dimensions of mass, length and time the ``fourth dimension'' of temperature. We saw in Chapter~\chr{1} that the concept of temperature is intimately associated with the notion of systems in thermal equilibrium. Perhaps the simplest example of a thermodynamic system is a homogeneous fluid---say, a gas or vapor.\fn{The laws of thermodynamics apply to all forms of matter, but they are most easily formulated and understood when applied to gases.} Its state, as we have observed, can be described by an equation of the form
+\begin{equation}
+f(P,V,T)=0. \eqn{2.1}
+\end{equation}
+The equation of state connects the three fundamental state variables, only two of which are independent. It is an expression of the results of experiments. Every system has its own equation of state.
+
+We note that the equation of state does not involve time. Classical thermodynamics deals mainly with systems in thermal, mechanical, and chemical equilibrium---that is, \emph{thermodynamic equilibrium}---and does not concern itself with the rate at which a process takes place.
+
+The mechanical variables occur in ``canonically conjugate'' pairs, one an extensive variable, the other intensive. Thus the volume $V$ (extensive) is ``conjugate'' to the pressure $P$ (intensive). The situation is analogous to that in mechanics, where the generalized position coordinates $q_k$ and the generalized momenta $p_k$ form canonically conjugate pairs.
+
+In thermodynamics, the quantity $PdV$ is the differential of work (with units of energy). We are led to ask if there is an extensive state variable canonically conjugate with the temperature whose product has the unit of energy. This very important question will be addressed in Chapter~\chr{6}.
+
+% Source PDF 36
+\origpage{22}%
+\sect{Equation of State of an Ideal Gas}{EQUATION OF STATE OF AN IDEAL GAS}
+
+The equation of state of a system composed of $m$ kg of a gas whose molecular weight is $M$ is given approximately by
+\begin{equation}
+PV=\frac{m}{M}\,RT, \eqn{2.2}
+\end{equation}
+where $R$ is a universal constant, having the same value for all gases:
+\begin{equation}
+R=8.314\times10^3\,\frac{\mathrm{J}}{\mathrm{kilomole}\cdot\mathrm{K}}. \eqn{2.3}
+\end{equation}
+Since $n\equiv m/M$ is the number of kilomoles of the gas, we can write
+\begin{equation}
+PV=nRT. \eqn{2.4}
+\end{equation}
+This equation is called the equation of state of an ideal gas or perfect gas. It includes the laws of Boyle, Gay-Lussac, Charles, and Avogadro, which were discovered over a period of 200 years.
+
+In 1811 Avogadro postulated that at a given temperature and pressure equal volumes of all gases contain equal numbers of molecules. The reason for this is that the molecules in a given sample of gas have negligible volumes compared with the volume of the sample itself.
+
+In Equation~\er{2.4} we note that the extensive variable $V$ divided by $n$, the number of kilomoles of the gas, is the specific volume $v$. Thus the equation of state can be written $Pv=RT$. The projections of the surface $f(P,v,T)=0$ on the $P$-$v$ plane, the $P$-$T$ plane, and the $v$-$T$ plane are shown in Figure~\fr{2.1}. We use whatever diagram is most appropriate for the process we are interested in.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig2-01}
+\figcaption{2.1}{Diagrams for an ideal gas. In (a) the isotherms are equilateral hyperbolae; in (b) the isochores are straight lines; and in (c) the isobars are also straight lines.}
+\end{figure}
+
+% Source PDF 37
+\origpage{23}%
+\sect{Van Der Waals' Equation for a Real Gas}{VAN DER WAALS' EQUATION FOR A REAL GAS}
+
+The characteristic equation of an ideal gas represents the behavior of real gases fairly well for high temperatures and low pressures. However, when the temperature and pressure are such that the gas is near \emph{condensation}, important deviations from the ideal gas law are observed.
+
+Among the numerous equations of state that have been introduced to represent the behavior of real gases, that of van der Waals is especially interesting because of its simplicity and because it satisfactorily describes the behavior of many substances over a wide range of temperature and pressure.
+
+Van der Waals derived his equation from considerations based on kinetic theory, taking into account to a first approximation the size of a molecule and the cohesive forces between molecules. His equation of state is
+\begin{equation}
+\left(P+\frac{a}{v^2}\right)(v-b)=RT, \eqn{2.5}
+\end{equation}
+where $a$ and $b$ are characteristic constants for a given substance. For $a=b=0$, Equation~\er{2.5} reduces to the equation of state for an ideal gas.
+
+The term $a/v^2$ arises from the intermolecular forces due to the overlap of electron clouds. The constant $b$ takes into account the finite volume occupied by the molecules; its effect is to subtract from the volume term.
+
+Multiplication of Equation~\er{2.5} by $v^2$ yields the equation
+\begin{equation}
+Pv^3-(Pb+RT)v^2+av-ab=0. \eqn{2.6}
+\end{equation}
+The result is a cubic equation in $v$ with three roots, only one of which needs to be real. In Figure~\fr{2.2} some isotherms calculated from the van der Waals equation have been drawn.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig2-02}
+\figcaption{2.2}{Isotherms for a van der Waals gas.}
+\end{figure}
+
+As $T$ increases, the curves approach $Pv=\text{constant}$. The correction terms in the van der Waals equation become less important. For $T<T_C$, there is a local maximum and minimum value of $P$. The transition between the two types of curves is a curve having an inflection point CP, the so-called \emph{critical curve}, $T=T_C$. Imagine that the volume is decreased by loading a piston confining the gas in a cylinder. Suppose one moves along an isotherm for which $T<T_C$. After we reach a maximum of the curve, the pressure begins to fall. This is an unstable region since the pressure no longer increases as the volume is diminished.
+
+Actually, this portion of the isotherm is not really traversed at all because the gas undergoes a \emph{change of phase}.\fn{The transition from a gas to a liquid, from a liquid to a solid, etc.\ is termed a ``phase change'' or a ``phase transformation.''} Assume that the compression
+% Source PDF 38
+\origpage{24}%
+begins at point $a$ in the diagram. Part of the gas begins to liquefy at $b$ and the pressure remains \emph{constant} as the volume is further decreased as long as the temperature is held constant. Between $b$ and $d$, liquid and vapor are in equilibrium. Finally, at $d$ liquefaction is complete. Thereafter the curve rises steeply because it takes a large increase of pressure to compress a liquid.
+
+The curves with no extrema ($T\ge T_C$) can have no regions of this kind. Above $T_C$ it is impossible to liquefy a gas, no matter how large the pressure is. The interface between a liquid and a vapor is not discernible.
+
+The critical values $v_C$, $T_C$, and $P_C$ of a substance can be expressed in terms of the constants $a$ and $b$ that appear in van der Waals' equation. For $T=T_C$,
+\begin{equation}
+P_C=\frac{RT_C}{v_C-b}-\frac{a}{v_C^{\,2}}. \eqn{2.7}
+\end{equation}
+The point at which the tangent to the curve is horizontal is given by
+\begin{equation}
+\pdc{P}{v}{C}=0=-\frac{RT_C}{(v_C-b)^2}+\frac{2a}{v_C^{\,3}}, \eqn{2.8}
+\end{equation}
+and the point of inflection is the point at which the rate of change of the slope is zero:
+\begin{equation}
+\left(\frac{\partial^2P}{\partial v^2}\right)_{\!C}=0=\frac{2RT_C}{(v_C-b)^3}-\frac{6a}{v_C^{\,4}}. \eqn{2.9}
+\end{equation}
+% Source PDF 39
+\origpage{25}%
+Solving these equations yields
+\begin{align}
+v_C&=3b, \notag\\[.6ex]
+T_C&=\frac{8a}{27Rb}, \notag\\[.6ex]
+P_C&=\frac{a}{27b^2}. \eqn{2.10}
+\end{align}
+Evidently, $P_Cv_C=\frac38RT_C$ for a van der Waals gas at the critical point. The relations of Equation~\er{2.10} suggest that the equation of state of a van der Waals gas can be written in terms of the critical variables, eliminating the constants $a$ and $b$. This is indeed the case (see Problem~\probr{2-5}).
+
+\sect{\PvT{} Surfaces for Real Substances}{\PvT{} SURFACES FOR REAL SUBSTANCES}
+
+Real substances can exist in the gas phase only at sufficiently high temperatures and pressures.\ednote{So printed; ``high temperatures and low pressures'' is meant, as the next sentence shows.} At low temperatures and high pressures transitions occur to the liquid phase and the solid phase. The $P$-$v$-$T$ surface for a pure substance includes these phases as well as the gas phase.
+
+Figure~\fr{2.3} is a schematic diagram of the $P$-$v$-$T$ surface for a substance that contracts on freezing.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig2-03}
+\figcaption{2.3}{$P$-$v$-$T$ surface for a substance that contracts on freezing.}
+\end{figure}
+
+Notice the regions (solid, liquid, gas or vapor) in which the substance can exist in a single phase only. Elsewhere two phases can exist simultaneously in equilibrium, and along the so-called \emph{triple line}, all three phases can coexist.
+% Source PDF 40
+\origpage{26}%
+The physical distinction between the various phases is straightforward. A solid has a definite volume and shape. A liquid has a fixed volume but not a fixed shape. A gas has neither a fixed volume nor shape. A vapor is a gas at any temperature less than the critical temperature.
+
+The projections of the surfaces on the $P$-$T$ plane are of special interest (Figure~\fr{2.4}). The L-V curve is the vapor pressure curve, for which the liquid and vapor phases coexist in equilibrium. It is also known as the ``saturated vapor'' or boiling-point curve. The S-L curve is the freezing point curve, and the S-V curve is the sublimation curve.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig2-04}
+\figcaption{2.4}{$P$-$T$ diagrams for (a) a substance that contracts on freezing; and (b) a substance that expands on freezing.}
+\end{figure}
+
+At $T=T_C$ the specific volumes of the saturated liquid and vapor become equal. For $T>T_C$ there is no separation into two phases; the interface between the liquid and the vapor is indiscernible. By raising the temperature above $T_C$, then increasing the pressure, and finally reducing the temperature, one can make an ``end run'' around the critical point. In this way, it is possible to move from a vapor to a liquid without crossing the vapor pressure curve.
+
+No critical point can exist for solid-liquid equilibrium (the S-L curve). That is because solids and liquids possess different symmetry properties. A normal liquid is isotropic, whereas a solid has a crystalline structure whose orientation defines a particular set of directions. The transition from one symmetry to another is strictly a discontinuous process.
+
+For CO$_2$ the critical temperature is 31.0\degC{} and the critical pressure is 72 atmospheres. The triple point occurs at $-56.6$\degC{} and about 5 atmospheres. When heat is supplied to solid CO$_2$ (dry ice) at atmospheric pressure, it sublimes and changes directly to the vapor phase.
+
+% Source PDF 41
+\origpage{27}%
+For H$_2$O the critical point is 374.2\degC{} and 207 atmospheres. The triple point is 0.01\degC{} and 4.6 torr ($6.0\times10^{-3}$ atm). Thus the pressure must be reduced to a low value to reach the triple point.
+
+Water and a few other substances \emph{expand} on solidifying. Water expands about 10 percent on freezing. A block of ice floats with nine-tenths of its volume below the surface of the water and one-tenth above. (An iceberg floats with one-seventh of its volume above the surface; the difference is because sea water is denser than fresh water and common ice is full of air bubbles.) If water contracted on freezing, the results would be disastrous, but ice floats. During a change of state, there is always a change in volume but the temperature and pressure are constant. For example, at the freezing point of water, the change in volume is 10 percent, as noted. But at the steam point the expansion is enormous: 1~cm$^3$ of liquid water at 100\degC{} becomes 1600~cm$^3$ of steam at this temperature. Changes of state are accompanied by changes in molecular forces. In Figure~\fr{2.5} the specific volume is sketched as a function of temperature for water. Since $v$ is the reciprocal of the density, it follows that the maximum density of water occurs at 4\degC.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/fig2-05}
+\figcaption{2.5}{Sketch of the specific volume of water as a function of temperature.}
+\end{figure}
+
+\sect{Expansivity and Compressibility}{EXPANSIVITY AND COMPRESSIBILITY}
+
+Suppose that the equation of state of a given substance is written in the form
+\begin{equation}
+v=v(T,P). \eqn{2.11}
+\end{equation}
+% Source PDF 42
+\origpage{28}%
+Taking the differential, we obtain
+\begin{equation}
+dv=\pdc{v}{T}{P}dT+\pdc{v}{P}{T}dP. \eqn{2.12}
+\end{equation}
+(The subscript denotes the quantity held constant.) Two important measurable quantities are defined in terms of the partial derivatives. The expansivity, or coefficient of volume expansion, is given by
+\begin{equation}
+\beta\equiv\frac1v\pdc{v}{T}{P}. \eqn{2.13}
+\end{equation}
+This is the fractional change of volume resulting from a change in temperature, at constant pressure. Similarly, the isothermal compressibility is defined as
+\begin{equation}
+\kappa\equiv-\frac1v\pdc{v}{P}{T}, \eqn{2.14}
+\end{equation}
+the fractional change in volume as the pressure changes, with the temperature held constant. The negative sign is used since the volume always decreases with increasing pressure (at constant temperature); that is, the partial derivative is inherently negative, and the isothermal compressibility is a positive quantity.
+
+For an ideal gas, $v=RT/P$, and
+\begin{equation}
+\beta=\frac1v\left(\frac RP\right)=\frac1T. \eqn{2.15}
+\end{equation}
+The higher the temperature, the lower the expansivity. Also,
+\begin{equation}
+\kappa=-\frac1v\left(-\frac{RT}{P^2}\right)=\frac1P. \eqn{2.16}
+\end{equation}
+The isothermal compressibility of an ideal gas is small at high pressures.
+
+For a liquid or a solid, in contrast to a gas, $\beta$ and $\kappa$ are nearly constant over a fairly wide range of temperature and pressure. This experimental fact allows us to develop an approximate equation of state that is useful in many applications. Substituting Equation~\er{2.13} and \er{2.14} in Equation~\er{2.12}, we obtain
+\begin{equation}
+dv=\beta vdT-\kappa vdP. \eqn{2.17}
+\end{equation}
+We assume that the volume change is small when the temperature and pressure are changed so that, to a first approximation, $v\approx v_0$ (a constant), and $\beta$ and $\kappa$ are constants. Then
+\[
+dv\approx\beta v_0dT-\kappa v_0dP.
+\]
+% Source PDF 43
+\origpage{29}%
+Integrating, we have
+\[
+\int_{v_0}^{v}dv=\beta v_0\int_{T_0}^{T}dT-\kappa v_0\int_{P_0}^{P}dP,
+\]
+so that
+\begin{equation}
+v=v_0[1+\beta(T-T_0)-\kappa(P-P_0)]. \eqn{2.18}
+\end{equation}
+This is an approximate equation of state for a liquid or a solid. The volume increases linearly with an increase in temperature and decreases linearly with an increase in pressure.
+
+Suppose that the temperature of a block of copper is increased from 127\degC{} to 137\degC. We wish to know what change in pressure would be necessary to keep the volume constant. For copper in this temperature range,
+\[
+\beta\approx5.2\times10^{-5}\unit{K^{-1}}\text{ and }\kappa\approx7.6\times10^{-12}\unit{Pa^{-1}}.
+\]
+Then, Equation~\er{2.18} gives
+\[
+\Delta P=\frac{\beta}{\kappa}\Delta T=\frac{5.2\times10^{-5}}{7.6\times10^{-12}}(10)=6.8\times10^7\unit{Pa}\approx680\unit{atm}!
+\]
+
+\sect{An Application}{AN APPLICATION}
+
+Suppose that we wish to calculate the decrease in pressure of a fluid when it is cooled from $T_1$ to $T_2$. We know that the equilibrium states of the fluid are fixed by specifying two of the state variables that are related by some equation of state
+\begin{equation}
+f(P,v,T)=0. \eqn{2.19}
+\end{equation}
+We assume that the process in which the fluid is changed from an equilibrium state $(P_1,T_1)$ to another equilibrium state $(P_2,T_2)$ is isochoric---that is, the volume is unchanged. We suppose for a moment that the fluid is cooled \emph{reversibly}. This could be achieved by placing in contact with the fluid a series of large bodies (reservoirs) ranging in temperature from $T_1$ to $T_2$ to effect a quasistatic cooling through a sequence of equilibrium states. For any one of these states we may write Equation~\er{2.19}, or, solving for $P$,
+\begin{equation}
+P=P(v,T). \eqn{2.20}
+\end{equation}
+% Source PDF 44
+\origpage{30}%
+Taking the differential, we obtain
+\begin{equation}
+dP=\pdc{P}{v}{T}dv+\pdc{P}{T}{v}dT. \eqn{2.21}
+\end{equation}
+Since we are assuming that the cooling takes place at constant volume, the first term on the right-hand side is zero. Thus
+\begin{equation}
+P_2-P_1=\int_{T_1}^{T_2}\pdc{P}{T}{v}dT. \eqn{2.22}
+\end{equation}
+Unfortunately, the integrand is unknown. However, using the cyclical relation given in Appendix~A, we have
+\[
+\pdc{P}{T}{v}\pdc{T}{v}{P}\pdc{v}{P}{T}=-1.
+\]
+Thus
+\[
+\pdc{P}{T}{v}=-\frac{1}{\displaystyle\pdc{T}{v}{P}\pdc{v}{P}{T}}
+=-\frac{\displaystyle\pdc{v}{T}{P}}{\displaystyle\pdc{v}{P}{T}}=\frac{\beta}{\kappa}.
+\]
+Substituting this result in Equation~\er{2.22}, we obtain
+\begin{equation}
+P_2-P_1=\frac{\beta}{\kappa}(T_2-T_1), \eqn{2.23}
+\end{equation}
+if $\beta$ and $\kappa$ are independent of $T$. This is negative if $T_2<T_1$, indicating that the pressure is reduced on cooling. Note that this result could have been obtained immediately from Equation~\er{2.18}.
+
+In practice, the cooling would not be reversible because one simply heats the fluid and lets it cool. The result would be large temperature gradients within the fluid itself and between the fluid and its surroundings. Thus the intermediate states are not equilibrium states and the equation of state cannot be applied.
+
+However, the initial and final states \emph{are} equilibrium states, and it doesn't matter how we go from state~1 to state~2 to determine the change in the state variable $P$. This is because $\Delta P=P_2-P_1$ is \emph{independent of the path}, being determined only by the end points. We can choose any convenient path to calculate changes in state functions for processes between a pair of equilibrium states. The most convenient path is a \emph{reversible} path.
+
+% Source PDF 45
+\origpage{31}%
+Our fundamental state variables $P$, $v$, and $T$ are all exact differentials whose integrals are independent of the path. Formulating all thermodynamic relations in terms of state variables will be a goal of the theoretical development; this is called the \emph{condition of integrability}. When we encounter a thermodynamic quantity whose differential is imperfect, we will seek an integrating factor to give us a quantity that we prefer to work with. Appendix~A includes a comprehensive discussion of exact and inexact differentials.
+
+\problems
+
+\begin{problem}{2-1}
+How many kilograms of helium gas are contained in a vessel of 1 liter volume at 50\degC{} if the pressure is one atmosphere? (The atomic weight of helium is 4.)
+\end{problem}
+
+\begin{problem}{2-2}
+A tank of volume 0.5~m$^3$ contains oxygen at a pressure of $1.5\times10^6$~Pa and a temperature of 20\degC. Assume that oxygen behaves like an ideal gas.
+\begin{parts}
+\item How many kilomoles of oxygen are in the tank?
+\item How many kilograms?
+\item Find the pressure if the temperature is increased to 500\degC.
+\item At a temperature of 20\degC, how many kilomoles can be withdrawn from the tank before the pressure falls to 10 percent of the original pressure?
+\end{parts}
+\end{problem}
+
+\begin{problem}{2-3}
+A cylinder provided with a movable piston contains an ideal gas at a pressure $P_1$, specific volume $v_1$, and temperature $T_1$. The pressure and volume are simultaneously increased so that at every instant $P$ and $v$ are related by the equation
+\[
+P=Av,\qquad A=\text{constant}
+\]
+\begin{parts}
+\item Express $A$ in terms of the pressure $P_1$, the temperature $T_1$, and the gas constant $R$.
+\item Make a sketch representing the process in the $P$-$v$ plane.
+\item Find the temperature when the specific volume has doubled, if $T_1=200$~K.
+\end{parts}
+\end{problem}
+
+\begin{problem}{2-4}
+For an ideal gas the slope of an isotherm is given by
+\[
+\pdc{P}{v}{T}=-\frac Pv,
+\]
+and that of an isochore is
+\[
+\pdc{P}{T}{v}=\frac PT.
+\]
+Show that these relations give $Pv=RT$, the equation of state.
+\end{problem}
+
+\begin{problem}{2-5}
+Noting that at the critical point, the three roots of the van der Waals equation are equal (i.e., $(v-v_C)^3=0$), show that the critical values of the specific volume, temperature, and pressure are given by Equation~\er{2.10}. Show that, in
+% Source PDF 46
+\origpage{32}%
+terms of the reduced quantities $v'\equiv v/v_C$, $T'\equiv T/T_C$ and $P'\equiv P/P_C$, the van der Waals equation becomes
+\[
+\left(P'+\frac{3}{v'^2}\right)\left(v'-\frac13\right)=\frac83T'.
+\]
+\end{problem}
+
+\begin{problem}{2-6}
+Using the Berthelot equation of state,
+\[
+P=\frac{RT}{v-b}-\frac{a}{Tv^2},
+\]
+show that
+\[
+v_C=3b,\quad T_C=\sqrt{\frac{8a}{27bR}},\quad P_C=\frac{1}{12b}\sqrt{\frac{2aR}{3b}}.
+\]
+(Hint: As noted in the text, $\partial P/\partial v=0$ and $\partial^2P/\partial v^2=0$ at the critical point.)\\
+Compare the numerical value of $RT_C/P_Cv_C$ with the experimental values given in the following table:
+\par\vspace{1.5ex}
+\begin{tabular}{@{}c@{\hspace{3em}}c@{}}
+\toprule
+Substance & $RT_C/P_Cv_C$\\
+\midrule
+He & 3.06\\
+H$_2$ & 3.27\\
+O$_2$ & 3.42\\
+CO$_2$ & 3.61\\
+H$_2$O & 4.29\\
+\bottomrule
+\end{tabular}
+\end{problem}
+
+\begin{problem}{2-7}
+Using the Dieterici equation of state,
+\[
+P=\frac{RT}{v-b}\,e^{-a/RTv},
+\]
+show that
+\[
+v_C=2b,\quad T_C=\frac{a}{4Rb},\quad P_C=\frac{a}{4e^2b^2},
+\]
+and find the numerical value of $RT_C/P_Cv_C$. How does this compare with the tabulated experimental values?
+\end{problem}
+
+\begin{problem}{2-8}
+\begin{parts}
+\item Making use of the cyclical relation (Equation (A.7) in Appendix~A), find the expansivity $\beta$ of a substance obeying the Dieterici equation of state in Problem~\probr{2-7}.
+\item At higher temperatures and large specific volumes (low densities) all gases approximate an ideal gas. Show that for large values of $T$ and $v$, the expression for $\beta$ obtained in (a) goes over to the corresponding equation for an ideal gas.
+\end{parts}
+\end{problem}
+
+\begin{problem}{2-9}
+Show that in general
+\[
+\pdc{\beta}{P}{T}+\pdc{\kappa}{T}{P}=0.
+\]
+\end{problem}
+
+% Source PDF 47
+\origpage{33}%
+\begin{problem}{2-10}
+A hypothetical substance has an expansivity $\beta=2bT/v$ and an isothermal compressibility $\kappa=a/v$, where $a$ and $b$ are constants. Show that the equation of state is
+\[
+v-bT^2+aP=\text{constant}.
+\]
+\end{problem}
+
+\begin{problem}{2-11}
+Suppose that
+\[
+\beta=\frac{v-a}{Tv},\quad\kappa=\frac{3(v-a)}{4Pv}.
+\]
+Show that the equation of state is
+\[
+P^{3/4}(v-a)=AT,
+\]
+where $a$ and $A$ are constants.
+\end{problem}
+
+\begin{problem}{2-12}
+Show that $\beta$ and $\kappa$ are infinite at the critical point.
+\end{problem}
+
+\begin{problem}{2-13}
+A glass bottle of nominal capacity 250~cm$^3$ is filled brim full of water at 20\degC. If the bottle and contents are heated to 50\degC, how much water spills over? (For water, $\beta=0.21\times10^{-3}\unit{K^{-1}}$. Assume that the expansion of the glass is negligible.)
+\end{problem}
+
+% Source PDF 48
+\origpage{34}%

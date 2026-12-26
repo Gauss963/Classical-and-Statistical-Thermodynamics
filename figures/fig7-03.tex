@@ -1,0 +1,16 @@
+% scan page 132
+\begin{tikzpicture}[scan]
+  \draw[fill=Wall,line join=miter] (443.5,1693) -- (443.5,1369.5) -- (534,1369.5) -- (534,1302)
+    -- (691.5,1302) -- (691.5,1369.5) -- (780,1369.5) -- (780,1693) -- cycle;
+  \draw[fill=white,line join=miter] (471.5,1398.5) rectangle (752.5,1664.5);
+  \draw[fill=white,line join=miter] (561.8,1331.5) rectangle (663,1398.5);
+  \draw[-{Latex[length=2.3mm,width=1.9mm]},line width=1.2pt] (612,1441.5) -- (612,1383);
+  \draw[pointer] (725.5,1322) -- (641,1348.5);
+  \draw[pointer] (498,1729.5) .. controls (482,1708) and (488,1675) .. (504.5,1638);
+  \node[lab] at (612,1362) {$T_1$};
+  \node[lab] at (612,1457.5) {$Q$};
+  \node[lab] at (612,1531) {$T_2$};
+  \node[lab] at (610,1617) {$(T_2>T_1)$};
+  \node[lab,anchor=base west] at (731,1331) {body = system};
+  \node[lab,anchor=base west] at (503,1735) {reservoir = surroundings};
+\end{tikzpicture}

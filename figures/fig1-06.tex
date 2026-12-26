@@ -1,0 +1,42 @@
+% scan page 27
+\begin{tikzpicture}[scan]
+  % mercury in the U-tube
+  \fill[Wall!75] (222.5,1176.5) -- (222.5,1588) .. controls (222.5,1610.4) and (246.7,1636.5) .. (276,1636.5) -- (302,1636.5)
+    .. controls (329,1636.5) and (353.5,1611) .. (353.5,1588) -- (353.5,1338) -- (321.5,1338) -- (321.5,1583)
+    .. controls (321.5,1595.8) and (314,1602.5) .. (302,1602.5) -- (276,1602.5)
+    .. controls (264.4,1602.5) and (254.5,1595.3) .. (254.5,1583) -- (254.5,1176.5) -- cycle;
+  \draw (222.5,1176.5) -- (254.5,1176.5) (321.5,1338) -- (353.5,1338);
+  % outer wall of the U-tube, inner wall of the capillary, up to the bulb
+  \draw (222.5,941) -- (222.5,1588) .. controls (222.5,1610.4) and (246.7,1636.5) .. (276,1636.5) -- (302,1636.5)
+    .. controls (329,1636.5) and (353.5,1611) .. (353.5,1588) -- (353.5,1162)
+    .. controls (353.5,1130.7) and (379.8,1108.5) .. (400,1108.5) -- (576,1108.5)
+    .. controls (597.3,1108.5) and (613.5,1134) .. (613.5,1155) -- (613.5,1291.6);
+  % inner wall of the U-tube, outer wall of the capillary, up to the bulb
+  \draw (254.5,941) -- (254.5,1583) .. controls (254.5,1595.3) and (264.4,1602.5) .. (276,1602.5) -- (302,1602.5)
+    .. controls (314,1602.5) and (321.5,1595.8) .. (321.5,1583) -- (321.5,1160)
+    .. controls (321.5,1106.7) and (363.8,1073.5) .. (394,1073.5) -- (582,1073.5)
+    .. controls (606.3,1073.5) and (647.5,1105) .. (647.5,1155) -- (647.5,1291.6);
+  % bulb about (630.5,1390), as on the scan 4% higher than wide, open at the neck (asin(17/96) = 10.2 degrees)
+  \draw (613.5,1291.6) arc[start angle=259.8,end angle=-79.8,x radius=96,y radius=100];
+  % beaker and water
+  \draw (478,1229.5) -- (785,1229.5);
+  \draw (479,1229.5) .. controls (493,1231) and (500.2,1245.6) .. (500.2,1258) -- (500.2,1545)
+    .. controls (500.2,1555) and (512,1574.5) .. (530,1574.5) -- (732,1574.5)
+    .. controls (747,1574.5) and (761.5,1557) .. (761.5,1545) -- (761.5,1258)
+    .. controls (761.5,1245.6) and (770,1231) .. (784,1229.5);
+  \draw plot[domain=500.2:761.5,samples=120,smooth] (\x,{1257+4.6*sin((\x-503.5)*9.137)});
+  % height h
+  \draw[thinline] (88,1176.5) -- (213,1176.5) (88,1338) -- (213,1338);
+  \draw[pointer] (150.5,1242) -- (150.5,1177.2);
+  \draw[pointer] (150.5,1274) -- (150.5,1337.3);
+  \node[lab] at (150.5,1258) {$h$};
+  % labels
+  \draw[pointer] (784,1273) .. controls (756.3,1272.3) and (727,1281) .. (728.5,1317);
+  \node[lab] at (489,1043) {capillary};
+  \node[lab] at (124,1490) {mercury\\manometer};
+  \node[lab] at (842,1247) {rigid};
+  \node[lab,anchor=west] at (789,1273) {diathermal};
+  \node[lab] at (842,1299) {wall};
+  \node[lab] at (631,1371) {$P$};
+  \node[lab] at (631,1402) {gas};
+\end{tikzpicture}

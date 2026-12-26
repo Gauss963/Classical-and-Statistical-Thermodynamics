@@ -1,0 +1,16 @@
+% scan page 84
+\begin{tikzpicture}[scan]
+  \draw (345,187.5) rectangle (853,434.5);
+  \draw (382.5,228) rectangle (815.5,393.5);
+  \draw[line width=1.7pt,line cap=butt] (599,228) -- (599,393.5);
+  \draw[pointer] (212,208) .. controls (214,240) and (300,273) .. (403.5,274.5);
+  \draw[pointer] (678,166) .. controls (676,205) and (655,280) .. (603,281);
+  \draw[pointer] (257,390) -- (365,358);
+  \draw[pointer] (890,388.5) -- (783.5,357.5);
+  \node[lab,anchor=base] at (212,199) {gas sample};
+  \node[lab,anchor=base] at (681,156) {diaphragm};
+  \node[lab,anchor=base east] at (250,398.5) {thermal insulation};
+  \node[lab,anchor=base west] at (898,397.5) {vacuum};
+  \node[lab,anchor=base] at (492,320) {$v_0$, $T_0$};
+  \node[lab,anchor=base] at (708,320) {$v_1 - v_0$};
+\end{tikzpicture}
