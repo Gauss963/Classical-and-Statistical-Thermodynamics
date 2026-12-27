@@ -32,7 +32,7 @@ What do we mean by this statement? We know that Avogadro's number is
 \[
 N_A = 6.02 \times 10^{26}\unit{molecules\ kilomole^{-1}}
 \]
-and that at standard temperature and pressure (STP), one kilomole of a gas occupies a volume of $22.4\unit{m^3}$. This gives a molecular density of about $3 \times 10^{25}\unit{molecules\ m^{-3}}$ or $3 \times 10^{19}\unit{molecules\ cm^{-3}}$. Even at high vacuums down to $10^{-11}$ atmospheres of pressure, at ordinary temperatures there are still many millions of molecules in each cubic centimeter.
+and that at standard temperature and pressure (STP), one kilomole of a gas occupies a volume of $22.4\unit{m^3}$. This gives a molecular density of about $3 \times 10^{25}$ molecules $\mathrm{m^{-3}}$ or $3 \times 10^{19}$ molecules $\mathrm{cm^{-3}}$. Even at high vacuums down to $10^{-11}$ atmospheres of pressure, at ordinary temperatures there are still many millions of molecules in each cubic centimeter.
 \item \emph{The separation of molecules is large compared with molecular dimensions and with the range of intermolecular forces.}\par
 % Source PDF 198
 \origpage{184}%
@@ -221,7 +221,7 @@ since taking an average is a linear operation. By assumption, there are no prefe
 \]
 Thus the mean kinetic energy per molecule associated with any one component---the $x$-component, for example---is
 \[
-\frac{1}{2}m\overline{v_x^2} = \frac{1}{6}m\overline{v^2} = \frac{1}{2}kT.
+\frac{1}{2}m\overline{v_x^2} = \frac{1}{6}m\overline{v^2} = \frac{1}{2}kT,
 \]
 % Source PDF 205
 \origpage{191}%
@@ -359,7 +359,7 @@ To determine $\alpha$ we can divide Equation~\er{11.24} by Equation~\er{11.23} a
 \begin{equation}
 \frac{3kT}{m} = \frac{\displaystyle\int_0^\infty v^2N(v)dv}{\displaystyle\int_0^\infty N(v)dv}
  = \frac{\displaystyle\int_0^\infty v^4e^{-\alpha v^2}dv}{\displaystyle\int_0^\infty v^2e^{-\alpha v^2}dv}
- = \frac{\dfrac{3\sqrt{\pi}}{8\alpha^{5/2}}}{\dfrac{\sqrt{\pi}}{4\alpha^{3/2}}} = \frac{3}{2\alpha}. \eqn{11.25}
+ = \frac{\dfrac{3\sqrt{\pi}}{8\alpha^{5/2}}\rule[-2.4ex]{0pt}{0pt}}{\dfrac{\sqrt{\pi}}{4\alpha^{3/2}}\rule{0pt}{4.6ex}} = \frac{3}{2\alpha}. \eqn{11.25}
 \end{equation}
 (The values of the definite integrals are given in Appendix~\chr{D}.) Thus, $\alpha = m/2kT$.
 
@@ -553,11 +553,11 @@ of an imagined sphere of radius $\ell$ and area $4\pi\ell^2$. If the flow from t
 
 In Section~\sr{11.2} we found that the number of molecules with speeds in the range $v$ to $v + dv$ that strike a surface, per unit area and per unit time, is
 \begin{equation}
-\Phi_vdv = \frac{1}{4}\,v\underline{\underline{n}}_vdv. \eqn{11.37}
+\Phi_vdv = \frac{1}{4}\,v\underline{\underline{n}}{}_vdv. \eqn{11.37}
 \end{equation}
-Here $\underline{\underline{n}}_vdv$ is the number of molecules per unit volume with speeds between $v$ and $v + dv$. Assuming that the molecules have a Maxwell-Boltzman speed distribution, we know that
+Here $\underline{\underline{n}}{}_vdv$ is the number of molecules per unit volume with speeds between $v$ and $v + dv$. Assuming that the molecules have a Maxwell-Boltzman speed distribution, we know that
 \begin{equation}
-\underline{\underline{n}}_vdv = 4\pi\underline{\underline{n}}\left(\frac{m}{2\pi kT}\right)^{\!3/2}v^2e^{-mv^2/2kT}\,dv. \eqn{11.38}
+\underline{\underline{n}}{}_vdv = 4\pi\underline{\underline{n}}\left(\frac{m}{2\pi kT}\right)^{\!3/2}v^2e^{-mv^2/2kT}\,dv. \eqn{11.38}
 \end{equation}
 Substituting this in Equation~\er{11.37}, we have
 \begin{equation}
@@ -622,7 +622,7 @@ where the proportionality factor $\eta$ is the coefficient of viscosity of the f
 The coefficient of viscosity for a dilute gas can be calculated using kinetic theory and Newton's second law. We must first determine the average distance $\overline{z}$ above the $xy$ plane at which a molecule makes its last collision before crossing the plane. From Figure~\fr{11.12}, $z = \ell\cos\theta$. Then $\overline{z}$ can be found by multiplying this quantity by the incremental flux $d\Phi_\theta$ in the $\theta$ direction, integrating over $\theta$, and dividing by the total flux $\Phi$. Using Equations \er{11.7} and \er{11.8}, we obtain
 \begin{equation}
 \overline{z} = \frac{\displaystyle\int\ell\cos\theta\,d\Phi_\theta}{\Phi}
- = \frac{\displaystyle\frac{1}{2}\underline{\underline{n}}\overline{v}\ell\int\limits_0^{\pi/2}\sin\theta\cos^2\theta\,d\theta}{\displaystyle\frac{1}{4}\underline{\underline{n}}\overline{v}} = \frac{2}{3}\ell. \eqn{11.44}
+ = \frac{\displaystyle\frac{1}{2}\underline{\underline{n}}\overline{v}\ell\int\limits_0^{\pi/2}\sin\theta\cos^2\theta\,d\theta\rule[-4.2ex]{0pt}{0pt}}{\displaystyle\frac{1}{4}\underline{\underline{n}}\overline{v}\rule{0pt}{3.8ex}} = \frac{2}{3}\ell. \eqn{11.44}
 \end{equation}
 Thus, on the average, a molecule crossing the $xy$ plane makes its last collision before crossing at a distance equal to two-thirds of a mean free path.
 
@@ -791,9 +791,9 @@ Compute $v_m$, $\overline{v}$, and $v_{\mathit{rms}}$ for an oxygen molecule at 
 \end{parts}
 \end{problem}
 
+\begin{problem}{11-10}
 % Source PDF 224
 \origpage{210}%
-\begin{problem}{11-10}
 Find the \emph{rms} free path in terms of the mean free path. What is the most probable free path? Use $\ell^{-1}e^{-x/\ell}$ as the probability density function.
 \end{problem}
 
