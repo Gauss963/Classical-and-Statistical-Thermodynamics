@@ -1,0 +1,35 @@
+% scan page 311
+\begin{tikzpicture}[scan]
+  % the shell: each boundary runs from the n_z axis over n_y and n_x back to n_z
+  \fill[Fluid,even odd rule] (489.7,554.2)
+      .. controls (489.7,329.2) and (522.4,212.0) .. (581.7,212.0)
+      .. controls (641.4,212.0) and (801.3,267.9) .. (801.3,457.8)
+      .. controls (801.3,559.3) and (528.4,554.2) .. (489.7,554.2) -- cycle
+    (505.7,537.4)
+      .. controls (505.7,380.2) and (529.5,232.7) .. (581.7,232.7)
+      .. controls (631.5,232.7) and (780.4,285.8) .. (780.4,457.8)
+      .. controls (780.4,505.6) and (670.1,537.4) .. (505.7,537.4) -- cycle;
+  \draw[axis] (581.7,457.8) -- (581.7,174);
+  \draw[axis] (581.7,457.8) -- (861,457.8);
+  \draw[axis] (581.7,457.8) -- (465.6,579.7);
+  \begin{scope}[curve,line join=miter]
+    \draw (489.7,554.2)
+      .. controls (489.7,329.2) and (522.4,212.0) .. (581.7,212.0)
+      .. controls (641.4,212.0) and (801.3,267.9) .. (801.3,457.8)
+      .. controls (801.3,559.3) and (528.4,554.2) .. (489.7,554.2) -- cycle;
+    \draw (505.7,537.4)
+      .. controls (505.7,380.2) and (529.5,232.7) .. (581.7,232.7)
+      .. controls (631.5,232.7) and (780.4,285.8) .. (780.4,457.8)
+      .. controls (780.4,505.6) and (670.1,537.4) .. (505.7,537.4) -- cycle;
+  \end{scope}
+  % radius n and thickness dn
+  \draw[thinline] (581.7,457.8) -- (659,419.5);
+  \draw[pointer] (684,407.1) -- (763,368);
+  \node[lab] at (671.5,412) {$n$};
+  \draw[pointer] (696,205) -- (676.5,237);
+  \draw[pointer] (648.5,295) -- (667.5,260.8);
+  \node[lab] at (705.5,190) {$dn$};
+  \node[lab] at (583,151) {$n_y$};
+  \node[lab] at (881,460) {$n_x$};
+  \node[lab] at (453,599) {$n_z$};
+\end{tikzpicture}%

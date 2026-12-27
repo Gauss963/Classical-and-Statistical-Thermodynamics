@@ -1,0 +1,664 @@
+% Source PDF 319
+\chapter{The Thermodynamics of Magnetism}\label{ch:17}
+\origpage{305}%
+\begin{opening}
+\opensec{17.1}{Introduction}
+\opensec{17.2}{Paramagnetism}
+\opensec{17.3}{Properties of a Spin-1/2 Paramagnet}
+\opensec{17.4}{Adiabatic Demagnetization}
+\opensec{17.5}{Negative Temperature}
+\opensec{17.6}{Ferromagnetism}
+\end{opening}
+% Source PDF 320
+\origpage{306}%
+% Source PDF 321
+\origpage{307}%
+\sect{Introduction}{INTRODUCTION}
+
+Magnetism comprises physical phenomena involving magnetic fields and their effects on materials. All magnetic fields are due to electric charges in motion. On an atomic scale, individual atoms can give rise to magnetic fields when their electrons have a net magnetic moment as a result of their orbital and/or spin angular momentum.
+
+Each electron of an atom contributes a magnetic dipole that experiences a torque when placed in an external magnetic field. The phenomenon of \emph{paramagnetism} results from the tendency of unpaired dipole moments to align themselves \emph{parallel} to the applied field. Paramagnetism in solids occurs in compounds containing transition metal ions that have either incomplete $d$ shells (the iron, palladium and platinum groups) or incomplete $f$ shells (the lanthanide and actinide groups). Both the net spin and orbital magnetic moments may contribute to paramagnetism, but for an ion with an incomplete $d$ shell, the effective orbital moment may be ``quenched'' by electrostatic interactions with its neighboring ions, leading to a predominant spin moment. Paramagnetism is therefore due mainly to the spin angular momenta of the electrons.
+
+In an external magnetic field, all the orbiting electrons of an atom speed up or slow down, depending on the direction of the field. In either case, a change in each electron's magnetic moment is produced \emph{antiparallel} to the field. The effect is known as \emph{diamagnetism.} It is present in all atoms, but is usually much weaker than paramagnetism.
+
+In \emph{ferromagnetic} materials, each atom has a comparatively large dipole moment caused primarily by uncompensated electron spins. Interatomic forces produce parallel alignments of the spins over regions containing large numbers of atoms. These regions, or \emph{domains,} have a variety of shapes and sizes (with dimensions ranging from a micron to several centimeters), depending on the material sample and its magnetic history. The domain moments are generally randomly oriented, so the material as a whole has no magnetic moment. Upon application of an external field, however, those domains with moments in the direction of the applied field increase their size at the expense of their neighbors, and the internal field becomes much larger than the external
+% Source PDF 322
+\origpage{308}%
+field alone. When the external field is removed, a random domain alignment does not usually occur, and a residual dipole field remains in the sample. This effect is called \emph{hysteresis.} The only elements that are ferromagnetic at room temperature are iron, nickel, and cobalt. At sufficiently high temperatures, a ferromagnet becomes paramagnetic.
+
+The modern quantum mechanical theory of magnetism was to a large extent developed by J.~H. Van Vleck. One of the triumphs of this theory is the remarkable agreement between the observed and theoretically calculated magnetic moments of paramagnetic salts. These are the magnetic systems of primary interest in statistical thermodynamics.
+
+\sect{Paramagnetism}{PARAMAGNETISM}
+
+Most experiments on magnetic materials are performed at constant pressure and involve insignificant volume changes. Thus, pressure and volume variations can be ignored, and equilibrium states can be represented by a relation involving three thermodynamic variables: the magnetic field $\boldsymbol{B}$, the magnetization $\boldsymbol{M}$, and the temperature $T$. The methods of statistical thermodynamics are appropriate since the alignment of large numbers of atomic magnets is a statistical process.
+
+Paramagnetic effects are produced in a crystal when some of its atoms have a net magnetic dipole moment associated with the electron orbital angular momentum, the electron spin, or both. To understand the relationship between the magnetic moment and the angular momentum, it is instructive to consider first the hydrogen atom and then give the result for more complex atoms or ions. The basic ideas are the same for other systems as for hydrogen.
+
+In the quantum-mechanical description, the magnitude of the orbital angular momentum vector of an isolated hydrogen atom is $\sqrt{l(l + 1)}\hbar$, where the allowed values of the quantum number $l$ are $0, 1, 2\,\ldots\,$. The $z$ component of the orbital angular momentum is $m_l\hbar$ where $-l \leq m_l \leq l$. It follows that there are $2l + l$\ednote{Misprint for $2l + 1$.} values of $m_l$ for a given value of $l$. The magnetic dipole moment $\boldsymbol{\mu}$ is proportional to the angular momentum; the constant of proportionality is $e/2m_e$, where $e$ is the charge of the electron and $m_e$ is its mass. Thus
+\[
+|\boldsymbol{\mu}| = \frac{e\hbar}{2m_e}\sqrt{l(l + 1)} = g\mu_B\sqrt{l(l + 1)},
+\]
+and
+\[
+\mu_z = g\mu_Bm_l, \qquad -l \leq m_l \leq l.
+\]
+% Source PDF 323
+\origpage{309}%
+Here $\mu_B = e\hbar/2m_e$ is the so-called Bohr magneton and $g$ is a number of the order of unity referred to as the Land\'e $g$ factor; $g$ is difficult to determine exactly but is known to be 1 for orbital angular momentum.
+
+The analogous expressions for the electron's intrinsic angular momentum or spin are
+\begin{gather*}
+|\boldsymbol{\mu}| = g\mu_B\sqrt{s(s + 1)},\\
+\mu_z = g\mu_Bm_s, \qquad -s \leq m_s \leq s,
+\end{gather*}
+where $g$ is very close to 2 for spin. For an electron the spin quantum number $s$ is 1/2, so that $m_s$ can assume only two values, $-1/2$ and $1/2$. (Both $m_l$ and $m_s$ vary in integral steps.)
+
+The magnitude of the total angular momentum, the vector sum of the orbital and spin parts, is $\sqrt{j(j + 1)}\hbar$, where the possible values of $j$ are $|l - s|, |l - s| + 1, \ldots\, |l + s|$. The $z$ component of angular momentum has the value $m_j\hbar$, where the possible values of $m_j$ are $-j, -j + 1, \ldots\, j - 1, j$.
+
+These relations are restricted to one orbital electron. For a many-electron atom, similar expressions apply, with capital letters instead of small letters to indicate that they pertain to the total number of particles. The generalization is
+\begin{gather}
+|\boldsymbol{\mu}| = g\mu_B\sqrt{J(J + 1)}, \eqn{17.1}\\
+\mu_z = g\mu_Bm, \qquad -J \leq m \leq J, \eqn{17.2}
+\end{gather}
+where the possible values of $J$ are $|L - S|, |L - S| + 1, \ldots\, |L + S|$ and the allowed values of $m$ are $-J, -J + 1, \ldots\, J - 1, J$. Here $L$ and $S$ are the total orbital and total spin quantum numbers.\fn{For paramagnetic ions in solids it is often convenient to use an effective spin $S'$ to describe the magnetic behavior of the lowest group of energy levels. In this case, we may write
+\[
+|\boldsymbol{\mu}| = g'\mu_B\sqrt{S'(S' + 1)},
+\]
+where $g'$, the effective value of $g$, is close to 2 for many ions with incomplete $d$ shells. However, we shall continue to use $S$ and $g$ rather than $S'$ and $g'$.} For simplicity, the so-called magnetic quantum number $m$ is written without a subscript. Since the total angular momentum includes spin, $J$ can be integral or half-integral, depending on whether the atom has an even or an odd number of electrons, respectively. To a good approximation, the Land\'e $g$ factor is given by
+\begin{equation}
+g = 1 + \frac{J(J + 1) + S(S + 1) - L(L + 1)}{2J(J + 1)}. \eqn{17.3}
+\end{equation}
+
+% Source PDF 324
+\origpage{310}%
+A dipole with magnetic moment $\boldsymbol{\mu}$ placed in an external magnetic field $\boldsymbol{B}$ pointing in the $z$ direction (Figure~\fr{17.1}) will experience a torque $\boldsymbol{N}$ given by the vector product
+\begin{equation}
+\boldsymbol{N} = \boldsymbol{\mu} \times \boldsymbol{B}. \eqn{17.4}
+\end{equation}
+The magnetic potential energy when the dipole is in the angular position $\theta$ (the angle between $\boldsymbol{B}$ and $\boldsymbol{\mu}$) is the work that must be done to rotate the dipole from its zero energy position $\theta = \pi/2$ to the given position $\theta$:
+\begin{align}
+\varepsilon &= \int_{\pi/2}^{\theta} Nd\theta = \mu B\int_{\pi/2}^{\theta} \sin\theta d\theta = -\mu B\cos\theta \notag\\
+ &= -\boldsymbol{\mu}\cdot\boldsymbol{B} = -\mu_zB. \eqn{17.5}
+\end{align}
+By substituting Equation~\er{17.2} in this equation, we get
+\begin{equation}
+\varepsilon_m = -g\mu_BBm, \eqn{17.6}
+\end{equation}
+the magnetic energy of the atom in the state designated by the quantum number $m$.\fn{We used the classical argument to derive Equation~\er{17.5}, but Equation~\er{17.6} is the same as the result obtained from quantum theory.} As an example, for an electron with a single net electron spin, there would be only two possible energies, with $m = 1/2$ (spin parallel to $\boldsymbol{B}$) and $m = -1/2$ (spin antiparallel to $\boldsymbol{B}$). Note that the energy is lowest when the dipole moment is parallel to the field.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig17-01}
+\figcaption{17.1}{Magnetic moment $\boldsymbol{\mu}$ in a magnetic field $\boldsymbol{B}$.}
+\end{figure}
+
+In a paramagnetic material, because the atoms occupy definite sites in the crystal lattice, they can be regarded as distinguishable particles and therefore obey Boltzmann statistics. Accordingly, the probability $P_m$ that an atom is in an energy state $\varepsilon_m$ is equal to the fractional occupation number corresponding to that energy level (Equation~\er{13.22}). Since the degeneracy is removed
+% Source PDF 325
+\origpage{311}%
+by the applied magnetic field, the degeneracy factors are unity for all possible states. Thus
+\begin{equation}
+P_m = \frac{N_m}{N} = \frac{e^{-\varepsilon_m/kT}}{Z}, \eqn{17.7}
+\end{equation}
+where
+\begin{equation}
+Z = \sum_{m=-J}^{J} e^{-\varepsilon_m/kT}. \eqn{17.8}
+\end{equation}
+It follows that the mean $z$ component of the magnetic moment of the atom is
+\begin{equation}
+\overline{\mu}_z = \sum_{m=-J}^{J} \mu_zP_m = \frac{1}{Z}\sum_{m=-J}^{J} g\mu_Bme^{g\mu_BBm/kT}, \eqn{17.9}
+\end{equation}
+with
+\begin{equation}
+Z = \sum_{m=-J}^{J} e^{g\mu_BBm/kT}. \eqn{17.10}
+\end{equation}
+We can write the expression for $\overline{\mu}_z$ more compactly as follows. Differentiating Equation~\er{17.10} with respect to $B$, we obtain
+\[
+\pdc{Z}{B}{T} = \frac{1}{kT}\sum_{m=-J}^{J} g\mu_Bme^{g\mu_BBm/kT}.
+\]
+Then
+\begin{equation}
+\overline{\mu}_z = \frac{kT}{Z}\pdc{Z}{B}{T} = kT\pdc{\ln Z}{B}{T}. \eqn{17.11}
+\end{equation}
+
+The next step is to evaluate the partition function $Z$. We introduce the abbreviation
+\begin{equation}
+\eta \equiv \frac{g\mu_BB}{kT}, \eqn{17.12}
+\end{equation}
+and write
+\[
+Z = \sum_{m=-J}^{J} e^{\eta m}.
+\]
+% Source PDF 326
+\origpage{312}%
+Setting $x = e^{\eta}$, we have
+\begin{align*}
+Z &= \sum_{m=-J}^{J} x^m = x^{-J} + x^{-J+1} + \cdots + x^{J-1} + x^J\\
+ &= x^{-J}(1 + x + \cdots + x^{2J-1} + x^{2J}).
+\end{align*}
+The terms in parentheses constitute a finite geometric series whose sum is
+\[
+\frac{1 - x^{2J+1}}{1 - x}.
+\]
+Hence
+\[
+Z = e^{-J\eta}\left(\frac{1 - e^{(2J+1)\eta}}{1 - e^{\eta}}\right) = \frac{e^{-J\eta} - e^{(J+1)\eta}}{1 - e^{\eta}}.
+\]
+If we multiply both the numerator and the denominator by $e^{-\eta/2}$, we obtain the following result:
+\begin{equation}
+Z = \frac{e^{-(J+1/2)\eta} - e^{(J+1/2)\eta}}{e^{-\eta/2} - e^{\eta/2}} = \frac{\sinh(J + \frac{1}{2})\eta}{\sinh\eta/2}. \eqn{17.13}
+\end{equation}
+Finally, using Equation~\er{17.11}, we have
+\begin{align*}
+\overline{\mu}_z &= kT\pdc{\ln Z}{B}{T} = kT\left(\pd{\eta}{B}\right)\pdc{\ln Z}{\eta}{T} = g\mu_B\pdc{\ln Z}{\eta}{T}\\
+ &= g\mu_B\left[\frac{(J + \frac{1}{2})\cosh(J + \frac{1}{2})\eta}{\sinh(J + \frac{1}{2})\eta} - \frac{1}{2}\cdot\frac{\cosh(\eta/2)}{\sinh(\eta/2)}\right].
+\end{align*}
+Therefore,
+\begin{equation}
+\overline{\mu}_z = g\mu_BJ\mathcal{B}_J(\eta), \eqn{17.14}
+\end{equation}
+where
+\begin{equation}
+\mathcal{B}_J(\eta) \equiv \frac{1}{J}\left[\left(J + \frac{1}{2}\right)\coth\left(J + \frac{1}{2}\right)\eta - \frac{1}{2}\coth\frac{1}{2}\eta\right] \eqn{17.15}
+\end{equation}
+is called the \emph{Brillouin function.} Its variation with $\eta$ is sketched in Figure~\fr{17.2}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig17-02}
+\figcaption{17.2}{The Brillouin function for several values of $J$.}
+\end{figure}
+
+% Source PDF 327
+\origpage{313}%
+Let us examine the behavior of $\mathcal{B}_J(\eta)$ for large and small values of its argument. For $\eta \gg 1$, the hyperbolic cotangent approaches unity and
+\begin{equation}
+\mathcal{B}_J(\eta) \rightarrow \frac{1}{J}\left[\left(J + \frac{1}{2}\right) - \frac{1}{2}\right] = 1, \qquad \eta \gg 1, \eqn{17.16}
+\end{equation}
+corresponding to magnetic saturation. For small values of $y$, $\coth y \approx 1/y + y/3$; hence
+\begin{align}
+\mathcal{B}_J(\eta) &\approx \frac{1}{J}\left\{\left(J + \frac{1}{2}\right)\left[\frac{1}{(J + \frac{1}{2})\eta} + \frac{1}{3}\left(J + \frac{1}{2}\right)\eta\right] - \frac{1}{2}\left[\frac{2}{\eta} + \frac{\eta}{6}\right]\right\} \notag\\
+ &= \frac{1}{J}\left[\frac{1}{\eta} + \frac{1}{3}\left(J + \frac{1}{2}\right)^{\!2}\eta - \frac{1}{\eta} - \frac{\eta}{12}\right] \notag\\
+ &= \frac{\eta}{3J}\left(J^2 + J + \frac{1}{4} - \frac{1}{4}\right) \notag\\
+ &= \left(\frac{J + 1}{3}\right)\eta, \qquad \eta \ll 1. \eqn{17.17}
+\end{align}
+From Equations \er{17.12}, \er{17.14}, \er{17.16}, and \er{17.17}, we obtain
+\begin{equation}
+\overline{\mu}_z = g\mu_BJ, \qquad g\mu_BB \gg kT, \eqn{17.18}
+\end{equation}
+and
+\begin{equation}
+\overline{\mu}_z = \frac{g^2\mu_B^2J(J + 1)B}{3kT}, \qquad g\mu_BB \ll kT. \eqn{17.19}
+\end{equation}
+
+% Source PDF 328
+\origpage{314}%
+Of particular interest is the second region, corresponding to high temperatures and a weak magnetic field. The magnetization $M$ of a magnetic material is defined as the total mean dipole moment per unit volume. Thus, for a material sample of $N$ atoms and volume $V$,
+\begin{equation}
+M = \frac{N\overline{\mu}_z}{V} = \frac{Ng^2\mu_B^2J(J + 1)B}{3VkT}, \qquad g\mu_BB \ll kT. \eqn{17.20}
+\end{equation}
+This is the experimentally observed Curie law, discovered by Pierre Curie, which states that the magnetization of a paramagnetic solid is proportional to the ratio of the magnetic field to the temperature.
+
+For $B = 1\unit{T}$,\fn{The SI unit of the magnetic field $B$ is the tesla (T); in terms of fundamental units, $1\unit{T} = 1\unit{kg/A\cdot s^2}$. Also, $1\unit{T} = 10^4\unit{gauss}$.} $T = 300\unit{K}$ and $g = 2$,
+\[
+\frac{g\mu_BB}{kT} = \frac{(2)(5.79 \times 10^{-5}\unit{eV/T})(1\unit{T})}{(8.62 \times 10^{-5}\unit{eV/K})(3 \times 10^2\unit{K})} = 4.4 \times 10^{-3},
+\]
+so the Curie law certainly applies under these conditions. Even at 3~K, with $g = 2$ and $J = 1/2$, a field of 1~T (a comparatively strong laboratory magnetic field) would produce less than 25 percent magnetic saturation.
+
+The paramagnetic salts most widely used contain paramagnetic ions surrounded by a large number of nonmagnetic particles. A typical example is $\mathrm{Cr_2(SO_4)_3 \cdot K_2SO_4 \cdot 24\,H_2O}$ (chromium potassium alum). Its magnetic properties are due solely to the chromium atoms that exist in the crystal as ions. The chromium ion $\mathrm{Cr^{+++}}$ has three unpaired electron spins and therefore a magnetic moment of $3\,\mu_B$. Besides the two chromium ions there are 4 sulfur atoms, 2 potassium atoms, 40 oxygen atoms, and 48 hydrogen atoms. Hence there are a total of 94 particles that are nonmagnetic. The magnetic ions are so widely separated in the molecule that the interaction between them is negligibly small. At the same time, the effect of the orbital motions of the valence electrons is quenched by the fields of neighboring ions. What remains is a net electron spin.
+
+The configuration of the chromium atom ${}^{24}_{52}\mathrm{Cr}$\ednote{The two numbers are interchanged; ${}^{52}_{24}\mathrm{Cr}$ is meant.} is $\mathrm{(Ar)}(4s)^1(3d)^5$. Argon has 18 electrons in closed shells, so chromium has an additional 6 electrons---one in the $4s$ subshell and 5 in the $3d$ subshell. In the chromium ion $\mathrm{Cr^{+++}}$ the $4s$ electron and two of the $3d$ electrons are missing. Thus the structure of $\mathrm{Cr^{+++}}$ is $\mathrm{(Ar)}(3d)^3$. It is the three $3d$ electrons that produce paramagnetism.
+
+Since the total orbital angular momentum is essentially zero, $J = 3/2$ (1/2 for each of the unpaired electrons). With $g = 2$, the mean dipole moment in the $z$ direction is\ednote{In the next equation $B_{3/2}$ is the Brillouin function, elsewhere printed $\mathcal{B}_J$.}
+\begin{equation}
+\overline{\mu}_z = 3\mu_BB_{3/2}(\eta), \qquad \eta = \frac{2\mu_BB}{kT}. \eqn{17.21}
+\end{equation}
+% Source PDF 329
+\origpage{315}%
+In Figure~\fr{17.3} $\overline{\mu}_z/\mu_B$ is plotted against $B/T$ for chromium potassium alum. Note the excellent agreement between the theoretical result and the experimental data.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig17-03}
+\figcaption{17.3}{The mean magnetic moment in units of the Bohr magneton for the chromium ion $\mathrm{Cr^{+++}}$ in chromium potassium alum. The solid curve is the theoretical result. The experimental values are those reported by W.~E. Henry, \emph{Phys. Rev.} 88, 561 (1952).}
+\end{figure}
+
+\sect{Properties of a Spin-1/2 Paramagnet}{PROPERTIES OF A SPIN-1/2 PARAMAGNET}
+
+The simplest paramagnetic system is an atom or ion with a spin-1/2 ground state and zero orbital angular momentum. Then $J = 1/2$, $g = 2$, and there are just two energy levels. The thermodynamic properties of a two-level system exhibit the same features as those of more complex systems and are easier to calculate.
+
+For this case, the partition function of Equation~\er{17.13} takes the form
+\begin{equation}
+Z = \frac{\sinh\eta}{\sinh\dfrac{\eta}{2}}, \qquad \eta = \frac{2\mu_BB}{kT}. \eqn{17.22}
+\end{equation}
+This can be simplified by using the identity
+\[
+\sinh\eta \equiv 2\sinh\frac{\eta}{2}\cosh\frac{\eta}{2}
+\]
+in the numerator and canceling one of the factors with the denominator, giving
+\begin{equation}
+Z = 2\cosh\frac{\eta}{2} = 2\cosh\left(\frac{\varepsilon}{kT}\right), \eqn{17.23}
+\end{equation}
+where $\varepsilon \equiv \mu_BB$. The total magnetic energy $U_B$ can then be found from
+\begin{equation}
+U_B = NkT^2\pdc{\ln Z}{T}{B}. \eqn{17.24}
+\end{equation}
+% Source PDF 330
+\origpage{316}%
+This is Equation~\er{14.7}, calculated for the Maxwell-Boltzmann distribution and also valid here. (Boltzmann statistics and Maxwell-Boltzmann statistics differ by a constant factor, but the distributions are the same.) Then
+\[
+\pdc{\ln Z}{T}{B} = -\frac{\varepsilon}{kT^2}\cdot\frac{\sinh(\frac{\varepsilon}{kT})}{\cosh(\frac{\varepsilon}{kT})},
+\]
+so that
+\begin{equation}
+U_B = -N\varepsilon\tanh\left(\frac{\varepsilon}{kT}\right). \eqn{17.25}
+\end{equation}
+Since $\tanh(0) = 0$ and $\tanh(\infty) = 1$, the energy is evidently $-N\varepsilon$ at $T = 0$ and approaches zero asymptotically at high temperatures. This behavior, shown in Figure~\fr{17.4}, is markedly different from that of the corresponding energy of an assembly of harmonic oscillators treated in Section~\sr{15.2}. The latter increases without limit as the temperature increases. Here higher temperatures produce increased randomization of the dipole moments and the magnetic potential energy goes to zero.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig17-04}
+\figcaption{17.4}{Internal energy of a spin-1/2 paramagnet.}
+\end{figure}
+
+The magnetic contribution to the heat capacity also has distinctive characteristics, given by
+\begin{equation}
+C_B = \pdc{U_B}{T}{B,N} = Nk\left(\frac{\varepsilon}{kT}\right)^{\!2}\operatorname{sech}^2\left(\frac{\varepsilon}{kT}\right). \eqn{17.26}
+\end{equation}
+This expression can be put in an alternative form from which the limiting behavior is more readily seen (Problem~\probr{17-8}):
+\begin{equation}
+C_B = Nk\left(\frac{2\varepsilon}{kT}\right)^{\!2}\frac{e^{2\varepsilon/kT}}{(e^{2\varepsilon/kT} + 1)^2}. \eqn{17.27}
+\end{equation}
+% Source PDF 331
+\origpage{317}%
+Then it is clear that\ednote{A factor $Nk$ is missing in the next formula: $C_B \approx Nk(2\varepsilon/kT)^2e^{-2\varepsilon/kT}$.}
+\[
+C_B \approx \left(\frac{2\varepsilon}{kT}\right)^{\!2}e^{-2\varepsilon/kT}, \qquad kT/\varepsilon \ll 1,
+\]
+and the exponential factor reduces $C_B$ rapidly to zero as the temperature decreases, in accordance with the third law. At the other limit,
+\[
+C_B \rightarrow 0, \qquad kT/\varepsilon \gg 1.
+\]
+For $\varepsilon/kT$ in the vicinity of unity, the heat capacity has a fairly sharp peak known as a \emph{Schottky anomaly} (Figure~\fr{17.5}). The anomaly is useful for determining energy level splittings of ions in rare-earth and transition-group metals. Like the energy, the heat capacity is qualitatively different from other systems in its variation with temperature. The most important thermodynamic property of two-level systems is the entropy. For Boltzmann statistics,
+\begin{equation}
+S = \frac{U}{T} + Nk\ln Z. \eqn{17.28}
+\end{equation}
+Substituting Equations \er{17.23} and \er{17.25} in this expression, we get
+\begin{equation}
+S = Nk\left\{\ln\left[2\cosh\left(\frac{\varepsilon}{kT}\right)\right] - \left(\frac{\varepsilon}{kT}\right)\tanh\left(\frac{\varepsilon}{kT}\right)\right\}. \eqn{17.29}
+\end{equation}
+Figure~\fr{17.6} is a plot of $S/Nk$ versus $kT/\varepsilon$.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig17-05}
+\figcaption{17.5}{Heat capacity of a spin-1/2 paramagnet.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig17-06}
+\figcaption{17.6}{Entropy of a spin-1/2 paramagnet.}
+\end{figure}
+
+At low temperatures,
+\[
+\ln\left[2\cosh\left(\frac{\varepsilon}{kT}\right)\right] \rightarrow \ln(e^{\varepsilon/kT}) = \frac{\varepsilon}{kT},
+\]
+% Source PDF 332
+\origpage{318}%
+and
+\[
+\left(\frac{\varepsilon}{kT}\right)\tanh\left(\frac{\varepsilon}{kT}\right) \rightarrow \left(\frac{\varepsilon}{kT}\right),
+\]
+so $S \rightarrow 0$.
+
+At high temperatures, the second term in curly brackets approaches zero, $\cosh(\varepsilon/kT) \rightarrow 1$, and $S \rightarrow Nk\ln 2$. This is exactly what we would expect. At the upper temperature limit, $w = 2^N$, the number of equally probable microstates, and $S = k\ln 2^N = Nk\ln 2$. This corresponds to a pattern of random dipole orientations, involving equal numbers of parallel and antiparallel magnets in any chosen direction. In this disordered state the entropy is a maximum. As $T \rightarrow 0$ all the dipoles are in the lower energy state pointing in a direction parallel to the applied magnetic field. There is only one possible microstate so the thermodynamic probability $w$ is 1 and $S = k\ln 1 = 0$.
+
+The foregoing discussion is significant because many systems can be treated as two-level systems.
+
+\sect{Adiabatic Demagnetization}{ADIABATIC DEMAGNETIZATION}
+
+Paramagnetic salts have been used to attain very low temperatures with a process known as \emph{adiabatic demagnetization,} alluded to in Chapter~\chr{10}. The method rests on the fact that the entropy is a monotonically increasing function of $kT/\varepsilon$---that is, of $T/B$.
+
+When the magnetic field is increased, the degree of alignment of the magnetic moments increases and the disorder of the spin system decreases, thereby lowering the entropy. The entropy is also lowered if the temperature decreases, again because the moments tend to line up. But if the field is
+% Source PDF 333
+\origpage{319}%
+reduced adiabatically, without changing the entropy, the temperature must drop if the same degree of disorder is maintained.
+
+This method is illustrated in Figure~\fr{17.7}. A paramagnetic salt is first cooled to a temperature of 1~K or less by contact with liquid helium. A magnetic field acting on the salt is then increased from $B_1$ to $B_2$ under isothermal conditions at temperature $T_i$. The spins are in a lower energy state so heat is evolved and the entropy is lowered. At this point the salt is thermally isolated so that no heat is exchanged with the surroundings and the field is gradually reduced from $B_2$ to $B_1$. Since the entropy is constant,
+\[
+\frac{T_i}{B_2} = \frac{T_f}{B_1} \quad\text{or}\quad T_f = \left(\frac{B_1}{B_2}\right)T_i.
+\]
+At very low temperatures the heat capacity of the spin system is much larger than that of the crystal lattice, so the final temperature of the paramagnetic salt is only slightly greater than $T_f$. Temperatures of less than 1~mK have been achieved with this technique. The reason a final temperature of absolute zero cannot be reached is discussed in Chapter~\chr{10}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig17-07}
+\figcaption{17.7}{Entropy versus temperature for two values of the magnetic field $B_1$ and $B_2$, with $B_2 > B_1$. The spin system goes from state \emph{a} to state \emph{b} at a constant temperature $T_i$ as the magnetic field is increased. When the magnetic field is reduced to its original value along the adiabatic path from \emph{b} to \emph{c}, the temperature is reduced to its final value $T_f$.}
+\end{figure}
+
+Demagnetization cooling can be understood by combining results from classical thermodynamics with the statistically derived Curie law. The work done by the paramagnetic salt when an applied magnetic field changes by an amount $dB$ is $\dbar W = \mathcal{M}dB$ where $\mathcal{M}$ is the total magnetization ($= MV$). With $dV = 0$, the Helmholtz function takes the form
+\[
+dF = -SdT - \mathcal{M}dB.
+\]
+If $F$ is considered a function of $T$ and $B$,
+\[
+dF = \pdc{F}{T}{B}dT + \pdc{F}{B}{T}dB.
+\]
+% Source PDF 334
+\origpage{320}%
+Since $F$ is a state variable, $dF$ is a perfect differential, so that
+\[
+\frac{\partial^2F}{\partial B\,\partial T} = \frac{\partial^2F}{\partial T\,\partial B}.
+\]
+From this we immediately obtain the Maxwell relation
+\begin{equation}
+\pdc{S}{B}{T} = \pdc{\mathcal{M}}{T}{B}. \eqn{17.30}
+\end{equation}
+The magnetization $\mathcal{M}$ is given approximately by the Curie law
+\begin{equation}
+\mathcal{M} = \frac{aB}{T}, \eqn{17.31}
+\end{equation}
+where $a$ is a positive constant. Taking the derivative with respect to $T$ while keeping $B$ constant, we have
+\begin{equation}
+\pdc{S}{B}{T} = -\frac{aB}{T^2}. \eqn{17.32}
+\end{equation}
+Hence the entropy always decreases with an isothermal increase in the magnetic field.
+
+For the adiabatic leg in Figure~\fr{17.7}, we can use the fundamental relation
+\[
+dU = TdS - \mathcal{M}dB.
+\]
+Here it is convenient to let $S = S(T, B)$. Then
+\[
+T\,dS = T\pdc{S}{T}{B}dT + T\pdc{S}{B}{T}dB,
+\]
+or, for a reversible process,
+\[
+T\,dS = C_BdT + T\pdc{S}{B}{T}dB,
+\]
+where $C_B$ is the heat capacity of the system in a constant magnetic field. Setting $dS = 0$ and using Equation~\er{17.30}, we find that
+\begin{equation}
+\frac{dT}{T} = -\frac{1}{C_B}\pdc{\mathcal{M}}{T}{B}dB. \eqn{17.33}
+\end{equation}
+% Source PDF 335
+\origpage{321}%
+Because thermal motions tend to disalign the magnetic dipoles of the paramagnetic material, the magnetization decreases with increasing temperature. Therefore $\spdc{\mathcal{M}}{T}{B}$ is negative and consequently the temperature drops as the magnetic field is lowered, according to Equation~\er{17.33}. This is known as the \emph{magnetocaloric effect.}
+
+\sect{Negative Temperature}{NEGATIVE TEMPERATURE}
+
+The two-level case can be used to discuss an extension of the notion of temperature. As noted, the energy of the lower level ($\boldsymbol{\mu}$ parallel to $\boldsymbol{B}$) is $\varepsilon_0 = -\mu_BB$ whereas that of the upper level ($\boldsymbol{\mu}$ antiparallel to $\boldsymbol{B}$) is $\varepsilon_1 = \mu_BB$. We set $\varepsilon = \mu_BB$ as before, so that the separation of levels is $2\varepsilon$, the excitation gap. The number of particles in the lower level $-\varepsilon$ is $N_0$ and the number in the upper level $\varepsilon$ is $N_1$, with
+\begin{equation}
+N_0 + N_1 = N, \eqn{17.34}
+\end{equation}
+and
+\begin{equation}
+N_0 = \frac{N}{Z}e^{\varepsilon/kT}, \quad N_1 = \frac{N}{Z}e^{-\varepsilon/kT}. \eqn{17.35}
+\end{equation}
+The total magnetic energy of the system is
+\begin{equation}
+U = N_0\varepsilon_0 + N_1\varepsilon_1 = (N_1 - N_0)\varepsilon. \eqn{17.36}
+\end{equation}
+
+The ratio $N_1/N_0$ is
+\[
+\frac{N_1}{N_0} = e^{-2\varepsilon/kT},
+\]
+which leads to the following expression for the temperature:
+\begin{equation}
+T = \frac{1}{k}\left(\frac{2\varepsilon}{\ln N_0 - \ln N_1}\right). \eqn{17.37}
+\end{equation}
+In a state of stable equilibrium the occupation number $N_0$ of the lower energy level is greater than the occupation number $N_1$ of the higher energy level, so the absolute temperature $N_1$\ednote{Misprint for $T$.} is positive in this equation.
+
+Imagine now that the direction of the applied magnetic field is suddenly reversed. The elementary magnets that were parallel to the original field and
+% Source PDF 336
+\origpage{322}%
+in the lower energy state are now antiparallel to the field and in the higher energy state. Conversely, the magnetic moments originally in the higher energy state are now in the lower energy state. A \emph{population inversion} has taken place. In Equation~\er{17.37} the sign changes and the temperature $T$ becomes negative!
+
+To be sure, after some relaxation time has passed, the moments in the higher energy state will flop over into the new low-energy state and a new state of equilibrium will be established. But immediately after the field is reversed, the temperature of the spin system will be negative.
+
+The situation can be made clearer by examining how the entropy and temperature vary with the total energy. The entropy of the two-level system is $S = k\ln w$, where
+\begin{equation}
+w = \frac{N!}{N_0!N_1!}. \eqn{17.38}
+\end{equation}
+Using Equations \er{17.34} and \er{17.36}, we can write
+\begin{equation}
+N_0 = \frac{N}{2}\left(1 - \frac{U}{N\varepsilon}\right), \qquad N_1 = \frac{N}{2}\left(1 + \frac{U}{N\varepsilon}\right). \eqn{17.39}
+\end{equation}
+Substituting these relations in Equation~\er{17.38}, we have
+\begin{equation}
+w = \frac{N!}{\left[\dfrac{N}{2}\left(1 - \dfrac{U}{N\varepsilon}\right)\right]!\left[\dfrac{N}{2}\left(1 + \dfrac{U}{N\varepsilon}\right)\right]!}. \eqn{17.40}
+\end{equation}
+The use of Stirling's approximation leads to an expression for the entropy in terms of the dimensionless quantity $x = U/N\varepsilon$ (Problem~\probr{17-10}):
+\begin{equation}
+\frac{S}{Nk} = \ln 2 - \frac{1}{2}[(1 - x)\ln(1 - x) + (1 + x)\ln(1 + x)]. \eqn{17.41}
+\end{equation}
+Evidently $x$ varies from $-1$ to $+1$; in this interval $S/Nk$ is an even function of $x$ with a maximum at $x = 0$ (Figure~\fr{17.8}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig17-08}
+\figcaption{17.8}{Entropy as a function of energy for a two-level system.}
+\end{figure}
+
+Referring to Equation~\er{17.39}, we see that when $U/N\varepsilon = -1$, $N_0 = N$, and $N_1 = 0$, all of the particles occupy the lower energy level. Similarly, when $U/N\varepsilon = 1$, $N_0 = 0$, and $N_1 = N$, the upper level is fully occupied. In both cases $T = 0$.
+
+When the particles are equally distributed between the two levels, the entropy reaches its maximum value of $Nk\ln 2$. Here the temperature suddenly jumps from $+\infty$ to $-\infty$ as the direction of the field is reversed.
+
+% Source PDF 337
+\origpage{323}%
+To obtain a more detailed picture of the relationship between the temperature and the energy, we can calculate $T$ as a function of $x$ by using a reciprocity formula (see Chapter~\chr{8}):
+\[
+T = \pdc{U}{S}{N}.
+\]
+Then
+\begin{equation}
+\frac{1}{T} = \pdc{S}{U}{N} = \frac{1}{N\varepsilon}\pdc{S}{x}{N} = \frac{k}{2\varepsilon}\ln\left(\frac{1 - x}{1 + x}\right). \eqn{17.42}
+\end{equation}
+In Figure~\fr{17.9}, $kT/2\varepsilon$ is plotted versus $x = U/N\varepsilon$. Clearly shown is the abrupt shift from $+\infty$ to $-\infty$ when slightly more particles occupy the upper energy level.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig17-09}
+\figcaption{17.9}{Temperature as a function of energy for a two-level system. Note the jump in temperature from $+\infty$ to $-\infty$ when more particles are in the higher energy state.}
+\end{figure}
+
+Three conditions must be satisfied if a system is to have a negative temperature: (1)~the system must be in thermal equilibrium, (2)~the energy spectrum of the system must have a finite upper bound, and (3)~the system must be energetically isolated from states that are at a positive temperature. The second condition rules out systems such as a harmonic oscillator, which has no upper limit to its possible energy.
+
+% Source PDF 338
+\origpage{324}%
+In paramagnetic materials the interaction between the magnetic ions and the crystal lattice, though weak, is sufficiently large that the substance cannot exist in a state of population inversion for any appreciable length of time. However, in a series of elegant experiments, Purcell and Pound in 1951 used nuclear magnetic resonance techniques to show that a negative temperature could exist in a \emph{nuclear} spin subsystem. In a lithium fluoride crystal, nuclear spins were aligned by a strong magnetic field. At a positive temperature, lithium nuclei absorbed energy supplied by a radio-frequency oscillator with angular frequency equal to the excitation frequency $2\varepsilon/\hbar$. When the magnetic field was reversed, the investigators detected resonant emission of electromagnetic energy instead of resonant absorption, indicating a population inversion and a resultant negative temperature. The relaxation time necessary to reestablish thermal equilibrium between the spins and the crystal lattice was 2--5 minutes, long enough to demonstrate the existence of the inverted population. In the experiments only the spin subsystem was affected by the field reversal; the whole crystal remained at laboratory temperature.
+
+In radio astronomy, negative temperature systems have been used to amplify very weak radio-frequency signals. Also, the action of a laser depends on a population inversion, which is sustained by some external influence. In the case of a ruby laser, the method is optical pumping using light radiation.
+
+% Source PDF 339
+\origpage{325}%
+\sect{Ferromagnetism}{FERROMAGNETISM}
+
+Pierre Weiss was the first to understand that underlying the domain structure of ferromagnetism is its fundamental atomic nature. The atoms of a ferromagnet have a net magnetic moment and these couple together to form the domains. Much of the previous discussion of this chapter is applicable to ferromagnetism, with one important modification.
+
+A ferromagnet has a magnetic moment even when it is not in an external field, a property called \emph{spontaneous magnetization.} This observation led Weiss to postulate the existence of an internal field proportional to the magnetization, and to replace $B$ with the sum of the external and internal fields:
+\begin{equation}
+B \rightarrow B + \lambda M, \eqn{17.43}
+\end{equation}
+where $\lambda$ is an undetermined constant. From Equation~\er{17.14} we know that the magnetization is
+\begin{equation}
+M = \frac{N\overline{\mu}_z}{V} = \frac{N}{V}g\mu_BJ\mathcal{B}_J(\eta). \eqn{17.44}
+\end{equation}
+For the case $J = 1/2$ and $g = 2$, this becomes
+\begin{equation}
+M = \frac{N}{V}\mu_B\mathcal{B}_{1/2}(\eta), \qquad \eta = \frac{2\mu_BB}{kT}, \eqn{17.45}
+\end{equation}
+where the Brillouin function is
+\begin{equation}
+\mathcal{B}_{1/2}(\eta) = 2\coth\eta - \coth\frac{\eta}{2}. \eqn{17.46}
+\end{equation}
+This can be simplified at once by using the identities
+\[
+\coth\eta \equiv \frac{\cosh\eta}{\sinh\eta}, \quad \coth\frac{\eta}{2} \equiv \frac{\cosh\eta + 1}{\sinh\eta}, \quad \tanh\frac{\eta}{2} \equiv \frac{\cosh\eta - 1}{\sinh\eta}.
+\]
+Then
+\[
+\mathcal{B}_{1/2}(\eta) = \tanh\frac{\eta}{2}
+\]
+and
+\begin{equation}
+M = \frac{N\mu_B}{V}\tanh\left(\frac{\mu_BB}{kT}\right). \eqn{17.47}
+\end{equation}
+% Source PDF 340
+\origpage{326}%
+With the replacement indicated in Equation~\er{17.43}, we find that
+\begin{equation}
+M = \frac{N\mu_B}{V}\tanh\left[\frac{\mu_B(B + \lambda M)}{kT}\right]. \eqn{17.48}
+\end{equation}
+From this equation we can learn a great deal about ferromagnetic behavior.
+
+To investigate spontaneous magnetization we set $B$ equal to zero in Equation~\er{17.48} and obtain a transcendental equation for $M$:
+\begin{equation}
+M = \frac{N\mu_B}{V}\tanh\left(\frac{\lambda\mu_BM}{kT}\right). \eqn{17.49}
+\end{equation}
+If we set
+\begin{equation}
+\xi \equiv \frac{MV}{N\mu_B} \quad\text{and}\quad \xi_0 \equiv \left(\frac{VkT}{\lambda N\mu_B^2}\right), \eqn{17.50}
+\end{equation}
+Equation~\er{17.49} becomes
+\begin{equation}
+\xi = \tanh\left(\frac{\xi}{\xi_0}\right). \eqn{17.51}
+\end{equation}
+Figure~\fr{17.10} is a graphical solution of this equation. Nonzero solutions evidently exist for $\xi_0$ in the range $0 < \xi_0 < 1$. The corresponding temperature range is $0 < T < T_c$, where
+\begin{equation}
+T_c \equiv \frac{\lambda N\mu_B^2}{kV}. \eqn{17.52}
+\end{equation}
+This critical temperature is called the Curie temperature or Curie point.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig17-10}
+\figcaption{17.10}{Graphical solution of Equation~\er{17.51}. The dashed curve is the left-hand side, a straight curve with unit slope. The solid curves represent the right-hand side for the indicated values of $\xi_0$. Non-zero intersections occur only for $\xi_0 < 1$.}
+\end{figure}
+
+% Source PDF 341
+\origpage{327}%
+At $T = 0$ the magnetization takes on its saturation value $N\mu_B/V$. As $T$ increases, $M$ decreases, until at the Curie point an abrupt change in the material properties takes place. This can be seen by solving for the temperature in Equation~\er{17.49}:
+\begin{equation}
+kT = \frac{\lambda\mu_BM}{\tanh^{-1}(MV/N\mu_B)}. \eqn{17.53}
+\end{equation}
+Assuming that $MV/N\mu_B$ is small, we can approximate the inverse hyperbolic function using
+\[
+\tanh^{-1}x \approx x + \frac{x^3}{3}, \qquad x \ll 1,
+\]
+and write
+\begin{equation}
+kT = \frac{\lambda\mu_BM}{(MV/N\mu_B) + \frac{1}{3}(MV/N\mu_B)^3}. \eqn{17.54}
+\end{equation}
+With a little algebra this becomes
+\begin{equation}
+M = \sqrt{3}\frac{N\mu_B}{V}\left(\frac{T_c}{T} - 1\right)^{1/2}. \eqn{17.55}
+\end{equation}
+We note that as $T \rightarrow T_c$, the spontaneous magnetization vanishes abruptly: $M \rightarrow 0$ with infinite slope. For $T \rightarrow T_c$, the ferromagnetic material becomes paramagnetic. This is an example of a second-order phase transition.\fn{A second-order phase transition occurs when a system passes through a critical region corresponding to incipient instability. Here the Curie temperature is the ferromagnetic critical point and the phase transition consists of an order-disorder transition of the electron pairs.} A plot of the reduced magnetization as a function of $T/T_c$ is shown in Figure~\fr{17.11}, along with experimental values for nickel.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig17-11}
+\figcaption{17.11}{Magnetization of nickel as a function of temperature. The experimental values were reported by P. Weiss and R. Forrer. The solid curve is the theoretical result for $J = 1/2$.}
+\end{figure}
+
+We have seen how the spontaneous magnetization varies with temperature in the absence of an applied field. In the paramagnetic region, $T > T_c$, we would like to know how $M$ varies with $T$ in an external field $B$. At temperatures above the Curie point, the magnetization is small compared with its saturation value. Therefore the hyperbolic tangent is small in Equation~\er{17.48} and can be set equal to its argument. The resultant approximate expression for the magnetization is
+\begin{equation}
+M = \frac{N\mu_B^2B}{Vk(T - T_c)}, \qquad T > T_c. \eqn{17.56}
+\end{equation}
+% Source PDF 342
+\origpage{328}%
+This relation is the Weiss-Curie law, which is a modification of Curie's law discussed in Section~\sr{17.2}.
+
+Equation~\er{17.56} suggests a method for determining the Curie temperature. For a given material, measurements are made of the magnetic susceptibility defined as $\chi \equiv (B/\mu_0M - 1)^{-1}$. For temperatures well above the Curie point, a plot of experimental values of $1 + \chi^{-1}$ versus $T$ gives a straight line whose intercept with the temperature axis is proportional to $T_c$. Except for minor departures at very high temperatures, linear behavior is observed and extrapolation is straightforward. For many paramagnetic substances $T_c$ is less than a kelvin so that Curie's law gives an adequate representation at all but the lowest temperatures.
+
+A more extensive treatment of ferromagnetism leads to refinements of these results and attempts to incorporate a detailed description of domains and hysteresis in the physical model.
+
+\problems
+
+\begin{problem}{17-1}
+Show that the Bohr magneton is given by $\mu_B = e\hbar/2m_e$. Assume that the electron in a hydrogen atom moves in a circular orbit of radius $a$ about the proton and that its angular momentum is $\hbar$. The magnetic moment $\mu$ is the product of the electron current and the area swept out by the orbiting electron.
+\end{problem}
+
+\begin{problem}{17-2}
+\begin{parts}
+\item For the hydrogen atom of Problem~\probr{17-1} show that the orbital magnetic dipole moment is $ea^2\omega/2$, where $\omega$ is the electron's angular velocity.
+\item Show that the torque produced by a magnetic field parallel to the plane of the orbit is $ea^2\omega B/2$.
+\item By equating the Coulomb force and the mass times the centripetal acceleration, show that
+\[
+\omega = \left(\frac{4\pi\varepsilon_0ma^3}{e^2}\right)^{-1/2}.
+\]
+% Source PDF 343
+\origpage{329}%
+\item Find values for the angular velocity, torque, and orbital magnetic moment for a hydrogen atom, where $a = 5.29 \times 10^{-11}\unit{m}$; let $B = 1\unit{T}$.
+\end{parts}
+\end{problem}
+
+% The next two problems are misnumbered in the book (17-2 and 17-3 for 17-3 and 17-4);
+% they get the labels of the right numbers, which the answers at the end of the book use.
+{\let\printedlabel\label
+\renewcommand{\label}[1]{\printedlabel{prob:17-3}}
+\begin{problem}{17-2}
+Suppose\ednote{Misprint for 17-3; the next problem should be 17-4. The answers at the end of the book have the right numbers.} that the hydrogen atom of Problems \probr{17-1} and \probr{17-2} is subjected to a magnetic field $B$ perpendicular to the plane of the orbit. It can be shown that the forces caused by $B$ result in a decrease in the orbital magnetic moment given by $\Delta\mu = e^2a^2B/4m_e$. For the relatively large magnetic field of 1~T, what is $\Delta\mu/\mu$ in parts per million? (This is the mechanism responsible for diamagnetism.)
+\end{problem}
+
+\renewcommand{\label}[1]{\printedlabel{prob:17-4}}
+\begin{problem}{17-3}
+The paramagnetic salt iron ammonium alum has the magnetic ion $\mathrm{Fe^{+++}}$. The spin system has $S = 5/2$ and the orbital angular momentum is quenched ($L = 0$). Thus $J = 5/2$ and $g = 2$. Find the mean dipole moment $\overline{\mu}_z$ of the paramagnetic salt in a magnetic field of 1~tesla at a temperature of 2~K. What is the saturation value of $\overline{\mu}_z$?
+\end{problem}
+}
+
+\begin{problem}{17-5}
+In a paramagnetic solid containing $N$ particles, the total magnetic moment $\mu_z^{\text{TOTAL}}$ is $N\overline{\mu}_z$. The Curie law is often written in the form
+\[
+\mu_z^{\text{TOTAL}} = \frac{C_cB}{T},
+\]
+where $C_c$ is the so-called Curie constant, given by
+\[
+C_c = \frac{Ng^2\mu_B^2J(J + 1)}{3k}.
+\]
+Consider a kilomole of a paramagnetic material made up of molecules whose electron cloud has zero orbital angular momentum, spin 1/2,\ednote{With zero orbital angular momentum and $J = 3/2$ the spin must be 3/2; the answer at the end of the book is for $J = 3/2$, $g = 2$.} and total angular momentum $J = 3/2$. Compute $C_c$.
+\end{problem}
+
+\begin{problem}{17-6}
+A sample of paramagnetic material containing $10^{25}$ atoms is placed in an external magnetic field of 1~tesla at room temperature. Assume that the electrons of each atom have zero orbital angular momentum and spin angular momentum of 1/2. Thus $J = 1/2$ and $g = 2$.
+\begin{parts}
+\item Find the total magnetic moment of the sample.
+\item What would be the total magnetic moment at a temperature of 0.1~K?
+\end{parts}
+\end{problem}
+
+\begin{problem}{17-7}
+Show that the magnetic moment $M$ of a paramagnetic material is a state variable by proving that $dM$ is an exact differential. (Use the Curie law $M \propto B/T$.)
+\end{problem}
+
+\begin{problem}{17-8}
+Consider a two-level system with an energy $2\varepsilon$ separating the upper and lower states. Assume that the energy splitting is the result of an external magnetic field $B$. Given that the total magnetic energy is
+\[
+U_B = -N\varepsilon\tanh\left(\frac{\varepsilon}{kT}\right),
+\]
+show that the associated heat capacity is
+\[
+C_B = Nk\left(\frac{2\varepsilon}{kT}\right)^{\!2}\frac{e^{2\varepsilon/kT}}{(e^{2\varepsilon/kT} + 1)^2},
+\]
+thereby verifying Equation~\er{17.27}.
+\end{problem}
+
+% Source PDF 344
+\origpage{330}%
+\begin{problem}{17-9}
+The energy levels of a localized particle are 0, $\varepsilon$, and $2\varepsilon$. The middle level is doubly degenerate and the other levels are nondegenerate.
+\begin{parts}
+\item Write and simplify the partition function.
+\item Find the total energy, the heat capacity, and the entropy of a system of these particles. Sketch these properties as a function of the temperature and compare them with the corresponding properties of the spin-1/2 system.
+\end{parts}
+\end{problem}
+
+\begin{problem}{17-10}
+Prove Equation~\er{17.41} starting with Equation~\er{17.40} and using Stirling's approximation. Show that the entropy is a maximum when the total energy $U$ is zero, corresponding to equal populations of the two energy levels of the system.
+\end{problem}
+
+\begin{problem}{17-11}
+Verify Equation~\er{17.42}, referring to Equation~\er{17.41}.
+\end{problem}
+
+\begin{problem}{17-12}
+\begin{parts}
+\item For iron find the saturation value of the magnetization. (The atomic weight of iron is 55.9 and its density is $7880\unit{kg\,m^{-3}}$.)
+\item Estimate the magnitude of the internal field $\lambda M$ for iron ($T_c = 1042\unit{K}$).
+\end{parts}
+\end{problem}
+
+\begin{problem}{17-13}
+What is the magnetization of iron in an external magnetic field of 1~tesla at a temperature twice the Curie temperature?
+\end{problem}

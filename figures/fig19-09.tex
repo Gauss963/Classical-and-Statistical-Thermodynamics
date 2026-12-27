@@ -1,0 +1,25 @@
+% scan page 380
+\begin{tikzpicture}[scan]
+\draw[axis] (220.3,1574) -- (220.3,1207);
+\draw[axis] (220.3,1574) -- (714,1574);
+\draw[dashes] (220.3,1308) -- (688,1308);
+\draw[curve] (220.3,1574) -- (535.5,1441);
+\draw[curve] (220.3,1574.0)
+  .. controls (236.2,1570.2) and (252.7,1568.9) .. (268.4,1563.9)
+  .. controls (284.2,1558.9) and (297.9,1550.0) .. (308.7,1537.9)
+  .. controls (319.4,1525.8) and (327.6,1511.0) .. (335.2,1496.3)
+  .. controls (342.9,1481.6) and (350.2,1467.2) .. (358.0,1453.1)
+  .. controls (365.8,1439.0) and (373.9,1425.1) .. (382.1,1410.9)
+  .. controls (390.4,1396.8) and (398.9,1382.2) .. (409.2,1369.5)
+  .. controls (419.5,1356.7) and (432.0,1346.2) .. (447.0,1339.8)
+  .. controls (462.0,1333.5) and (479.5,1331.6) .. (495.3,1330.5)
+  .. controls (511.1,1329.4) and (527.6,1328.0) .. (544,1327.3);
+\draw[curve] (551,1327) -- (689,1321.3);
+\foreach \d in {0,7} \draw[thinline] plot[smooth] coordinates {(538+\d,1311.5) (543+\d,1316) (544.6+\d,1322) (543.8+\d,1333) (545+\d,1340) (549+\d,1344.5)};
+\node[lab,anchor=base east] at (209,1316) {$3Nk$};
+\node[lab,anchor=base] at (108,1386) {heat};
+\node[lab,anchor=base] at (108,1413) {capacity};
+\node[lab,anchor=base] at (369,1362) {$C_{\text{lattice}}$};
+\node[lab,anchor=base west] at (546,1450) {$C_{\text{electronic}}$};
+\node[lab,anchor=base] at (735,1584) {$T$};
+\end{tikzpicture}

@@ -1,0 +1,104 @@
+% Source PDF 417
+\chapter{Alternative Approach To Finding the Boltzmann Distribution}\label{ch:C}
+\origpage{403}%
+\noindent
+The expression defining Boltzmann statistics is
+\begin{equation}
+w = N!\prod_{j=1}^{n}\frac{g_j^{N_j}}{N_j!}. \eqn{C.1}
+\end{equation}
+We wish to show that\ednote{The $e$ in the exponent of Equation~\er{C.2} is the energy $\varepsilon_j$, as in Equation~\er{C.4}.}
+\begin{equation}
+\frac{N_j}{g_j} \propto e^{\beta e_j}. \eqn{C.2}
+\end{equation}
+To simplify the argument we assume no degeneracy for any energy level, so that $g_j = 1$ for all $j$. Then Equations \er{C.1} and \er{C.2} become
+\begin{equation}
+w = \frac{N!}{N_1!\cdots N_j!\cdots N_n!} \eqn{C.3}
+\end{equation}
+and
+\begin{equation}
+N_j \propto e^{\beta\varepsilon_j}. \eqn{C.4}
+\end{equation}
+% Source PDF 418
+\origpage{404}%
+We also assume, initially at least, that the energy levels are equally spaced. We wish to make a \emph{minimal} change in the given configuration while holding $N$ and $U$ constant.\fn{Here $N = \sum N_j$ is the total number of particles and $U = \sum N_j\varepsilon_j$ is the total energy of the system.} Thus we transfer one particle from level $j$ to level $k$ (gaining energy) and one particle from level $l$ to level $k$ (losing the same amount of energy) (Figure~\fr{C.1}). Then the new (primed) configuration is:
+\[
+N_j{}' = N_j - 1, \quad N_k{}' = N_k + 2, \quad N_l{}' = N_l - 1.
+\]
+Note that we still have $N = \sum N_j$ and $U = \sum N_j\varepsilon_j$.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/figC-01}
+\figcaption{C.1}{Adjacent energy levels.}
+\end{figure}
+
+The new value of $w$ is then
+\begin{equation}
+w' = \frac{N!}{N_1!\cdots(N_j - 1)!(N_k + 2)!(N_l - 1)!\cdots N_n!}. \eqn{C.5}
+\end{equation}
+If $w$, as given by Equation~\er{C.1}, is the predominant (equilibrium) configuration for which $\ln w$ reaches a maximum value, then the relatively infinitesimal change in configuration described previously produces essentially no change in $w$. Thus we write $w = w'$. Equating Equations \er{C.3} and \er{C.5}, we obtain\ednote{In the last denominator below, $(N_l - l)!$ is a misprint for $(N_l - 1)!$, as in Equation~\er{C.5}.}
+\[
+\frac{N!}{N_1!\cdots N_j!N_k!N_l!\cdots N_n!} = \frac{N!}{N_1!\cdots(N_j - 1)!(N_k + 2)!(N_l - l)!\cdots N_n!},
+\]
+so
+\[
+N_j!N_k!N_l! = (N_j - 1)!(N_k + 2)!(N_l - 1)!,
+\]
+or
+\[
+\frac{N_j!}{(N_j - 1)!}\,\frac{N_l!}{(N_l - 1)!} = \frac{(N_k + 2)!}{N_k!},
+\]
+% Source PDF 419
+\origpage{405}%
+or
+\[
+N_jN_l = (N_k + 2)(N_k + 1).
+\]
+But $N_k \gg 2$ or 1, so
+\[
+N_jN_l = N_k^2
+\]
+to a \emph{very} good approximation. This can be written
+\begin{equation}
+\frac{N_j}{N_k} = \frac{N_k}{N_l}. \eqn{C.6}
+\end{equation}
+If we had chosen $i$, $j$, $k$ instead of $j$, $k$, $l$, we would have obtained
+\[
+\frac{N_i}{N_j} = \frac{N_j}{N_k},
+\]
+so we evidently have a continuing geometric series
+\begin{equation}
+\cdots = \frac{N_i}{N_j} = \frac{N_j}{N_k} = \frac{N_k}{N_l}\cdots\,. \eqn{C.7}
+\end{equation}
+
+Now, if the levels are \emph{not} equally spaced, but are given by
+\[
+\frac{(\varepsilon_l - \varepsilon_k)}{(\varepsilon_k - \varepsilon_j)} = \frac{p}{q},
+\]
+then it can easily be shown that Equation~\er{C.6} is replaced by
+\[
+\left(\frac{N_j}{N_k}\right)^p = \left(\frac{N_k}{N_l}\right)^q,
+\]
+so that
+\[
+\frac{p}{q}\ln\left(\frac{N_j}{N_k}\right) = \ln\left(\frac{N_k}{N_l}\right),
+\]
+or
+\[
+\frac{1}{(\varepsilon_k - \varepsilon_j)}\ln\left(\frac{N_j}{N_k}\right) = \frac{1}{(\varepsilon_l - \varepsilon_k)}\ln\left(\frac{N_k}{N_l}\right).
+\]
+% Source PDF 420
+\origpage{406}%
+Again, we would have found equalities like this if we had used $i$, $j$, $k$ instead of $j$, $k$, $l$, etc. Thus the function must be a constant---call it $-\beta$. Finally, we have
+\[
+\frac{1}{(\varepsilon_k - \varepsilon_j)}\ln\left(\frac{N_j}{N_k}\right) = -\beta,
+\]
+or
+\[
+\frac{N_j}{N_k} = e^{-\beta(\varepsilon_k - \varepsilon_j)}
+\]
+or
+\begin{equation}
+N_j \propto e^{\beta\varepsilon_j}, \eqn{C.8}
+\end{equation}
+which is the result we have been seeking. The Boltzmann distribution and the Maxwell-Boltzmann distribution are identical.

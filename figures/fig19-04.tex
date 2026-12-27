@@ -1,0 +1,41 @@
+% scan page 374
+\begin{tikzpicture}[scan]
+\draw[axis] (543.2,1704) -- (543.2,1195);
+\draw[axis] (543.2,1471.2) -- (904,1471.2);
+\foreach \x in {643.5,744,844.3} \draw (\x,1471.2) -- (\x,1457);
+\foreach \y in {1363.7,1577,1683.6} \draw (543.2,\y) -- (559,\y);
+\draw[curve] (543.2,1257.3)
+  .. controls (564.7,1257.3) and (583.5,1266.6) .. (600.5,1277.9)
+  .. controls (617.5,1289.3) and (632.7,1303.7) .. (646.6,1319.2)
+  .. controls (660.5,1334.7) and (673.1,1351.3) .. (684.8,1368.3)
+  .. controls (696.4,1385.3) and (707.2,1402.8) .. (717.2,1420.6)
+  .. controls (727.3,1438.4) and (736.8,1456.7) .. (745.8,1475.2)
+  .. controls (754.9,1493.7) and (763.5,1512.6) .. (772.0,1531.5)
+  .. controls (780.5,1550.4) and (788.8,1569.5) .. (797.0,1588.4)
+  .. controls (805.2,1607.3) and (813.4,1626.1) .. (821.2,1645.0)
+  .. controls (829.0,1663.8) and (836.5,1682.7) .. (843.0,1703.0);
+\draw[curve,dash pattern=on 5.6pt off 3.2pt] (543.2,1257.3)
+  .. controls (565.2,1257.3) and (585.1,1264.6) .. (603.4,1275.1)
+  .. controls (621.7,1285.5) and (638.3,1299.2) .. (653.6,1314.1)
+  .. controls (668.9,1329.0) and (682.8,1345.2) .. (695.7,1362.1)
+  .. controls (708.6,1378.9) and (720.4,1396.4) .. (731.5,1414.4)
+  .. controls (742.6,1432.3) and (753.0,1450.7) .. (762.8,1469.5)
+  .. controls (772.6,1488.3) and (781.8,1507.4) .. (790.7,1526.8)
+  .. controls (799.7,1546.1) and (808.2,1565.6) .. (816.6,1585.1)
+  .. controls (824.9,1604.6) and (833.0,1624.1) .. (840.9,1643.6)
+  .. controls (848.8,1663.1) and (856.5,1682.5) .. (863.8,1703.0);
+\draw[pointer] (648,1401) -- (682.4,1364.8);
+\draw[pointer] (777,1357) -- (727.8,1408.5);
+\node[lab,anchor=base east] at (532,1266) {1.0};
+\node[lab,anchor=base east] at (532,1372) {0.5};
+\node[lab,anchor=base east] at (532,1479) {0};
+\node[lab,anchor=base east] at (532,1585) {$-0.5$};
+\node[lab,anchor=base east] at (532,1692) {$-1.0$};
+\node[lab,anchor=base] at (643.5,1504) {0.5};
+\node[lab,anchor=base] at (733,1504) {1.0};
+\node[lab,anchor=base] at (845,1504) {1.5};
+\node[lab] at (459,1474) {$\dfrac{\mu}{\mu(0)}$};
+\node[lab,anchor=base] at (618,1412) {exact};
+\node[lab,anchor=base west] at (784,1361) {approximate};
+\node[lab,anchor=base west] at (912,1481) {$T/T_{\text{F}}$};
+\end{tikzpicture}

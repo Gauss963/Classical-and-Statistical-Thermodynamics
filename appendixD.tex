@@ -1,0 +1,115 @@
+% Source PDF 421
+\chapter{Various Integrals}\label{ch:D}
+\origpage{407}%
+\vspace{-\baselineskip}%
+\begin{gather}
+\int_{-\infty}^{+\infty} e^{-ax^2}dx = 2\int_0^\infty e^{-ax^2}dx = \left(\frac{\pi}{a}\right)^{1/2}. \eqn{D.1}\\[1.5ex]
+\int_{-\infty}^{+\infty} x^{2n}e^{-ax^2}dx = 2\int_0^\infty x^{2n}e^{-ax^2}dx = \frac{1\cdot3\cdot5\cdots(2n - 1)}{2^na^n}\left(\frac{\pi}{a}\right)^{1/2}. \eqn{D.2}\\[1.5ex]
+\int_{-\infty}^{+\infty} x^{2n+1}e^{-ax^2}dx = 0. \eqn{D.3}\\[1.5ex]
+\int_0^\infty x^ne^{-ax}dx = \frac{n!}{a^{n+1}}. \eqn{D.4}
+\end{gather}
+(For Equations \er{D.2}, \er{D.3}, and \er{D.4}, $n = 0, 1, 2, 3\,\ldots\,.$)
+\begin{equation}
+\int_0^\infty \frac{x^{s-1}dx}{e^x - 1} = \Gamma(s)\zeta(s), \quad s > 0. \eqn{D.5}
+\end{equation}
+% Source PDF 422
+\origpage{408}%
+Here\ednote{The integral of Equation~\er{D.5} converges only for $s > 1$.} $\Gamma(n)$ is the gamma function: $\Gamma(n) \equiv \int_0^\infty x^{n-1}e^{-x}dx$.
+\begin{align*}
+&\Gamma(n + 1) = n\Gamma(n) = n!, \qquad \text{where $n$ is a positive integer.}\\
+&\Gamma(1) = \Gamma(2) = 1.\\
+&\Gamma\left(\frac{1}{2}\right) = \sqrt{\pi}.\\
+&\Gamma\left(\frac{3}{2}\right) = \sqrt{\pi}/2.
+\end{align*}
+$\zeta(a)$ is the zeta function: $\displaystyle\zeta(a) \equiv \sum_{n=1}^{\infty}n^{-a}$.
+\begin{align*}
+&\zeta(1) = \infty. & &\zeta(3/2) = 2.612.\\
+&\zeta(2) = \pi^2/6 = 1.645. & &\zeta(5/2) = 1.341.\\
+&\zeta(3) = 1.202. & &\zeta(7/2) = 1.127.\\
+&\zeta(4) = \pi^4/90 = 1.082. & &\zeta(9/2) = 1.055.
+\end{align*}
+\begin{gather}
+\int_0^\infty \frac{x^3dx}{e^x - 1} = \frac{\pi^4}{15}. \eqn{D.6}\\[1.5ex]
+\int_0^\infty \frac{x^4e^xdx}{(e^x - 1)^2} = \frac{4\pi^4}{15}. \eqn{D.7}\\[1.5ex]
+\int_0^\infty \frac{x^2e^xdx}{(e^x + 1)^2} = \frac{\pi^2}{6}. \eqn{D.8}\\[1.5ex]
+\int_{-\infty}^\infty \frac{e^xdx}{(e^x + 1)^2} = 1. \eqn{D.9}\\[1.5ex]
+\int_{-\infty}^\infty \frac{x^2e^xdx}{(e^x + 1)^2} = \frac{\pi^2}{3}. \eqn{D.10}
+\end{gather}
+% Source PDF 423
+\origpage{409}%
+Note that
+\[
+\int_{-\infty}^\infty \frac{x^{2n}e^xdx}{(e^x + 1)^2} = 2\int_0^\infty \frac{x^{2n}e^xdx}{(e^x + 1)^2}, \quad n \text{ an integer,}
+\]
+since
+\[
+\frac{x^{2n}e^x}{(e^x + 1)^2} = \frac{x^{2n}}{(e^x + 1)(e^{-x} + 1)},
+\]
+and therefore the integrand is seen to be an even function of $x$.
+
+In evaluating integrals associated with the Maxwell-Boltzmann speed distribution, consider the integral
+\begin{equation}
+I \equiv \int_0^\infty e^{-ax^2}dx, \quad a > 0. \eqn{D.11}
+\end{equation}
+The equation could equally well be written
+\[
+I = \int_0^\infty e^{-ay^2}dy,
+\]
+so that
+\begin{align*}
+I^2 &= \int_0^\infty e^{-ax^2}dx\int_0^\infty e^{-ay^2}dy\\
+&= \int_0^\infty\!\!\int_0^\infty e^{-a(x^2 + y^2)}dxdy.
+\end{align*}
+Changing the integration variables to polar coordinates, we have
+\begin{gather*}
+r^2 = x^2 + y^2,\\
+dxdy = rdrd\theta.
+\end{gather*}
+The region of integration is the first quadrant. Thus
+\begin{align*}
+I^2 &= \int_0^{\pi/2}\!\!\int_0^\infty e^{-ar^2}rdrd\theta\\
+&= \frac{\pi}{2}\int_0^\infty e^{-ar^2}rdr\\
+&= \frac{\pi}{2}\int_0^\infty\left(-\frac{1}{2a}\right)d(e^{-ar^2})\\
+% Source PDF 424
+\origpage{410}%
+&= -\frac{\pi}{4a}e^{-ar^2}\bigg|_0^\infty\\
+&= \frac{\pi}{4a}.
+\end{align*}
+Taking the square root, we obtain
+\begin{equation}
+I = \int_0^\infty e^{-ax^2}dx = \frac{\sqrt{\pi}}{2}a^{-1/2}. \eqn{D.12}
+\end{equation}
+Integrals of the form
+\[
+\int_0^\infty x^{2n}e^{-ax^2}dx, \quad n = 1, 2, 3, \ldots\,,
+\]
+can be found by differentiating Equation~\er{D.12} with respect to $a$:
+\[
+-\od{I}{a} = \int_0^\infty x^2e^{-ax^2}dx = \frac{\sqrt{\pi}}{4}a^{-3/2},
+\]
+and\ednote{The minus sign before the second derivative below is a misprint: $+d^2I/da^2$ equals the integral.}
+\[
+-\frac{d^2I}{da^2} = \int_0^\infty x^4e^{-ax^2}dx = \frac{3\sqrt{\pi}}{8}a^{-5/2}.
+\]
+Successive differentiation leads to the general formula Equation~\er{D.2}.
+
+For odd powers of $x$ in the algebraic term of the integrand, we can set $y = x^2$. For example,\ednote{In the fourth line below a minus sign is missing before $1/2a$.}
+\begin{align*}
+J &= \int_0^\infty xe^{-ax^2}dx\\
+&= \frac{1}{2}\int_0^\infty e^{-ax^2}d(x^2)\\
+&= \frac{1}{2}\int_0^\infty e^{-ay}dy\\
+% Source PDF 425
+\origpage{411}%
+&= \frac{1}{2a}e^{-ay}\bigg|_0^\infty\\
+&= \frac{1}{2a}.
+\end{align*}
+Then
+\[
+-\od{J}{a} = \int_0^\infty x^3e^{-ax^2}dx = \frac{1}{2a^2}.
+\]
+With successive differentiations, we can generate the general formula
+\begin{equation}
+\int_0^\infty x^{2n+1}e^{-ax^2}dx = \frac{n!}{2a^{n+1}}, \quad n = 0, 1, 2, \ldots\,. \eqn{D.13}
+\end{equation}
+% Source PDF 426 (blank page)
+\origpage{412}%

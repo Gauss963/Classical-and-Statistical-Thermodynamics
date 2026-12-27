@@ -1,0 +1,50 @@
+% Source PDF 415
+\chapter{Stirling's Approximation}\label{ch:B}
+\origpage{401}%
+\noindent
+The definition of $n!$, the factorial of a positive integer $n$, is
+\begin{equation}
+n! = n(n - 1)(n - 2)\cdots 1. \eqn{B.1}
+\end{equation}
+From this and the fact that
+\begin{equation}
+(n + 1)! = (n + 1)n!, \eqn{B.2}
+\end{equation}
+it follows that $1! = 0! = 1$.
+
+% here, so that the figure comes on the page of its first mention
+\begin{figure}[b]
+\centering
+\input{figures/figB-01}
+\figcaption{B.1}{Graph of $\ln n$ versus $n$.}
+\end{figure}
+
+We are interested in the natural logarithm of $n!$ when $n$ is a very large number. From Equation~\er{B.1} we see that
+\begin{equation}
+\ln n! = \underbrace{\ln 1}_{0} + \ln 2 + \ln 3 + \cdots + \ln n = \sum_{k=1}^{n}\ln k. \eqn{B.3}
+\end{equation}
+Equation~\er{B.3} is clearly the area under the step curve shown by the dashed lines between $n = 1$ and $n = n$ in Figure~\fr{B.1}. The rectangles all have unit width; the height of the first is $\ln 2$, that of the second is $\ln 3$, etc. This area is approximately equal to the area under the smooth curve $y = \ln n$ between the limits 1 and $n$ if $n$ is large. For small values of $n$ the area under the step curve is appreciably different from and exceeds that of the smooth curve. As $n$
+% Source PDF 416
+\origpage{402}%
+increases, the smooth curve flattens out and the difference becomes negligibly small. Thus we can approximate Equation~\er{B.3} by
+\[
+\ln n! \approx \int_1^n \ln n\,dn = (n\ln n - n)\bigg|_1^n = n\ln n - n + 1.
+\]
+Since $n$ is assumed large, we can neglect unity and get
+\begin{equation}
+\ln n! \approx n\ln n - n. \eqn{B.4}
+\end{equation}
+This is Stirling's approximation, valid for large $n$. For $n = 10$, Equation~\er{B.4} gives a value low by 13.8 percent and for $n = 30$, a value low by 3.5 percent.
+
+As an example, we can use Stirling's formula to estimate $52!$, the number of possible rearrangements of cards in a standard deck of playing cards. Here
+\[
+\ln 52! \approx 52\ln 52 - 52 = 153.
+\]
+Then
+\[
+\log_{10}52! = (0.4343)\ln 52! = (0.4343)(153) = 66,
+\]
+so
+\[
+52! \approx 10^{66}.
+\]

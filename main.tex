@@ -21,7 +21,7 @@
 \usepackage{caption}
 \usepackage{array,booktabs}
 \usepackage{enumitem}
-\usepackage{needspace}
+\usepackage{needspace,multicol}
 \usepackage{titlesec}
 \usepackage{fancyhdr}
 \usepackage[perpage,symbol*]{footmisc}
@@ -83,7 +83,8 @@
 \fancyhead[LO]{\gill\small\rightmark}
 \renewcommand{\headrulewidth}{0pt}
 \fancypagestyle{plain}{\fancyhf{}\fancyfoot[RO,LE]{\gill\small\bfseries\thepage}\renewcommand{\headrulewidth}{0pt}}
-\renewcommand{\chaptermark}[1]{\markboth{Chap.~\thechapter\quad #1}{Chap.~\thechapter\quad #1}}
+\newcommand{\chapword}{Chap.}         % becomes "Appendix" in the appendices
+\renewcommand{\chaptermark}[1]{\markboth{\chapword~\thechapter\quad #1}{\chapword~\thechapter\quad #1}}
 \renewcommand{\sectionmark}[1]{\markright{Sec.~\thesection\quad #1}}
 
 % ---------- Headings ----------
@@ -91,7 +92,7 @@
 % "Chapter" with a large slanted numeral, then the title in bold italics.
 \titleformat{\chapter}[display]
   {\gill\bfseries\raggedright}
-  {\fontsize{32}{38}\selectfont\textcolor{Opener}{Chapter}\enspace{\fontsize{64}{64}\selectfont\itshape\thechapter}}
+  {\fontsize{32}{38}\selectfont\textcolor{Opener}{\chaptertitlename}\enspace{\fontsize{64}{64}\selectfont\itshape\thechapter}}
   {9ex}{\itshape\fontsize{27}{33}\selectfont}
 \titleformat{name=\chapter,numberless}[display]
   {\gill\bfseries\raggedright}{}{0pt}{\itshape\fontsize{27}{33}\selectfont}
@@ -159,6 +160,26 @@
    \item[#1]\phantomsection\label{prob:#1}\ignorespaces}
   {\end{list}}
 
+% ---------- Back matter ----------
+% \backchapter{Bibliography}: an unnumbered chapter with contents entry and running head.
+\newcommand{\backchapter}[1]{\chapter*{#1}\markboth{#1}{#1}\addcontentsline{toc}{chapter}{#1}}
+% References: \begin{biblist} \item C.J. Adkins, \emph{...}, ... \end{biblist}
+\newenvironment{biblist}
+  {\begin{list}{}{\setlength{\leftmargin}{1.5em}\setlength{\itemindent}{-1.5em}\setlength{\labelwidth}{0pt}\setlength{\labelsep}{0pt}%
+     \setlength{\itemsep}{.35ex}\setlength{\parsep}{0pt}\setlength{\topsep}{0pt}}}
+  {\end{list}}
+% Answers: \answerchapter{Chapter 2}, then \answer{2-3}{text}; the number links to the problem.
+\newcommand{\answerchapter}[1]{\par\Needspace{3\baselineskip}\vspace{1.6ex}\noindent #1\par\nobreak\vspace{.4ex}}
+\newcommand{\answer}[2]{\par\vspace{.7ex}\noindent\hangindent=4em\hangafter=1
+  \makebox[4em][l]{\hspace{1em}\textbf{\probr{#1}}}#2\par}
+% Index: \ientry{0}{Adiabat, \iref{22}{22}}; level 1 = subentry. \iref{page}{printed text} links
+% to the place where that page of the book begins, once it has been transcribed.
+\newcommand{\ientry}[2]{\par\noindent\hangindent=\dimexpr#1em+2.4em\relax\hangafter=1\hspace*{#1em}#2\par}
+\makeatletter
+\newcommand{\iref}[2]{\@ifundefined{origpage@#1}{#2}{\hyperlink{original.#1}{#2}}}
+\makeatother
+\newcommand{\indexgap}{\par\vspace{1.6ex plus .4ex}}   % between the letters of the alphabet
+
 % ---------- Notation ----------
 \newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
 \newcommand{\pdc}[3]{\left(\pd{#1}{#2}\right)_{\!#3}} % partial derivative at constant #3
@@ -179,7 +200,9 @@
   \begingroup\renewcommand{\thefootnote}{\S}%
   \footnote[0]{\emph{Transcription note.} #1}\endgroup}
 % Anchors at the folios of the printed edition (for the index).
-\newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
+\makeatletter
+\newcommand{\origpage}[1]{\hypertarget{original.#1}{}\write\@auxout{\string\global\string\@namedef{origpage@#1}{}}}
+\makeatother
 
 \hypersetup{pdftitle={Classical and Statistical Thermodynamics},pdfauthor={Ashley H. Carter}}
 
@@ -235,5 +258,30 @@
 \input{chapter7}
 \input{chapter8}
 % \input{chapter9}
+% \input{chapter10}
+% \input{chapter11}
+% \input{chapter12}
+% \input{chapter13}
+% \input{chapter14}
+% \input{chapter15}
+\setcounter{chapter}{15} % only needed while chapters 9-15 are missing
+\input{chapter16}
+\input{chapter17}
+\input{chapter18}
+\input{chapter19}
+\input{chapter20}
+\appendix
+\renewcommand{\chapword}{Appendix}
+\input{appendixA}
+\input{appendixB}
+\input{appendixC}
+\input{appendixD}
+
+% ================= Back matter =================
+\backmatter
+\input{bibliography}
+\input{answers}
+\input{bookindex}
+\input{endpapers}
 
 \end{document}

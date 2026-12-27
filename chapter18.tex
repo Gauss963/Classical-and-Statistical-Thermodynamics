@@ -1,0 +1,606 @@
+% Source PDF 345
+\chapter{Bose-Einstein Gases}\label{ch:18}
+\origpage{331}%
+\begin{opening}
+\opensec{18.1}{Blackbody Radiation}
+\opensec{18.2}{Properties of a Photon Gas}
+\opensec{18.3}{Bose-Einstein Condensation}
+\opensec{18.4}{Properties of a Boson Gas}
+\opensec{18.5}{Application to Liquid Helium}
+\end{opening}
+% Source PDF 346
+\origpage{332}%
+% Source PDF 347
+\origpage{333}%
+\sect{Blackbody Radiation}{BLACKBODY RADIATION}
+
+Statistical thermodynamics is applicable to radiant energy as well as material particles. It is a familiar observation that a hot body loses heat by radiation. The energy loss is attributable to the emission of electromagnetic waves from the body. The distribution of the energy flux over the wavelength spectrum does not depend on the nature of the body but does depend on its temperature.
+
+Here we are concerned with the thermodynamic properties of electromagnetic radiation in thermal equilibrium. The radiation can be regarded as a photon gas. We consider an enclosure or cavity of volume $V$ at a constant temperature $T$. The walls of the cavity are thermally insulated and perfectly reflecting. Since the system is isolated, it has a fixed energy $U$. However, the photons emitted by one energy level may be absorbed at another, so the number of photons is not constant. This means that the restriction $\sum N_j = N$ does not apply. Correspondingly, the Lagrange multiplier $\alpha$ that was determined by this condition is zero and $e^{-\alpha} = 1$.
+
+Photons are bosons of spin 1 and hence obey Bose-Einstein statistics. The number of photons per quantum state is therefore given by Equation~\er{13.40} with $\mu$ set equal to zero (recall that $\alpha = \mu/kT$):
+\[
+f_j = \frac{N_j}{g_j} = \frac{1}{e^{\varepsilon_j/kT} - 1}.
+\]
+For a continuous spectrum of energies,
+\begin{equation}
+f(\varepsilon) = \frac{N(\varepsilon)}{g(\varepsilon)} = \frac{1}{e^{\varepsilon/kT} - 1}. \eqn{18.1}
+\end{equation}
+The energy of a photon is $h\nu$, so this equation can be written
+\begin{equation}
+f(\nu) = \frac{N(\nu)}{g(\nu)} = \frac{1}{e^{h\nu/kT} - 1}. \eqn{18.2}
+\end{equation}
+% Source PDF 348
+\origpage{334}%
+Here $g(\nu)d\nu$ is the number of quantum states with frequencies in the range $\nu$ to $\nu + d\nu$. This number was obtained in Chapter~\chr{16} for a phonon gas; however, it must be doubled in this application because in a photon gas there are two states of polarization corresponding to the two independent directions of polarization of an electromagnetic wave. Each photon may be in either polarization state. With this modification, Equation~\er{16.8} becomes
+\begin{equation}
+g(\nu)d\nu = \frac{8\pi V}{c^3}\,\nu^2 d\nu, \eqn{18.3}
+\end{equation}
+where $c$ in this case is the speed of light.
+
+The energy $u(\nu)d\nu$ in the range $\nu$ to $\nu + d\nu$ is the number of photons in this range times the energy $h\nu$ of each:
+\begin{equation}
+u(\nu)d\nu = N(\nu)d\nu \times h\nu. \eqn{18.4}
+\end{equation}
+But
+\[
+N(\nu) = g(\nu)f(\nu).
+\]
+Hence
+\begin{equation}
+u(\nu)d\nu = \frac{8\pi hV}{c^3}\left[\frac{\nu^3 d\nu}{e^{h\nu/kT} - 1}\right]. \eqn{18.5}
+\end{equation}
+This is the Planck radiation formula. It gives the spectral distribution of the radiant energy inside the enclosure, i.e., the energy per unit frequency.
+
+The blackbody spectrum is often expressed in terms of the wavelength. Then
+\[
+u(\nu)d\nu \propto u(\lambda)d\lambda
+\]
+and
+\[
+d\nu = d\left(\frac{c}{\lambda}\right) = -\frac{c}{\lambda^2}d\lambda,
+\]
+or
+\[
+|d\nu| = \frac{c}{\lambda^2}|d\lambda|.
+\]
+The wavelength spectrum is therefore
+\begin{equation}
+u(\lambda)d\lambda = 8\pi hcV\left[\frac{d\lambda}{\lambda^5(e^{hc/\lambda kT} - 1)}\right], \eqn{18.6}
+\end{equation}
+% Source PDF 349
+\origpage{335}%
+(Figure~\fr{18.1}). Here $u(\lambda)$ is the energy per unit wavelength.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig18-01}
+\figcaption{18.1}{The wavelength spectrum of blackbody radiation energy for three temperatures: $T_1 > T_2 > T_3$.}
+\end{figure}
+
+Prior to Planck's analysis, various empirical formulas existed. All of them can be found from Equations \er{18.5} or \er{18.6}. The Stefan-Boltzmann law states that the total radiation energy is proportional to $T^4$ (the area under the curves of Figure~\fr{18.1}).
+
+The total energy density (energy per unit volume) is
+\begin{equation}
+\frac{U}{V} = 8\pi hc\int_0^\infty \frac{d\lambda}{\lambda^5(e^{hc/\lambda kT} - 1)}. \eqn{18.7}
+\end{equation}
+Setting $x = hc/\lambda kT$, we have
+\[
+\frac{U}{V} = \frac{8\pi h}{h^3c^3}(kT)^4\int_0^\infty \frac{x^3dx}{e^x - 1}.
+\]
+The\ednote{The factor $8\pi h/h^3c^3$ is a misprint for $8\pi/h^3c^3$; the value of $a$ below is correct.} integral has the value $\pi^4/15$ (see Appendix~\chr{D}). Thus
+\begin{equation}
+\frac{U}{V} = aT^4, \eqn{18.8}
+\end{equation}
+where
+\[
+a = \frac{8\pi^5k^4}{15h^3c^3} = 7.55 \times 10^{-16}\unit{J\,m^{-3}\,K^{-4}}.
+\]
+
+Since radiation inside the cavity is continually absorbed and emitted by the inner surface, we can relate the energy per unit volume, which moves at the speed of light $c$, to the energy emitted per unit area of the surface per unit time. The latter is the power per unit area or energy flux. In Chapter~\chr{11} we
+% Source PDF 350
+\origpage{336}%
+found the particle flux to be $(\overline{v}/4)\underline{\underline{n}}$, where $\overline{v}$ is the mean speed and $\underline{\underline{n}}$ is the number of particles per unit volume. In a similar way, the energy flux $e$ is $(c/4)(U/V)$. Therefore,
+\begin{equation}
+e = \sigma T^4, \eqn{18.9}
+\end{equation}
+where
+\begin{equation}
+\sigma = \frac{ca}{4} = \frac{2\pi^5k^4}{15h^3c^2} = 5.67 \times 10^{-8}\unit{W\,m^{-2}\,K^{-4}}. \eqn{18.10}
+\end{equation}
+Equation~\er{18.9} is known as the Stefan-Boltzmann law, and $\sigma$ is called the Stefan-Boltzmann constant. The theoretical and experimental values of $\sigma$ agree to within at least three significant figures.
+
+The wavelength $\lambda_{\text{max}}$ at which $u(\lambda)$ is a maximum satisfies a relation known as Wien's displacement law. It can be found by setting the derivative of $u(\lambda)$ equal to zero or, equivalently, by minimizing the denominator in Equation~\er{18.6}:
+\[
+\frac{d}{d\lambda}\{\lambda^5[e^{hc/\lambda kT} - 1]\} = 0.
+\]
+With $x = hc/\lambda kT$, this reduces to
+\[
+\frac{x}{5} = 1 - e^{-x}.
+\]
+This is a transcendental equation whose numerical solution is 4.96. Hence
+\begin{equation}
+\lambda_{\text{max}}\,T = \frac{hc}{4.96k} = 2.90 \times 10^{-3}\unit{m\,K}. \eqn{18.11}
+\end{equation}
+Equation~\er{18.11} is Wien's displacement law. The experimental values of the constant on the right-hand side and of the Stefan-Boltzmann constant can be used to determine the values of $h$ and $k$, assuming that $c$ is known.
+
+For long wavelengths, $hc/\lambda kT \ll 1$ in Equation~\er{18.6}, and the exponential can be approximated by the first two terms of its Taylor series expansion:
+\[
+e^{hc/\lambda kT} \approx 1 + \frac{hc}{\lambda kT}.
+\]
+% Source PDF 351
+\origpage{337}%
+Then
+\begin{equation}
+u(\lambda)d\lambda \approx V\frac{8\pi kT}{\lambda^4}d\lambda. \eqn{18.12}
+\end{equation}
+This is the so-called Rayleigh-Jeans formula, which exhibits an ``ultraviolet catastrophe'' as the wavelength approaches zero ($u(\lambda)$ becomes infinite).
+
+For short wavelengths,
+\[
+e^{hc/\lambda kT} \gg 1
+\]
+and
+\begin{equation}
+u(\lambda)d\lambda \approx V\left(\frac{8\pi hc}{\lambda^5}\right)e^{-hc/\lambda hT}d\lambda. \eqn{18.13}
+\end{equation}
+This\ednote{In the exponent of Equation~\er{18.13}, $\lambda hT$ is a misprint for $\lambda kT$.} is Wien's law, valid in the short wavelength region (Figure~\fr{18.2}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig18-02}
+\figcaption{18.2}{Sketch of Planck's law, Wien's law and the Rayleigh-Jeans law.}
+\end{figure}
+
+To summarize, the total blackbody radiant energy per unit volume increases with the fourth power of the temperature, and the wavelength of the peak of the radiation curve $u(\lambda)$ is inversely proportional to $T$.
+
+The temperature of the Sun's surface is approximately 6000~K, and $\lambda_{\text{max}}$ is 483~nm, a wavelength in the visible range of the electromagnetic spectrum. At the surface temperature of the Earth, roughly 300~K, $\lambda_{\text{max}}$ is about 10$\mu$m, which is in the infrared region.
+
+The cosmic background microwave radiation that permeates all of space was discovered by accident in 1964 by Arno Penzias and Robert W. Wilson while making measurements of radio signals at a wavelength of 7.35 centimeters (4~GHz). They observed a nonzero value for the radiation in every direction in which they pointed their radio telescope. In 1990 the Cosmic Background Explorer (COBE) satellite measured the background radiation
+% Source PDF 352
+\origpage{338}%
+at a large number of wavelengths. The data fit the theoretical Planck curve with almost unbelievable precision (Figure~\fr{18.3}). The cosmic background radiation is evidently a blackbody with a temperature of $2.735 \pm 0.06$~K.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig18-03}
+\figcaption{18.3}{Cosmic background measurements by the COBE satellite. The smooth curve is the theoretical blackbody spectrum at 2.735~K. The energy density is in eV~m$^{-3}$ per gigahertz. (Adapted from \emph{The Inflationary Universe} by Alan H. Guth, Addison-Wesley, Reading, Massachusetts, 1997.)}
+\end{figure}
+
+\sect{Properties of a Photon Gas}{PROPERTIES OF A PHOTON GAS}
+
+It is instructive to ask: what is the average value of the ratio $h\nu/kT$ in a volume $V$ at temperature $T$? The number of photons having frequencies between $\nu$ and $\nu + d\nu$ is found by combining Equations \er{18.2} and \er{18.3}:
+\begin{equation}
+N(\nu)d\nu = \frac{8\pi V}{c^3}\left(\frac{\nu^2d\nu}{e^{h\nu/kT} - 1}\right). \eqn{18.14}
+\end{equation}
+The total number of photons in the cavity is determined by integrating this expression over the infinite range of frequencies. The result is
+\begin{equation}
+N = 8\pi V\left(\frac{kT}{hc}\right)^3\int_0^\infty \frac{x^2dx}{e^x - 1}, \eqn{18.15}
+\end{equation}
+where the substitution $x = h\nu/kT$ has been made. The integral has the numerical value 2.404. Hence
+\begin{equation}
+N = 2.02 \times 10^7\,T^3\,V, \eqn{18.16}
+\end{equation}
+% Source PDF 353
+\origpage{339}%
+where $T$ is in kelvins and $V$ is in $\mathrm{m^3}$. To find the mean energy of the photons in the cavity, we divide the total energy $U = 7.55 \times 10^{-16}\,T^4\,V\unit{J}$ (Equation~\er{18.8}) by $N$. The result is
+\[
+3.74 \times 10^{-23}\,T \approx 2.7\,kT.
+\]
+Thus, the average value of $h\nu/kT$ is of the order of unity.
+
+The heat capacity is easily calculated using Equation~\er{18.8}:
+\begin{equation}
+C_V = \pdc{U}{T}{V} = 4aT^3V = \frac{32\pi^5}{15}k\left(\frac{kT}{hc}\right)^3V. \eqn{18.17}
+\end{equation}
+Since this relation holds down to a temperature of absolute zero, it can be used to determine the absolute entropy:
+\begin{equation}
+S = \int_0^T\frac{C_V}{T'}dT' = 4aV\int_0^T(T')^2dT' = \frac{4}{3}aT^3V = \frac{32\pi^5}{45}k\left(\frac{kT}{hc}\right)^3V. \eqn{18.18}
+\end{equation}
+Thus both the heat capacity and the entropy increase with the third power of the temperature.
+
+For an open system, we know that
+\[
+dU = TdS - PdV + \mu dN.
+\]
+Substituting the differential of the Helmholtz function $F = U - TS$ in this equation gives
+\begin{equation}
+dF = -SdT - PdV + \mu dN. \eqn{18.19}
+\end{equation}
+Therefore,
+\begin{equation}
+\mu = \pdc{F}{N}{T,V}. \eqn{18.20}
+\end{equation}
+For the photon gas,
+\begin{equation}
+F = U - TS = aT^4V - \frac{4}{3}aT^4V = -\frac{1}{3}aT^4V. \eqn{18.21}
+\end{equation}
+Thus, as we discussed in the previous section, the chemical potential $\mu$ is zero, because $F$ does not depend explicitly on $N$.
+
+% Source PDF 354
+\origpage{340}%
+Finally, Equation~\er{18.19} also yields
+\begin{equation}
+P = -\pdc{F}{V}{T,N}. \eqn{18.22}
+\end{equation}
+The pressure of the photon gas on the walls of the cavity is therefore
+\begin{equation}
+P = \frac{1}{3}aT^4 = \frac{1}{3}\left(\frac{U}{V}\right). \eqn{18.23}
+\end{equation}
+Note that this differs from the relation $P = 2U/3V$ that obtains for an ideal gas of weakly interacting particles (see Chapter~\chr{11}). Equation~\er{18.23} can also be obtained from electromagnetic theory if it is assumed that the radiant energy in the enclosure is isotropic.
+
+\sect{Bose-Einstein Condensation}{BOSE-EINSTEIN CONDENSATION}
+
+In this section we shall be concerned with a gas of noninteracting particles (atoms or molecules) of comparatively large mass such that quantum effects only become important at very low temperatures. The particles are assumed to comprise an ideal Bose-Einstein gas. The discussion is relevant to $^4$He, which undergoes a remarkable phase transition known as \emph{Bose-Einstein condensation.} This phenomenon is intimately related to the superfluidity of liquid helium at low temperatures.
+
+As we noted previously, bosons are particles of integral spin that obey Bose-Einstein statistics. There is no limit to the number of bosons that can occupy any single particle state. We consider an ideal boson gas consisting of $N$ bosons in a container of volume $V$ held at absolute temperature $T$. The Bose-Einstein continuum distribution is
+\begin{equation}
+f(\varepsilon) = \frac{N(\varepsilon)}{g(\varepsilon)} = \frac{1}{e^{(\varepsilon-\mu)/kT} - 1}. \eqn{18.24}
+\end{equation}
+
+Our initial concern is determining how the chemical potential $\mu$ varies with the temperature. We shall adopt the convention of choosing the ground state energy to be zero. At $T = 0$ all $N$ bosons will be in the ground state since there is no restriction on the number of bosons in a given state. Setting $\varepsilon = 0$ in Equation~\er{18.24}, we see that if $f(\varepsilon)$ is to make sense, $\mu$ must be intrinsically negative. Furthermore, $\mu$ must be zero at a temperature of absolute zero and only slightly less than zero at nonzero low temperatures, assuming $N$ to be a large number.
+
+% Source PDF 355
+\origpage{341}%
+At high temperatures, in the classical limit of a dilute gas, the Maxwell-Boltzmann distribution applies:
+\begin{equation}
+f(\varepsilon) = \mathrm{e}^{-(\varepsilon-\mu)/kT}. \eqn{18.25}
+\end{equation}
+From Chapter~\chr{14},
+\begin{equation}
+\mu = -kT\ln\left(\frac{Z}{N}\right), \eqn{18.26}
+\end{equation}
+where
+\begin{equation}
+Z = \left(\frac{2\pi mkT}{h^2}\right)^{3/2}V. \eqn{18.27}
+\end{equation}
+Thus
+\begin{equation}
+\frac{\mu}{kT} = -\ln\left[\left(\frac{2\pi mkT}{h^2}\right)^{3/2}\frac{V}{N}\right]. \eqn{18.28}
+\end{equation}
+As an example, for one kilomole of a boson gas comprising $^4$He atoms at standard temperature and pressure, we have
+\begin{align*}
+\frac{\mu}{kT} &= -\ln\left\{\left[\frac{2\pi(6.65 \times 10^{-27})(1.38 \times 10^{-23})(273)}{(6.63 \times 10^{-34})^2}\right]^{3/2}\left(\frac{22.4}{6.02 \times 10^{26}}\right)\right\}\\
+&= -12.43.
+\end{align*}
+The chemical potential \emph{per se} is $-0.29$~eV. In comparison, the average energy of an ideal monatomic gas atom is $\varepsilon = (3/2)kT = 0.035$~eV at 273~K. Also, $(\varepsilon - \mu)/kT = 1.5 + 12.4 = 13.9$; substituting this value in Equation~\er{18.25} gives $f(\varepsilon) = 9.2 \times 10^{-7}$, confirming the validity of the dilute gas assumption. In this classical limit,
+\begin{equation}
+e^{-\mu/kT} = \left(\frac{2\pi mkT}{h^2}\right)^{3/2}\frac{V}{N} \eqn{18.29}
+\end{equation}
+is a positive number that increases with temperature and decreases with the particle density $N/V$.
+
+The obvious way to determine the temperature dependence of $\mu$ is to use the conservation of particles condition that led to the statistical definition
+% Source PDF 356
+\origpage{342}%
+of the chemical potential in the first place. For the continuum approximation, this is
+\begin{equation}
+\int_0^\infty N(\varepsilon)d\varepsilon = \int_0^\infty f(\varepsilon)g(\varepsilon)d\varepsilon = N. \eqn{18.30}
+\end{equation}
+For $g(\varepsilon)$, we have the result of Equation~\er{12.26} with the spin factor $\gamma_s$ equal to unity:
+\begin{equation}
+g(\varepsilon)d\varepsilon = \frac{4\sqrt{2}\pi V}{h^3}\,m^{3/2}\varepsilon^{1/2}d\varepsilon. \eqn{18.31}
+\end{equation}
+Thus
+\begin{equation}
+N = 2\pi V\left(\frac{2m}{h^2}\right)^{3/2}\int_0^\infty \frac{\varepsilon^{1/2}d\varepsilon}{e^{(\varepsilon-\mu)/kT} - 1}. \eqn{18.32}
+\end{equation}
+There is a significant flaw in this formulation. In using the integral approximation of Equation~\er{18.30} rather than the sum, the ground state $\varepsilon = 0$ is left out. This term, in the sum of particle states at low temperature, is the largest term of all. It is omitted here because the density of states function $g(\varepsilon)$ depends on $\varepsilon^{1/2}$, which is zero for the ground state. Under ordinary circumstances this doesn't matter, since, for $\varepsilon$ small compared with $kT$, the omission of the one term makes a negligible difference in the result. But at low temperatures, bosons condense into this lowest state and its occupation becomes much greater than for any other state.
+
+We can surmount the difficulty in the following way. The total number of bosons consists of $N_0$ in the ground state and $N_{\text{ex}}$ in the excited states. Hence
+\begin{equation}
+N = N_0 + N_{\text{ex}}. \eqn{18.33}
+\end{equation}
+Since the ground state is excluded from Equation~\er{18.32}, the integration only gives the number of bosons in excited states. Therefore
+\begin{equation}
+N_{\text{ex}} = 2\pi V\left(\frac{2m}{h^2}\right)^{3/2}\int_0^\infty \frac{\varepsilon^{1/2}d\varepsilon}{e^{(\varepsilon-\mu)/kT} - 1}. \eqn{18.34}
+\end{equation}
+The integral can be solved numerically to obtain a relationship between $\mu$, the temperature, and the particle density. It is more instructive, however, to note that at temperatures very close to zero, $N_0 \approx N$. We can therefore put $\varepsilon = 0$ in Equation~\er{18.24} and write
+\[
+N \approx \frac{1}{e^{-\mu/kT} - 1}.
+\]
+% Source PDF 357
+\origpage{343}%
+Then
+\[
+-\mu/kT = \ln\left(1 + \frac{1}{N}\right) \approx \frac{1}{N}
+\]
+for $N$ large. (Even for a small macroscopic system $N$ will be a huge number.) For low temperatures, then, we can safely put $\exp(-\mu/kT)$ equal to unity in Equation~\er{18.34}. With the change of variable $x = \varepsilon/kT$, we get
+\begin{equation}
+N_{\text{ex}} = V\frac{2}{\sqrt{\pi}}\left(\frac{2\pi mkT}{h^2}\right)^{3/2}\int_0^\infty \frac{x^{1/2}dx}{e^x - 1}. \eqn{18.35}
+\end{equation}
+The value of the integral is $2.612\sqrt{\pi}/2$. Thus
+\begin{equation}
+N_{\text{ex}} = 2.612V\left(\frac{2\pi mkT}{h^2}\right)^{3/2}. \eqn{18.36}
+\end{equation}
+
+The so-called Bose temperature $T_{\text{B}}$ is the temperature above which \emph{all} the bosons should be in excited states. Thus we set $N_{\text{ex}} = N$ and $T = T_{\text{B}}$ in Equation~\er{18.36} and obtain
+\begin{equation}
+N = 2.612V\left(\frac{2\pi mkT_{\text{B}}}{h^2}\right)^{3/2}. \eqn{18.37}
+\end{equation}
+Solving for $T_{\text{B}}$, we get
+\begin{equation}
+T_{\text{B}} = \frac{h^2}{2\pi mk}\left(\frac{N}{2.612V}\right)^{2/3}. \eqn{18.38}
+\end{equation}
+For $T > T_{\text{B}}$, all the bosons are in excited states. As $T$ falls below $T_{\text{B}}$, an increasing number of bosons occupy the ground state until at $T = 0$, all the bosons are in this state and $N_0 = N$. The fractional number of bosons in the ground state is
+\begin{equation}
+\frac{N_0}{N} = 1 - \frac{N_{\text{ex}}}{N}. \eqn{18.39}
+\end{equation}
+Dividing Equation~\er{18.36} by Equation~\er{18.37}, we have
+\begin{equation}
+\frac{N_0}{N} = 1 - \left(\frac{T}{T_{\text{B}}}\right)^{3/2}. \eqn{18.40}
+\end{equation}
+
+% Source PDF 358
+\origpage{344}%
+What is a typical value of the Bose temperature? Consider a boson gas made up of $6.02 \times 10^{23}$ $^4$He atoms confined to a volume of $22.4 \times 10^{-3}\unit{m^3}$. The mass of a $^4$He atom is $6.65 \times 10^{-27}$~kg. Using Equation~\er{18.38}, we find that
+\[
+T_{\text{B}} = \frac{(6.63 \times 10^{-34})^2}{2\pi(6.65 \times 10^{-27})(1.38 \times 10^{-23})}\left[\frac{6.02 \times 10^{23}}{(2.612)(22.4 \times 10^{-3})}\right]^{2/3} = 0.036\unit{K}.
+\]
+In the case of helium, the gas liquifies at 4.21~K at atmospheric pressure, long before the temperature is reduced to 0.036~K. In fact, all real gases liquefy before their Bose temperature is reached.
+
+Plots of $N_0/N$ and $N_{\text{ex}}/N$ versus $T/T_{\text{B}}$ are shown in Figure~\fr{18.4}. A corresponding graph of $\mu/kT_{\text{B}}$, numerically calculated, is shown in Figure~\fr{18.5}.\fn{See Problem~\probr{18-10} for the method of calculating $\mu/kT_{\text{B}}$ versus $T/T_{\text{B}}$.} The sudden ``collapse'' into the ground state at very low temperature is called the Bose-Einstein condensation. It is not a condensation in geometrical space but rather in what might be called momentum space.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig18-04}
+\figcaption{18.4}{Variation with temperature of $N_0/N$ and $N_{\text{ex}}/N$ for a boson gas.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig18-05}
+\figcaption{18.5}{Variation with temperature of $\mu/kT_{\text{B}}$ for a boson gas.}
+\end{figure}
+
+For many years physicists believed that a Bose-Einstein condensate did not exist in nature. In 1995 researchers created a nearly pure condensate by
+% Source PDF 359
+\origpage{345}%
+cooling a vapor of rubidium atoms to a temperature of $1.3 \times 10^{-7}$~K. The achievement was hailed as ``the most interesting development in atomic physics in a decade,'' opening up an entirely new field of investigation.\fn{See the Richtmyer Memorial Lecture, ``Bose-Einstein Condensation in an Ultracold Gas,'' by Carl E. Wieman, \emph{American Journal of Physics} \textbf{64,} pp.~847--855 (1996).}
+
+\sect{Properties of a Boson Gas}{PROPERTIES OF A BOSON GAS}
+
+The bosons in the ground state do not contribute to the internal energy nor to the heat capacity. The first term in the sum $\sum N_j\varepsilon_j$ is $N_0\varepsilon_0$. For $T < T_{\text{B}}$, $N_0$ may be large but $\varepsilon_0 = 0$, and for $T > T_{\text{B}}$, $N_0 = 0$ in any case.
+
+For temperatures above the Bose temperature, all the bosons are in excited states and we may expect the internal energy to approach $(3/2)\,NkT$ as the temperature is increased. Below the Bose temperature the number of bosons in the excited states is $N_{\text{ex}} = N(T/T_{\text{B}})^{3/2}$. As a first approximation, we assume that each of these bosons will have a thermal energy of the order of $kT$. Thus
+\[
+U \approx NkT\left(\frac{T}{T_{\text{B}}}\right)^{3/2} \quad (T < T_{\text{B}}),
+\]
+indicating that $U$ varies as $T^{5/2}$ below the Bose temperature. A more nearly exact result is obtained by noting that
+\begin{equation}
+U = \int_0^\infty \varepsilon N(\varepsilon)d\varepsilon. \eqn{18.41}
+\end{equation}
+Using Equations \er{18.24} and \er{18.31}, we find that
+\begin{equation}
+U = 2\pi V\left(\frac{2m}{h^2}\right)^{3/2}\int_0^\infty \frac{\varepsilon^{3/2}d\varepsilon}{e^{(\varepsilon-\mu)/kT} - 1}. \eqn{18.42}
+\end{equation}
+As we have seen, if we choose the energy of the ground state to be zero, the chemical potential $\mu$ of the boson gas is very close to zero for temperatures below the Bose temperature. Setting $\mu = 0$ and making the substitution $x = \varepsilon/kT$, we obtain
+\begin{equation}
+U = \frac{2}{\sqrt{\pi}}kT\left(\frac{2\pi mkT}{h^2}\right)^{3/2}V\int_0^\infty \frac{x^{3/2}dx}{e^x - 1}. \eqn{18.43}
+\end{equation}
+% Source PDF 360
+\origpage{346}%
+The definite integral is equal to the product of the gamma function $\Gamma(5/2) = 3\pi^{1/2}/4$ and the Riemann zeta function $\zeta(5/2) = 1.34$. Using the expression for $T_{\text{B}}$, Equation~\er{18.38}, we get
+\begin{equation}
+U = 0.770\,NkT\left(\frac{T}{T_{\text{B}}}\right)^{3/2} \qquad (T < T_{\text{B}}), \eqn{18.44}
+\end{equation}
+not greatly different from our approximation.
+
+It is a simple matter now to obtain the heat capacity:
+\begin{equation}
+C_V = \od{U}{T} = 1.92\,Nk\left(\frac{T}{T_{\text{B}}}\right)^{3/2} \qquad (T < T_{\text{B}}). \eqn{18.45}
+\end{equation}
+Note that $C_V$ is proportional to $T^{3/2}$.
+
+A graph of the heat capacity as a function of temperature is shown in Figure~\fr{18.6}. The curve has a change in slope at $T = T_{\text{B}}$, and the heat capacity has its maximum there, equal to $1.92\,Nk$. At higher temperatures, $C_V$ approaches the classical value of $(3/2)\,Nk$.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig18-06}
+\figcaption{18.6}{Variation with temperature of the heat capacity of a boson gas.}
+\end{figure}
+
+The absolute entropy at temperatures below the Bose temperature can be calculated from the heat capacity, since Equation~\er{18.45} holds at absolute zero:
+\begin{equation}
+S = \int_0^T\frac{C_VdT'}{T'} = 1.28\,Nk\left(\frac{T}{T_{\text{B}}}\right)^{3/2} \qquad (T < T_{\text{B}}). \eqn{18.46}
+\end{equation}
+The entropy goes to zero at $T = 0$ as it should, according to the third law of thermodynamics. The Helmholtz function $F = U - TS$ is
+\begin{equation}
+F = -0.51\,NkT\left(\frac{T}{T_{\text{B}}}\right)^{3/2} \qquad (T < T_{\text{B}}), \eqn{18.47}
+\end{equation}
+% Source PDF 361
+\origpage{347}%
+from which we can determine the pressure, using the reciprocity relation $P = -\spdc{F}{V}{T,N}$. Expressing $F$ in terms of the volume $V$ using Equation~\er{18.38} for $T_{\text{B}}$, we have
+\begin{equation}
+F = -1.33\,kT\left(\frac{2\pi mkT}{h^2}\right)^{3/2}V, \eqn{18.48}
+\end{equation}
+from which
+\begin{equation}
+P = 1.33\,kT\left(\frac{2\pi mkT}{h^2}\right)^{3/2} \qquad (T < T_{\text{B}}). \eqn{18.49}
+\end{equation}
+The pressure of a boson gas at low temperatures is proportional to $T^{5/2}$ and is independent of the volume. This is because the bosons in the ground state $\varepsilon = 0$ have no momentum and therefore make no contribution to the pressure. It is easy to show that $P = (2/3)U/V$, the same relation obtained for a classical ideal gas of noninteracting particles.
+
+\sect{Application to Liquid Helium}{APPLICATION TO LIQUID HELIUM}
+
+The phase diagram of ordinary helium ($^4$He) is shown in Figure~\fr{18.7}. The substance has a critical point at a temperature of 5.25~K and exhibits unique behavior in the vicinity of 2~K. Above the critical temperature $^4$He can't exist as a liquid. When helium gas is compressed isothermally at a temperature below the critical temperature but above 2.18~K, it condenses to a liquid phase
+% Source PDF 362
+\origpage{348}%
+called helium~I. When the vapor is compressed at temperatures below 2.18~K, a liquid phase called helium~II results. Helium~II is a superfluid. He~I and He~II can coexist in equilibrium over a range of pressures and temperatures defined by the so-called lambda line. He~II remains a liquid down to absolute zero.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig18-07}
+\figcaption{18.7}{Phase diagram of $^4$He. The two liquid phases are labeled I and II.}
+\end{figure}
+
+Solid helium can't exist at pressures below 25~atm, and it can't exist in equilibrium with its vapor at any pressure or temperature. Helium has two triple points. At one of them liquid He~I and liquid He~II are in equilibrium with solid helium. At the other, called the $\lambda$-point, the two forms of liquid helium are in equilibrium with the vapor.
+
+The transition between ordinary liquid helium He~I and superfluid He~II can take place at any point along the $\lambda$-line. A graph of the heat capacity versus temperature for the two phases has the general shape of the Greek letter $\lambda$ (Figure~\fr{18.8}). As the figure shows, the heat capacity does not change continuously. Its variation with temperature is vastly different in the two phases.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig18-08}
+\figcaption{18.8}{The heat capacity anomaly of $^4$He.}
+\end{figure}
+
+The properties of liquid He~II are unique. Its viscosity is virtually zero; hence it is called a superfluid. In the two-fluid theory of He~II it is assumed that, at temperatures below the $\lambda$-point, liquid He~II is a mixture of a normal fluid having viscosity and a superfluid that has no viscosity. The proportion of the superfluid is zero at the $\lambda$-point and increases to unity as the temperature approaches zero.
+
+Since the forces of interaction between atoms are weak in liquid helium, we might assume that liquid He~II is an ideal boson gas, to a first approximation.\fn{It might seem strange to apply a theory for an ideal gas to a liquid. However, in some ways, liquid helium behaves more like a gas than a liquid.} If we identify the $\lambda$-point with the Bose temperature, the two-fluid model suggests that the superfluid component consists of the $N_0$ atoms in the ground
+% Source PDF 363
+\origpage{349}%
+state while the normal component is identified with the $N_{\text{ex}}$ atoms in the excited states. As the temperature falls below $T_{\text{B}}$, an increasing number of atoms populate the ground state, and the superfluid component becomes predominant.
+
+Are $T_{\text{B}}$ and the $\lambda$-point the same? The volume of a kilomole of liquid $^4$He is $27 \times 10^{-3}\unit{m^3}$ so that the concentration is
+\[
+\frac{N}{V} = \frac{6.02 \times 10^{26}}{27 \times 10^{-3}} = 2.2 \times 10^{28}\unit{m^{-3}}.
+\]
+Using the value of $6.65 \times 10^{-27}$~kg for the mass of the $^4$He atom, we can compute $T_{\text{B}}$ from Equation~\er{18.38}. The result is
+\[
+T_{\text{B}} = 3.1\unit{K},
+\]
+as compared with 2.18~K for the $\lambda$-point. We conclude that the superfluid properties of liquid He~II could be attributed, in part at least, to a Bose-Einstein-like condensation at the $\lambda$-point. The ideal boson gas model, however, is only an approximation to actual liquid helium that neglects interatomic interactions. The complete picture is considerably more complicated.
+
+\problems
+
+\begin{problem}{18-1}
+\begin{parts}
+\item Calculate the total electromagnetic energy inside an oven of volume $1\unit{m^3}$ heated to a temperature of 400\degF.
+\item Show that the thermal energy of the air in the oven is a factor of approximately $10^{10}$ larger than the electromagnetic energy.
+\end{parts}
+\end{problem}
+
+\begin{problem}{18-2}
+\begin{parts}
+\item Calculate $\lambda_{\text{max}}$ for the Earth, assuming the Earth to be a blackbody.
+\item Calculate the temperature at which the human eye is most sensitive to a wavelength of 500~nm.
+\end{parts}
+\end{problem}
+
+\begin{problem}{18-3}
+Assume that the radiation from the Sun can be regarded as blackbody radiation. The radiant energy per wavelength interval has a maximum at 480~nm.
+\begin{parts}
+\item Estimate the temperature of the Sun.
+\item Calculate the total radiant power emitted by the Sun. (The radius of the Sun is approximately $7 \times 10^8$~m.)
+\end{parts}
+\end{problem}
+
+\begin{problem}{18-4}
+\begin{parts}
+\item Find the frequency at which the radiant energy per unit frequency interval of a blackbody is a maximum. How does this compare with the frequency at which the radiant energy per unit wavelength interval is a maximum?
+\item Find the frequency at which the cosmic background radiation is a maximum and compare your result with that shown in Figure~\fr{18.3}. Assume that $T = 2.7$~K.
+\end{parts}
+\end{problem}
+
+% Source PDF 364
+\origpage{350}%
+\begin{problem}{18-5}
+\begin{parts}
+\item Calculate the number of photons in equilibrium in a cavity of volume $1\unit{m^3}$ held at a temperature $T = 273$~K.
+\item Compare this number with the number of molecules the same volume of an ideal gas contains at STP.
+\end{parts}
+\end{problem}
+
+\begin{problem}{18-6}
+Assume that the universe is a spherical cavity with radius $10^{26}$~m and temperature 2.7~K. How many thermally excited photons are there in the universe?
+\end{problem}
+
+\begin{problem}{18-7}
+For photons, where there is no restriction on the total number of particles, the partition function is independent of $N$, as are the physical properties of a photon gas. The partition function $z$ for a \emph{single oscillator} is given by (see Section~\sr{15.2})
+\[
+\ln z = -\ln(1 - e^{-h\nu/kT}),
+\]
+ignoring the zero-point energy. The number of single particle (photon) states in a volume $V$ in the frequency range $\nu$ to $\nu + d\nu$ is
+\[
+g(\nu)d\nu = \frac{8\pi V}{c^3}\,\nu^2d\nu.
+\]
+Therefore, the partition function $Z$ of the photon \emph{gas} is the sum over states given by
+\[
+\ln Z = -\frac{8\pi V}{c^3}\int_0^\infty \nu^2\ln(1 - e^{-h\nu/kT})d\nu.
+\]
+\begin{parts}
+\item Show that integration by parts leads to the equation
+\[
+\ln Z = \frac{8\pi V}{3}\left(\frac{kT}{hc}\right)^3\int_0^\infty \frac{x^3dx}{e^x - 1},
+\]
+where $x \equiv h\nu/kT$.
+\item Referring to Appendix~\chr{D}, show that
+\[
+\ln Z = \frac{8\pi^5}{45}\left(\frac{kT}{hc}\right)^3V.
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{18-8}
+% \parteq{(a)}{formula}: a displayed formula with the letter of the part at the left
+\newcommand{\parteq}[2]{\[\makebox[\linewidth][s]{\textbf{#1}\hfill$\displaystyle #2$\hfill\phantom{\textbf{#1}}}\]}%
+Use the result of Problem~\reflink{prob:18-7}{18.7} to show that:
+\parteq{(a)}{U = kT^2\pdc{\ln Z}{T}{V,N} = \frac{8\pi^5k}{15}\left(\frac{k}{hc}\right)^3T^4V,}
+consistent with Equation~\er{18.8};
+\parteq{(b)}{\mu = -kT\pdc{\ln Z}{N}{V,T} = 0,}
+confirming the statement in Section~\sr{18.1};
+\parteq{(c)}{S = \frac{U}{T} + k\ln Z = \left(\frac{32\pi^5k}{45}\right)\left(\frac{k}{hc}\right)^3T^3V,}
+% Source PDF 365
+\origpage{351}%
+the same result as Equation~\er{18.18}; and
+\parteq{(d)}{P = kT\pdc{\ln Z}{V}{T,N} = \frac{1}{3}\left(\frac{U}{V}\right),}
+which differs from the result $P = (2/3)\,(U/V)$ obtained in Chapter~\chr{11} for an ideal gas of molecules.
+\end{problem}
+
+\begin{problem}{18-9}
+In classical thermodynamics, it is found that
+\[
+\pdc{U}{V}{T} = T\pdc{P}{T}{V} - P.
+\]
+For blackbody radiation, the energy density $\underline{\underline{u}} \equiv U/V$ depends on $T$ only, as does the pressure $P = (1/3)\,\underline{\underline{u}}$. Use the above classical result to obtain a differential equation for $\underline{\underline{u}}$ whose solution is the Stefan-Boltzmann law.
+\end{problem}
+
+\begin{problem}{18-10}
+Figure~\fr{18.5} is a plot of $\mu/kT_{\text{B}}$ versus $T/T_{\text{B}}$. In the region $0 < T/T_{\text{B}} < 1$, $\mu/kT_{\text{B}}$ is essentially zero. For $T/T_{\text{B}} > 1$, Equation~\er{18.34} applies, with $N_{\text{ex}}$ set equal to $N$ (all $N$ of the bosons are in excited states). Using the definitions $x \equiv \varepsilon/kT_{\text{B}}$, $\xi \equiv \mu/kT_{\text{B}}$, $\eta \equiv T/T_{\text{B}}$, show that Equation~\er{18.34} reduces to
+\[
+2.315 = \int_0^\infty \frac{x^{1/2}dx}{e^{(x-\xi)/\eta} - 1},
+\]
+which can be evaluated numerically to give $\xi$ as a function of $\eta$ (Figure~\fr{18.5}).
+\end{problem}
+
+\begin{problem}{18-11}
+The chemical potential of a boson gas at a temperature $T = 2T_{\text{B}}$ is approximately $-0.8\,kT_{\text{B}}$. Determine the mean number of bosons $f(\varepsilon)$ in single particle states having energies of (a)~0, (b)~$0.5\,kT_{\text{B}}$, (c)~$2.0\,kT_{\text{B}}$, (d)~$2.0\,kT_{\text{B}}$, (e)~$3.0\,kT_{\text{B}}$.\ednote{The same energy is printed in (c) and (d); in (c), $1.0\,kT_{\text{B}}$ is meant, as the answer 0.685 at the end of the book shows.}
+\end{problem}
+
+\begin{problem}{18-12}
+\begin{parts}
+\item Find the chemical potential of a kilomole of $^4$He gas at STP. Express your answer in joules and in electron-volts.
+\item Use Equation~\er{18.24} to show that the mean occupancy of a single particle state having energy $(3/2)\,kT$ is $8.8 \times 10^{-7}$ at STP.
+\end{parts}
+\end{problem}
+
+\begin{problem}{18-13}
+\begin{parts}
+\item An ideal boson gas consists of $^4$He atoms whose Bose temperature is 0.087~K. Find the boson concentration, the number of bosons per cubic meter.
+\item What percentage of the bosons are in the ground state at a temperature of $10^{-2}$~K?
+\end{parts}
+\end{problem}
+
+\begin{problem}{18-14}
+In a Bose-Einstein condensation experiment, $10^7$ rubidium-87 atoms were cooled down to a temperature of 200~nK. The atoms were confined to a volume of approximately $10^{-15}\unit{m^3}$.
+\begin{parts}
+\item Calculate the Bose temperature $T_{\text{B}}$.
+\item Determine how many atoms were in the ground state at 200~nK.
+\item Calculate the ratio $kT/\varepsilon_0$, where $T = 200$~nK and where the ground state energy $\varepsilon_0$ is given by
+\[
+\varepsilon_0 = \frac{3h^2}{8mV^{2/3}}.
+\]
+\end{parts}
+\end{problem}
+
+% Source PDF 366
+\origpage{352}%
+\begin{problem}{18-15}
+Hydrogen freezes at 14~K and boils at 20~K at atmospheric pressure. The density of liquid hydrogen is $70\unit{kg\,m^{-3}}$. Hydrogen molecules are bosons. No evidence has been found for Bose-Einstein condensation in hydrogen. How do you account for this?
+\end{problem}
+
+\begin{problem}{18-16}
+Show that for temperatures below the Bose temperature of a boson gas, (a)~$C_V = (5/2)\,U/T$, (b)~$S = (5/3)\,U/T$, (c)~$F = -(2/3)\,U$, (d)~$P = (2/3)\,U/V$.
+\end{problem}
+
+\begin{problem}{18-17}
+A system of $N$ bosons of mass $m$ and zero spin is in a container of volume $V$ at a temperature $T > 0$. The number of particles is
+\[
+N = 2\pi V\left(\frac{2m}{h^2}\right)^{3/2}\int_0^\infty \frac{\varepsilon^{1/2}d\varepsilon}{e^{(\varepsilon-\mu)/kT} - 1},
+\]
+(Equation~\er{18.32}). In the dilute gas approximation, $\exp(-\mu/kT) \gg 1$, and the Bose-Einstein distribution becomes the Maxwell-Boltzmann distribution. Evaluate the integral in this approximation, referring to Appendix~\chr{D}, and show that
+\[
+\exp(-\mu/kT) = \left(\frac{d}{\lambda}\right)^3,
+\]
+where $\lambda = h/(2\pi mkT)^{1/2}$ is the de Broglie wavelength of the particles' thermal motion and $d = (V/N)^{1/3}$. It follows that in the classical limit the average distance $d$ between the particles is very large compared to $\lambda$.
+\end{problem}

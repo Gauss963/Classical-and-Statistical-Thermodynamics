@@ -1,0 +1,20 @@
+% scan page 394
+\begin{tikzpicture}[scan]
+  \fill[Fluid] (531,522.5) .. controls (531,438) and (552.5,197.5) .. (681.5,197.5) .. controls (810.5,197.5) and (832,438) .. (832,522.5) -- cycle;
+  \draw[line width=.6pt] (530.5,522.5) -- (530.5,142) (832.5,522.5) -- (832.5,142);
+  \draw[dashes] (530.5,197.5) -- (681.5,197.5);
+  \draw[curve] (531,522.5) .. controls (531,438) and (552.5,197.5) .. (681.5,197.5) .. controls (810.5,197.5) and (832,438) .. (832,522.5) -- cycle;
+  \draw (681.5,522.5) -- (681.5,505);
+  \node[lab,anchor=base east] at (519,208) {$H_{\text{max}}/K$};
+  \node[lab,anchor=base east] at (519,342.5) {$H/K$};
+  \node[lab,anchor=base] at (531,555) {0};
+  \node[lab,anchor=base] at (681.5,555) {0.5};
+  \node[lab,anchor=base] at (832,555) {1};
+  \node[lab,anchor=base] at (757,580) {$p_1$};
+  % the scale of p_2
+  \draw[line width=.6pt] (531,622) -- (531,639) -- (832,639) -- (832,622) (681.5,639) -- (681.5,622);
+  \node[lab,anchor=base] at (531,670.5) {1};
+  \node[lab,anchor=base] at (681.5,670.5) {0.5};
+  \node[lab,anchor=base] at (832,670.5) {0};
+  \node[lab,anchor=base] at (757,695) {$p_2$};
+\end{tikzpicture}

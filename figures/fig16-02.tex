@@ -1,0 +1,33 @@
+% scan page 309
+\begin{tikzpicture}[scan]
+  % axes: 25 K = 115.05 px, 0.5 x 10^4 in c_v = 79.92 px
+  \draw (660.0,1297.6) -- (660.0,1697.2) -- (890.1,1697.2);
+  \foreach \k/\t in {1/0.5,2/1.0,3/1.5,4/2.0,5/2.5} {
+    \draw (660.0,1697.2-79.92*\k) -- +(16,0);
+    \node[lab,anchor=east] at (650,1697.2-79.92*\k) {\t};
+  }
+  \foreach \k/\t in {1/25,2/50} {
+    \draw (660.0+115.05*\k,1697.2) -- +(0,-16);
+    \node[lab] at (660.0+115.05*\k,1719) {\t};
+  }
+  \node[lab] at (660.0,1719) {0};
+  \node[lab,anchor=west] at (908,1698) {$T$(K)};
+  \node[lab,anchor=west] at (436,1484) {$c_v \times 10^4$};
+  \node[lab,anchor=west] at (436,1510) {J\,kilomole$^{-1}$\,K$^{-1}$};
+  % Einstein's theory
+  \begin{scope}[line width=1.4pt,line cap=butt]
+    \draw[dash pattern=on 6.4pt off 3.6pt] plot[smooth] coordinates {(660.0,1697.2)
+      (670.4,1694.1) (679.3,1688.0) (685.2,1681.9) (694.0,1670.7) (703.0,1648.6)
+      (709.1,1625.5) (714.1,1602.4) (717.6,1579.4) (720.8,1554.3) (723.8,1517.3)};
+    \draw[dash pattern=on 6.4pt off 3.6pt,dash phase=2pt] plot[smooth] coordinates {(748.5,1434.6)
+      (752.6,1416.8) (759.6,1394.4) (770.5,1373.6) (783.2,1356.4)};
+  \end{scope}
+  % measured heat capacity
+  \draw[curve,line width=1.5pt] (660.0,1697.2) -- (670.1,1680.0) plot[smooth,tension=.35] coordinates {(670.1,1680.0) (670.0,1673.1) (676.6,1666.5) (685.8,1651.1) (692.5,1645.8) (698.1,1630.9)
+    (699.9,1615.6) (705.5,1586.1) (723.8,1517.3) (748.5,1434.6) (783.9,1370.4)} -- (793.2,1357.7);
+  \foreach \x/\y in {670.1/1680.0,670.0/1673.1,676.6/1666.5,685.8/1651.1,692.5/1645.8,698.1/1630.9,699.9/1615.6,705.5/1586.1,%
+    723.8/1517.3,748.5/1434.6,783.9/1370.4}
+    \filldraw[fill=white,line width=.6pt] (\x,\y) circle (4.2);
+  \draw[pointer] (739,1651) -- (710.2,1631.5);
+  \node[lab,anchor=west] at (745,1655) {Einstein};
+\end{tikzpicture}%

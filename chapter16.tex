@@ -1,0 +1,355 @@
+% Source PDF 305
+\chapter{The Heat Capacity of a Solid}\label{ch:16}
+\origpage{291}%
+\begin{opening}
+\opensec{16.1}{Introduction}
+\opensec{16.2}{Einstein's Theory of the Heat Capacity of a Solid}
+\opensec{16.3}{Debye's Theory of the Heat Capacity of a Solid}
+\end{opening}
+% Source PDF 306
+\origpage{292}%
+% Source PDF 307
+\origpage{293}%
+\sect{Introduction}{INTRODUCTION}
+
+The investigation of the heat capacity of solids is important in the study of condensed matter. Like the subject of Chapter~\chr{15}, this topic is an example of the shortcomings of classical kinetic theory and the need for statistical mechanics and quantum theory to provide answers that agree with experimental results.
+
+In 1819, Dulong and Petit observed that the specific heat capacity at constant volume of all elementary solids is approximately $2.49 \times 10^4\unit{J\,kilomole^{-1}\,K^{-1}}$ at temperatures near room temperature. This result can be explained by the principle of equipartition of energy by treating every atom of the solid as a linear oscillator with six degrees of freedom and then associating an energy of $(1/2)kT$ with each degree of freedom. Then $c_v = 6(R/2) = 3R$, in agreement with the observation of Dulong and Petit.
+
+However, additional measurements showed that the specific heat of solids varies with temperature, decreasing to zero as the temperature approaches zero. This behavior cannot be explained by the ``freezing'' of degrees of freedom when the temperature is decreased since the specific heat varies gradually with temperature and does not exhibit abrupt jumps by any multiple of $R/2$ (in contrast to the specific heat of a diatomic gas). Even at room temperature the specific heat capacities of certain substances such as beryllium, boron, carbon, and silicon were found to be much smaller than $3R$. Quantum statistics is needed to explain these discoveries.
+
+\sect{Einstein's Theory of the Heat Capacity of a Solid}{EINSTEIN'S THEORY OF THE HEAT CAPACITY OF A SOLID}
+
+It was Einstein who developed the first reasonably satisfactory theory of the specific heat capacity of a solid. He assumed that the crystal lattice structure of a solid comprising $N$ atoms can be treated as an assembly of $3N$ distinguishable one-dimensional oscillators (three oscillators for each atom since the atoms of a solid are free to move in three dimensions). From Equation~\er{15.8}, the internal energy of a solid made up of $N$ atoms is
+% Source PDF 308
+\origpage{294}%
+\begin{equation}
+U = 3Nk\theta_{\text{E}}\left(\frac{1}{2} + \frac{1}{e^{\theta_{\text{E}}/T} - 1}\right), \eqn{16.1}
+\end{equation}
+where $\theta_{\text{E}}$ is the Einstein temperature given by $\theta_{\text{E}} \equiv h\nu/k$. The heat capacity at constant volume is
+\begin{equation}
+C_V = \pdc{U}{T}{V} = 3Nk\left(\frac{\theta_{\text{E}}}{T}\right)^{\!2}\frac{e^{\theta_{\text{E}}/T}}{(e^{\theta_{\text{E}}/T} - 1)^2}. \eqn{16.2}
+\end{equation}
+
+For temperatures very large compared with the Einstein temperature,
+\begin{equation}
+C_V \approx 3Nk = 3nR. \eqn{16.3}
+\end{equation}
+Thus the high temperature limit of Einstein's equation gives the value of Dulong and Petit. The failure of their law becomes evident when we examine the low temperature limit. For $\theta_{\text{E}}/T \gg 1$,
+\begin{equation}
+C_V \approx 3Nk\left(\frac{\theta_{\text{E}}}{T}\right)^{\!2}e^{-\theta_{\text{E}}/T}. \eqn{16.4}
+\end{equation}
+As $T$ approaches zero, $C_V$ also goes to zero, since the exponential decay overpowers the growth of $(\theta_{\text{E}}/T)^2$.
+
+Einstein's theory also explains the low heat capacities of some elements at moderately high temperatures. If an element has a large Einstein temperature, the ratio $\theta_{\text{E}}/T$ will be large even for temperatures well above absolute zero, and $C_V$ will be small. For such an element $\theta_{\text{E}} \equiv h\nu/k$ must be very large and, accordingly, $\nu$ must be large. For an oscillator with force constant $\kappa$ and reduced mass $\mu$, the oscillator frequency is
+\begin{equation}
+\nu = \frac{1}{2\pi}\sqrt{\frac{\kappa}{\mu}}. \eqn{16.5}
+\end{equation}
+A large frequency value suggests a small reduced mass or a large force constant, corresponding to lighter elements and elements that produce very hard crystals. The theory correctly predicts the failure of the law of Dulong and Petit for those elements. As an example, the heat capacity of diamond approaches $3Nk$ only at extremely high temperatures ($\theta_{\text{E}} = 1450$~K for diamond).
+
+The essential behavior of the specific heat capacity of solids is incorporated in the ratio $\theta_{\text{E}}/T$. When this ratio is large, the partition function reduces to the zero-point term, implying that all the atoms are in the ground state and the vibrational degrees of freedom are not excited (Equation~\er{15.6}). The specific heat remains close to zero since small temperature increases are not sufficient to excite a significant number of atoms to the first vibrational state. When $\theta_{\text{E}}/T$ is small, the difference between energies corresponding to various
+% Source PDF 309
+\origpage{295}%
+vibrational states is small compared with thermal energies. Thus the vibrational states can be approximated by an energy continuum and treated by classical theory. For values of $\theta_{\text{E}}/T$ between the two extremes, there is a transition region of partial excitations.
+
+A consequence of the fact that $C_V/N$ depends only on the ratio $\theta_{\text{E}}/T$ is that a single measurement of the heat capacity at one temperature determines its value at all other temperatures. In addition, different elements at different temperatures will possess the same specific heat capacity if the ratio $\theta_{\text{E}}/T$ is the same in each case. The elements are said to be in ``corresponding states.'' The graph in Figure~\fr{16.1} clearly shows this behavior.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig16-01}
+\figcaption{16.1}{The specific heat capacity of various solids as a function of $T/\theta_{\text{E}}$. Note that $c_v = (N_A/N)C_{\text{V}}$. (Adapted from \emph{Elements of Statistical Thermodynamics,} 2\textsuperscript{nd} edition, by L.K. Nash, Addison-Wesley, 1972.)}
+\end{figure}
+
+Careful measurements of heat capacities show that Einstein's model gives results that fall slightly below experimental values in the transition range of $\theta_{\text{E}}/T$ between the two limiting values. The discrepancy can be seen in Figure~\fr{16.2} in which the heat capacity of lead is shown for temperatures in the range 0--50~K.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig16-02}
+\figcaption{16.2}{The specific heat capacity of lead showing the disagreement with Einstein's theory at low temperatures. (Adapted from \emph{Elements of Statistical Thermodynamics,} 2\textsuperscript{nd} edition, by L.K. Nash, Addison-Wesley, 1972.)}
+\end{figure}
+
+% Source PDF 310
+\origpage{296}%
+\sect{Debye's Theory of the Heat Capacity of a Solid}{DEBYE'S THEORY OF THE HEAT CAPACITY OF A SOLID}
+
+The disagreement between Einstein's result and the experimental data is due to the fact that Einstein's assumptions about the atoms in a crystal do not strictly apply to real crystals. The main problem lies in the assumption that a single frequency of vibration characterizes all $3N$ oscillators. Debye improved on Einstein's theory by considering the vibrations of a body as a whole, regarding it as a continuous elastic solid. He associated the internal energy of the solid with stationary elastic sound waves. Each independent mode of vibration is treated as a degree of freedom.
+
+In Debye's theory a solid is viewed as a \emph{phonon gas.} Vibrational waves are matter waves, each with its own de Broglie wavelength and associated particle. The particle is called a phonon, with characteristics similar to those of a photon. We are interested in determining the number of possible wavelengths or frequencies within a given range.
+
+For quantum waves in a one-dimensional box, we saw in Chapter~\chr{12} that the wave function is $\psi = A\sin kx$, where
+\begin{equation}
+k = \frac{2\pi}{\lambda} = \frac{n\pi}{L}, \quad n = 1, 2, 3, \dots\;. \eqn{16.6}
+\end{equation}
+Here $\lambda$ is the de Broglie wavelength and $L$ is the dimension of the box. Using the fundamental equation of wave motion,
+\[
+c = \lambda\nu,
+\]
+where $c$ is the wave velocity and $\nu$ the frequency, we obtain
+\[
+n = \frac{2L}{c}\nu.
+\]
+If we consider an elastic solid as a cube of volume $V = L^3$, we get
+\begin{equation}
+n = \frac{2V^{1/3}}{c}\,\nu, \eqn{16.7}
+\end{equation}
+where, in this case $n^2 = {n_x}^2 + {n_y}^2 + {n_x}^2$.\ednote{The last term should be ${n_z}^2$.} The quantum numbers $n_x$, $n_y$, and $n_z$ are positive integers. Thus the possible values that they can assume occupy the first octant of a sphere of radius
+\[
+n = ({n_x}^2 + {n_y}^2 + {n_z}^2)^{1/2}
+\]
+(Figure~\fr{16.3}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig16-03}
+\figcaption{16.3}{A shell of thickness $dn$ of an octant of a sphere of radius $n$.}
+\end{figure}
+
+% Source PDF 311
+\origpage{297}%
+Let $g(\nu)d\nu$ be the number of possible frequencies in the range $\nu$ to $\nu + d\nu$. Since $n$ is proportional to $\nu$, $g(\nu)d\nu$ is the number of positive sets of integers in the interval $n$ to $n + dn$---that is, within a shell of thickness $dn$ of an octant of a sphere with radius $n$:
+\[
+g(\nu)d\nu = \frac{1}{8}4\pi n^2dn = \frac{\pi}{2}n^2dn.
+\]
+Substituting Equation~\er{16.7} for $n$, we obtain
+\begin{equation}
+g(\nu)d\nu = \frac{4\pi V}{c^3}\nu^2d\nu. \eqn{16.8}
+\end{equation}
+
+In a vibrating solid, there are three types of waves: one longitudinal with velocity $c_l$ and two transverse with velocity $c_t$. All are propagated in the same direction. When all three waves are taken into account, Equation~\er{16.8} becomes
+\begin{equation}
+g(\nu)d\nu = 4\pi V\left[\frac{1}{c_l^3} + \frac{2}{c_t^3}\right]\nu^2d\nu. \eqn{16.9}
+\end{equation}
+
+Since each oscillator of the assembly vibrates with its own frequency, and we are considering an assembly of $3N$ linear oscillators, there must be an upper limit to the frequency spectrum. The maximum frequency $\nu_{\text{m}}$ is determined from the fact that there are only $3N$ phonons:
+\begin{equation}
+3N = \int_0^{\nu_{\text{m}}} g(\nu)d\nu = \frac{4\pi V}{3}\left[\frac{1}{c_l^3} + \frac{2}{c_t^3}\right]{\nu_{\text{m}}}^3. \eqn{16.10}
+\end{equation}
+% Source PDF 312
+\origpage{298}%
+Combining this result with Equation~\er{16.9}, we get
+\begin{equation}
+g(\nu)d\nu = \frac{9N\nu^2d\nu}{{\nu_{\text{m}}}^3}. \eqn{16.11}
+\end{equation}
+Equation~\er{16.10} provides us with some insight into the cutoff frequency and wavelength. Since $\nu_{\text{m}} \propto (N/V)^{1/3}$ and $\lambda_{\text{min}} \propto 1/\nu_{\text{m}}$, it follows that
+\[
+\lambda_{\text{min}} \propto \left(\frac{V}{N}\right)^{\!1/3}.
+\]
+The minimum possible wavelength is determined by the average interatomic spacing. Thus the structure of the crystal sets a lower limit to the wavelength; shorter wavelengths do not lead to new modes of atomic vibration.
+
+The principal difference between Einstein's description and Debye's model is in the assumption about the frequency spectrum of the lattice vibrations. This is shown graphically in Figure~\fr{16.4}. More rigorous calculations have led to more complex spectra.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig16-04}
+\figcaption{16.4}{Frequency spectra of crystal vibrations: (a) Einstein model; (b) Debye model.}
+\end{figure}
+
+Now, there is no restriction on the number of phonons per energy level $jh\nu$, where $j$ is an integer. Thus phonons are bosons.\fn{Some physicists like to call them ``phony bosons.''} This means that the occupation numbers must be given by the Bose-Einstein distribution. For the continuum, Equation~\er{13.41} applies:
+\[
+\frac{N(\varepsilon)}{g(\varepsilon)} = \frac{1}{e^{(\varepsilon - \mu)/kT} - 1}.
+\]
+% Source PDF 313
+\origpage{299}%
+In this expression the chemical potential $\mu$ must be set equal to zero. This is because the total number $N$ of phonons is not an independent variable but rather is determined by the volume and temperature of the particular crystal being considered. Specifically, $N$ is the number of phonons that causes the Helmholtz function to be a minimum at equilibrium. Since $\mu = \spdc{F}{N}{T,V}$, it follows that $\mu = 0$. With $\varepsilon = h\nu$, we have
+\begin{equation}
+N(\nu)d\nu = \frac{g(\nu)d\nu}{e^{h\nu/kT} - 1}, \eqn{16.12}
+\end{equation}
+where $N(\nu)d\nu$ is the number of phonons with frequencies in the range $\nu$ to $\nu + d\nu$. When we substitute Equation~\er{16.11} in this result, we obtain
+\begin{equation}
+N(\nu)d\nu =
+\left\{\begin{array}{@{}c@{}l@{\quad}l@{}}
+\dfrac{9N}{\nu_{\text{m}}^3}\cdot\dfrac{\nu^2d\nu}{e^{h\nu/kT} - 1} & , & \nu \leq \nu_{\text{m}}\\[2.4ex]
+0 & , & \nu > \nu_{\text{m}}
+\end{array}\right.. \eqn{16.13}
+\end{equation}
+The total energy of the phonons in the frequency range $\nu$ to $\nu + d\nu$ is $h\nu\,N(\nu)d\nu$. Hence the internal energy of the assembly is
+\begin{align}
+U &= \int_0^{\nu_{\text{m}}} h\nu N(\nu)d\nu \notag\\
+&= \frac{9Nh}{{\nu_{\text{m}}}^3}\int_0^{\nu_{\text{m}}}\frac{\nu^3d\nu}{e^{h\nu/kT} - 1}. \eqn{16.14}
+\end{align}
+(We leave out the constant zero-point energy since this term has no effect on the heat capacity. Its value is calculated in Problem~\probr{16-2}.)
+
+The \emph{Debye temperature} $\theta_{\text{D}}$ is defined as
+\begin{equation}
+\theta_{\text{D}} \equiv \frac{h\nu_{\text{m}}}{k}. \eqn{16.15}
+\end{equation}
+That is, the Debye temperature is proportional to the cutoff frequency $\nu_m$. Some values are given in Table~\tr{16.1}
+
+\begin{table}[htbp]\centering
+\begin{minipage}{.34\linewidth}
+\tabcaption{16.1}{Debye temperatures of some materials.}
+\small
+\begin{tabular*}{\linewidth}{@{\hspace{1em}\extracolsep{\fill}}lr@{\hspace{1em}}}
+\toprule
+Substance & $\theta_{\text{D}}$ (K)\\
+\midrule
+Lead & 88\\
+Mercury & 97\\
+Sodium & 172\\
+Silver & 215\\
+Copper & 315\\
+Iron & 453\\
+Diamond & 1860\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{table}
+
+To obtain the heat capacity, we need to differentiate Equation~\er{16.14} with respect to the temperature. Now
+\[
+\frac{d}{dT}\left(\frac{1}{e^{h\nu/kT} - 1}\right) = \frac{h\nu}{kT^2}\cdot\frac{e^{h\nu/kT}}{(e^{h\nu/kT} - 1)^2}.
+\]
+% Source PDF 314
+\origpage{300}%
+Thus
+\begin{equation}
+C_V = \od{U}{T} = \frac{9Nh^2}{{\nu_{\text{m}}}^3}\cdot\frac{1}{kT^2}\int_0^{\nu_{\text{m}}}\frac{\nu^4e^{h\nu/kT}}{(e^{h\nu/kT} - 1)^2}d\nu. \eqn{16.16}
+\end{equation}
+We let $x = h\nu/kT$ and $x_{\text{m}} = h\nu_{\text{m}}/kT = \theta_{\text{D}}/T$. With the change of variable we have
+\begin{equation}
+C_V = 9Nk\left(\frac{T}{\theta_{\text{D}}}\right)^{\!3}\int_0^{\theta_{\text{D}}/T}\frac{x^4e^x}{(e^x - 1)^2}dx. \eqn{16.17}
+\end{equation}
+For high temperatures, $\theta_{\text{D}}/\mathrm{T} \ll 1$ and $x \ll 1$. So $e^x - 1 \approx x$ in the denominator and $e^x \approx 1$ in the numerator, so the integral becomes
+\[
+\int_0^{\theta_{\text{D}}/T}x^2dx = \frac{1}{3}\left(\frac{\theta_{\text{D}}}{T}\right)^{\!3}.
+\]
+Hence
+\[
+C_V = 9Nk\left(\frac{T}{\theta_{\text{D}}}\right)^{\!3}\cdot\frac{1}{3}\left(\frac{\theta_{\text{D}}}{T}\right)^{\!3} = 3Nk.
+\]
+This is the law of Dulong and Petit. For low temperatures, $\theta_{\text{D}}/T$ is large and we can let the upper limit of the integral be infinity. Then
+\begin{equation}
+\int_0^\infty\frac{x^4e^x}{(e^x - 1)^2}dx = \frac{4\pi^4}{15}, \eqn{16.18}
+\end{equation}
+% Source PDF 315
+\origpage{301}%
+and
+\begin{equation}
+C_V = \frac{12\pi^4}{5}Nk\left(\frac{T}{\theta_{\text{D}}}\right)^{\!3}. \eqn{16.19}
+\end{equation}
+This equation is known as Debye's $T^3$ law. It is valid when the temperature is lower than about $0.1\theta_{\text{D}}$, which means for most substances about 10--20~K. The relation gives a better fit to experimental data at very low temperatures than the Einstein model, and is valid for all monatomic solids. When the temperature is above the Debye temperature, the heat capacity is very nearly equal to the classical value $3Nk$. For temperatures below the Debye temperature, quantum effects become important and $C_V$ decreases to zero. Note that diamond, with a Debye temperature of 1860~K, is a ``quantum solid'' at room temperature.
+
+Recent work has centered on the behavior of solids at low temperatures. Experiments suggest that amorphous materials do not follow the Debye $T^3$ law even at temperatures below $0.01\theta_{\text{D}}$. There is more yet to be learned.
+
+\problems
+
+\begin{problem}{16-1}
+The partition function of an Einstein solid is
+\[
+Z = \frac{e^{-\theta_{\text{E}}/2T}}{1 - e^{-\theta_{\text{E}}/T}},
+\]
+where $\theta_{\text{E}}$ is the Einstein temperature. Treat the crystalline lattice as an assembly of $3N$ distinguishable oscillators.
+\begin{parts}
+\item Calculate the Helmholtz function $F$.
+\item Calculate the entropy $S$.
+\item Show that the entropy approaches zero as the temperature goes to absolute zero. Show that at high temperatures, $S \approx 3Nk[1 + \ln(T/\theta_{\text{E}})]$. Sketch $S/3Nk$ as a function of $T/\theta_{\text{E}}$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{16-2}
+Show that the inclusion of the zero-point energy in Equation~\er{16.14} gives a term $(9/8)Nk\theta_{\text{D}}$ that is added to the integral. Since the term is a constant, it does not contribute to the heat capacity.
+\end{problem}
+
+\begin{problem}{16-3}
+\begin{parts}
+\item Referring to Equation~\er{16.14} and Problem~\probr{16-2}, show that the internal energy of the assembly of phonons can be written
+\[
+U = \frac{9}{8}Nk\theta_{\text{D}} + 3NkTD\left(\frac{\theta_{\text{D}}}{T}\right),
+\]
+where $D(\theta_{\text{D}}/T)$ is one of several Debye functions. Its definition is\ednote{In the definition of $D$, $(\theta_{\text{D}}/T^3)$ should read $(\theta_{\text{D}}/T)^3$.}
+% Source PDF 316
+\origpage{302}%
+\[
+D\left(\frac{\theta_{\text{D}}}{T}\right) = \frac{3}{(\theta_{\text{D}}/T^3)}\int_0^{\theta_{\text{D}}/T}\frac{x^3dx}{e^x - 1}.
+\]
+\item For very low temperatures, the upper limit of the integral can be taken to be infinity. Show that
+\[
+I \equiv \int_0^\infty\frac{x^3dx}{e^x - 1} = \frac{\pi^4}{15}
+\]
+by expanding the integrand in powers of $\mathrm{e}^{-x}$ and integrating term by term. The result can be expressed as an infinite series whose sum is well known. Note that $D(\infty) = 0$.
+\item Show that at low temperatures
+\[
+U = 3Nk\theta_{\text{D}}\left[\frac{3}{8} + \frac{\pi^4}{5}\left(\frac{T}{\theta_{\text{D}}}\right)^{\!4}\right].
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{16-4}
+\begin{parts}
+\item The heat capacity can be expressed in terms of the Debye function $D(\theta_{\text{D}}/T)$ by noting that
+\[
+\int_0^{\theta_{\text{D}}/T}\frac{x^4e^x}{(e^x - 1)^2}dx = \int_0^{\theta_{\text{D}}/T}x^4d\left(\frac{-1}{e^x - 1}\right)
+\]
+and integrating by parts. Show that
+\[
+\frac{C_V}{3Nk} = 4D\left(\frac{\theta_{\text{D}}}{T}\right) - \frac{3(\theta_{\text{D}}/T)}{e^{\theta_{\text{D}}/T} - 1}.
+\]
+\item[\textbf{(d)}] Calculate\ednote{Part (d) should be labeled (b).} and plot $C_V/(3Nk)$ for $T/\theta_{\text{D}} = 0.2$, 0.4, 0.6, 0.8, and 1.0. The corresponding values of the Debye function are:\ednote{The value for $T/\theta_{\text{D}} = 0.6$ should be 0.510.}
+\par\vspace{1.4ex}
+\begin{tabular}{@{}l@{\hspace{3.6em}}l@{\hspace{3em}}l@{\hspace{3em}}l@{\hspace{3em}}l@{\hspace{3em}}l@{}}
+\underline{$T/\theta_{\text{D}}$} & 0.2 & 0.4 & 0.6 & 0.8 & 1.0\\[1ex]
+\underline{$D(\theta_{\text{D}}/T)$} & 0.117 & 0.354 & 0.496 & 0.608 & 0.674
+\end{tabular}
+\end{parts}
+\end{problem}
+
+\begin{problem}{16-5}
+The partition function of a Debye solid is
+\[
+\ln Z = -9\left(\frac{T}{\theta_{\text{D}}}\right)^{\!3}\int_\theta^{\theta_{\text{D}}/T}x^2\ln(1 - e^{-x})dx.
+\]
+Show\ednote{The lower limit of the integral should be 0, not $\theta$. With $F = -NkT\ln Z$ the result is $F = 3NkT\ln(1 - e^{-\theta_{\text{D}}/T}) - NkTD(\theta_{\text{D}}/T)$, one third of the printed expression; it agrees with Equation~\er{16.17}.} that the Helmholtz function can be written
+\[
+F = 9NkT\ln(1 - e^{-\theta_{\text{D}}/T}) - 3NkTD(\theta_{\text{D}}/T).
+\]
+\end{problem}
+
+\begin{problem}{16-6}
+The experimental value of $c_v$ for diamond is $2.68 \times 10^3\unit{J\,kilomole^{-1}\,K^{-1}}$ at a temperature of 207~K. For diamond the Einstein temperature is 1450~K and the Debye temperature is 1860~K. Calculate $c_v$ at 207~K using the Einstein and Debye models and compare the results with the experimental value.
+\end{problem}
+
+% Source PDF 317
+\origpage{303}%
+\begin{problem}{16-7}
+\begin{parts}
+\item The Debye temperature $\theta_{\text{D}}$ can be determined from measurements of the speed of sound in the solid. Use Equation~\er{16.10} to show that
+\[
+\theta_{\text{D}} = \frac{hc}{k}\left(\frac{3N}{4\pi V}\right)^{\!1/3},
+\]
+where
+\[
+\frac{1}{c^3} = \frac{1}{3}\left(\frac{1}{c_l^3} + \frac{2}{c_t^3}\right).
+\]
+\item Show that
+\[
+\theta_{\text{D}}(\mathrm{K}) = 2.51 \times 10^{-2}\left(\frac{\rho}{M}\right)^{\!1/3}c,
+\]
+\end{parts}
+where $\rho$ is the density in $\mathrm{kg\,m^{-3}}$, $M$ is the molecular weight, and $c$ is the sound speed in $\mathrm{ms^{-1}}$. For copper, $\rho = 8.95 \times 10^3\unit{m^{-3}}$,\ednote{The unit should be $\mathrm{kg\,m^{-3}}$.} $M = 63.6$, and $c = 2.24 \times 10^3\unit{ms^{-1}}$. Calculate $\theta_{\text{D}}$.
+\end{problem}
+
+\begin{problem}{16-8}
+The equation of state for a monatomic solid is
+\[
+Pv + f(v) = \Gamma u,
+\]
+where $v$ is the specific volume and $u$ is the specific internal energy of the lattice vibrations of the crystal. The so-called Gr\"uneisen constant $\Gamma$ is important in solid state theory.
+\begin{parts}
+\item Show that\ednote{In (a) and (b), $B$ stands for the expansivity, written $\beta$ elsewhere in the book.}
+\[
+\Gamma = \frac{Bv}{c_v\kappa}.
+\]
+\item Show that
+\[
+\gamma = 1 + \Gamma BT,
+\]
+where $\gamma$ is the ratio of specific heats.
+\item The Gr\"uneisen constant is defined as
+\[
+\Gamma = -\frac{d\ln\theta_{\text{D}}}{d\ln v}.
+\]
+Assume that $\theta_{\text{D}}$ in the Debye model is a function of $v$ only and show that this definition leads to the result of (a). Hint: Use Maxwell's relation
+\[
+\pdc{s}{v}{T} = \pdc{P}{T}{v}
+\]
+and assume that the specific entropy $s$ is a function of $T/\theta_{\text{D}}$.
+\end{parts}
+\end{problem}
+% Source PDF 318
+\origpage{304}%

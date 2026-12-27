@@ -1,0 +1,76 @@
+% The two pages of tables at the end of the book; they are not numbered in print.
+% Source PDF 447
+\clearpage\thispagestyle{empty}
+\begin{center}
+{\gill\bfseries\large CONVERSION FACTORS\par}
+\vspace{5ex}
+{\large\renewcommand{\arraystretch}{1.45}%
+\begin{tabular}{@{}l@{\hspace{4.5em}}r@{\;}c@{\;}l@{}}
+{\gill\bfseries QUANTITY} & \multicolumn{3}{c}{\gill\bfseries CONVERSION}\\[1.5ex]
+Length   & 1 m      & $=$ & 100 cm\\
+         &          & $=$ & 3.281 ft\\
+         &          & $=$ & 39.37 in\\[2.5ex]
+Mass     & 1 kg     & $=$ & $10^3$ g\\
+         &          & $=$ & 2.205 lb$_{\text{m}}$\\[2.5ex]
+Volume   & 1 m$^3$  & $=$ & $10^6$ cm$^3$\\
+         &          & $=$ & $10^3$ liter\\
+         &          & $=$ & 35.31 ft$^3$\\[2.5ex]
+Force    & 1 N      & $=$ & $1\unit{kg \cdot m \cdot s^{-2}}$\\
+         &          & $=$ & $10^5$ dyne\\
+         &          & $=$ & 0.2248 lb$_{\text{f}}$\\[2.5ex]
+Pressure & 1 Pa     & $=$ & $1\unit{N \cdot m^{-2}}$\\
+         &          & $=$ & $10\unit{dyne \cdot cm^{-2}}$\\
+         &          & $=$ & $9.872 \times 10^{-6}$ atm\\
+         &          & $=$ & $10^{-5}$ bar\\
+         &          & $=$ & $7.502 \times 10^{-3}$ torr\\
+         &          & $=$ & $14.50 \times 10^{-5}$ psia\\[2.5ex]
+Energy   & 1 J      & $=$ & $1\unit{N \cdot m}$\\
+         &          & $=$ & $10^7$ erg\\
+         &          & $=$ & $2.390 \times 10^{-4}$ kcal\\
+         &          & $=$ & $6.242 \times 10^{18}$ eV\\
+         &          & $=$ & $9.478 \times 10^{-4}$ Btu
+\end{tabular}\par}
+\end{center}
+
+% Source PDF 448
+\clearpage\thispagestyle{empty}
+\begin{center}
+{\gill\bfseries\large STATISTICS AND DISTRIBUTIONS\par}
+\vspace{3ex}
+{\setlength{\tabcolsep}{0pt}%
+\begin{tabular}{l@{\hspace{2.2em}}l@{\hspace{2em}}l@{\hspace{1em}}l}
+Boltzmann &
+$\displaystyle w = N!\prod_{j=1}^{n}\frac{g_j^{N_j}}{N_j!}$ &
+$\displaystyle \frac{N_j}{g_j} = \frac{N}{Z}e^{-\varepsilon_j/kT},$ &
+$\displaystyle Z = \sum_{j=1}^{n} g_je^{-\varepsilon_j/kT}$\\[5ex]
+\begin{tabular}{@{}l@{}}Maxwell-\\Boltzmann\end{tabular} &
+$\displaystyle w = \prod_{j=1}^{n}\frac{g_j^{N_j}}{N_j!}$ &
+$\displaystyle \frac{N_j}{g_j} = \frac{N}{Z}e^{-\varepsilon_j/kT},$ &
+$\displaystyle Z = \sum_{j=1}^{n} g_je^{-\varepsilon_j/kT}$\\[5ex]
+Fermi-Dirac &
+$\displaystyle w = \prod_{j=1}^{n}\frac{g_j!}{N_j!(g_j - N_j)!}$ &
+\multicolumn{2}{l}{$\displaystyle \frac{N_j}{g_j} = \frac{1}{e^{(\varepsilon_j-\mu)/kT} + 1}$}\\[5ex]
+Bose-Einstein &
+$\displaystyle w = \prod_{j=1}^{n}\frac{(N_j + g_j - 1)!}{N_j!(g_j - 1)!}$ &
+\multicolumn{2}{l}{$\displaystyle \frac{N_j}{g_j} = \frac{1}{e^{(\varepsilon_j-\mu)/kT} - 1}$}
+\end{tabular}\par}
+
+\vspace{7ex}
+{\gill\bfseries\large ENTROPY\par}
+\vspace{2.5ex}
+$S = k \ln w$\par
+
+\vspace{7ex}
+{\gill\bfseries\large MAXWELL DISTRIBUTION OF MOLECULAR SPEEDS\par}
+\vspace{2.5ex}
+$\displaystyle N(v)\,dv = 4\pi N\left(\frac{m}{2\pi kT}\right)^{\!3/2}v^2e^{-mv^2/2kT}\,dv$\par
+\vspace{3ex}
+$\displaystyle \overline{v} = \left(\frac{8kT}{\pi m}\right)^{\!1/2}\qquad
+ v_{rms} = \left(\frac{3kT}{m}\right)^{\!1/2}\qquad
+ v_m = \left(\frac{2kT}{m}\right)^{\!1/2}$\par
+
+\vspace{7ex}
+{\gill\bfseries\large STIRLING'S APPROXIMATION\par}
+\vspace{2.5ex}
+$\ln N! \approx N \ln N - N, \enspace N \text{ large}$\par
+\end{center}

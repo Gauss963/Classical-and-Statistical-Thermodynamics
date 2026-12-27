@@ -1,0 +1,505 @@
+% Source PDF 367
+\chapter{Fermi-Dirac Gases}\label{ch:19}
+\origpage{353}%
+\begin{opening}
+\opensec{19.1}{The Fermi Energy}
+\opensec{19.2}{The Calculation of $\mu(T)$}
+\opensec{19.3}{Free Electrons in a Metal}
+\opensec{19.4}{Properties of a Fermion Gas}
+\opensec{19.5}{Application to White Dwarf Stars}
+\end{opening}
+% Source PDF 368
+\origpage{354}%
+% Source PDF 369
+\origpage{355}%
+\sect{The Fermi Energy}{THE FERMI ENERGY}
+
+Fermi-Dirac statistics governs the behavior of indistinguishable particles of half-integer spin called \emph{fermions.} Fermions obey the Pauli exclusion principle, which prohibits the occupancy of an available quantum state by more than one particle. We consider an ideal gas comprising $N$ noninteracting fermions, each of mass $m$, in a container of volume $V$ held at temperature $T$.
+
+The Fermi-Dirac distribution is
+\begin{equation}
+f_j = \frac{N_j}{g_j} = \frac{1}{e^{(\varepsilon_j-\mu)/kT} + 1}, \eqn{19.1}
+\end{equation}
+or
+\begin{equation}
+f(\varepsilon) = \frac{N(\varepsilon)}{g(\varepsilon)} = \frac{1}{e^{(\varepsilon-\mu)/kT} + 1}, \eqn{19.2}
+\end{equation}
+in the continuum approximation. The right-hand side of Equation~\er{19.2} is referred to as the ``Fermi function''; it gives the probability that a single particle state $\varepsilon$ will be occupied by a fermion. Clearly, $0 \le f(\varepsilon) \le 1$.
+
+For $\varepsilon = \mu$, $f(\varepsilon)$ has the value 1/2 at any temperature. Here $\mu$ is the chemical potential, which is a function of temperature. Its value at $T = 0$, that is, $\mu(0)$, is called the \emph{Fermi energy.} The Fermi energy is also written as $\varepsilon_{\text{F}}$.
+
+Consider the Fermi function at a temperature of absolute zero. Evidently, at $T = 0$,
+\[
+(\varepsilon - \mu(0))/kT = \left\{\begin{array}{@{}r@{\ }l@{}}
+-\infty & \text{if } \varepsilon < \mu(0)\\
+\infty & \text{if } \varepsilon > \mu(0)
+\end{array}\right..
+\]
+% Source PDF 370
+\origpage{356}%
+Correspondingly,
+\begin{equation}
+f(\varepsilon) = \left\{\begin{array}{@{}r@{\ }l@{}}
+1 & \text{if } \varepsilon < \mu(0)\\
+0 & \text{if } \varepsilon > \mu(0)
+\end{array}\right.. \eqn{19.3}
+\end{equation}
+This tells us that at $T = 0$ all states with energy $\varepsilon < \mu(0)$ are occupied and all states with $\varepsilon > \mu(0)$ are unoccupied. At absolute zero fermions will occupy the lowest energy states available. The exclusion principle says that only one fermion is allowed per state. So all $N$ particles will be crowded into the $N$ lowest energy levels.
+
+It follows that only one configuration (microstate) is possible for the whole assembly at $T = 0$. Thus the thermodynamic probability $w$ is 1 and $S = k \ln w = 0$. The vanishing of the entropy at absolute zero is consistent with the third law of thermodynamics. The Fermi function at $T = 0$ is shown in Figure~\fr{19.1}. We ask: how does the Fermi energy $\mu(0)$ depend on $m$, $N$, and $V$? It obviously doesn't depend on the temperature since $T = 0$. We need $g(\varepsilon)$, the density of states of Chapter~\chr{12} once again. For particles of spin 1/2, such as electrons, the spin factor is 2, and
+\begin{equation}
+g(\varepsilon)d\varepsilon = \frac{8\sqrt{2}\pi V}{h^3}m^{3/2}\varepsilon^{1/2}d\varepsilon = 4\pi V\left(\frac{2m}{h^2}\right)^{3/2}\varepsilon^{1/2}d\varepsilon. \eqn{19.4}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig19-01}
+\figcaption{19.1}{The Fermi function at $T = 0$.}
+\end{figure}
+
+\noindent For conservation of particles, $\sum\limits_j N_j = N$, or
+\begin{equation}
+\int_0^\infty N(\varepsilon)d\varepsilon = \int_0^\infty f(\varepsilon)g(\varepsilon)d\varepsilon = N. \eqn{19.5}
+\end{equation}
+Substituting Equations \er{19.3} and \er{19.4} in Equation~\er{19.5}, we get
+\begin{equation}
+N = \int_0^{\mu(0)} g(\varepsilon)d\varepsilon = 4\pi V\left(\frac{2m}{h^2}\right)^{3/2}\int_0^{\mu(0)}\varepsilon^{1/2}d\varepsilon = \frac{8\pi V}{3}\left(\frac{2m}{h^2}\right)^{3/2}\mu(0)^{3/2}. \eqn{19.6}
+\end{equation}
+% Source PDF 371
+\origpage{357}%
+Solving for $\mu(0)$, we obtain the result
+\begin{equation}
+\mu(0) = \frac{h^2}{2m}\left(\frac{3N}{8\pi V}\right)^{2/3}. \eqn{19.7}
+\end{equation}
+For convenience, we introduce a Fermi temperature $T_{\text{F}}$ such that $\mu(0) = \varepsilon_{\text{F}} = kT_{\text{F}}$. This can be written as
+\begin{equation}
+T_{\text{F}} = \frac{h^2}{2\pi mk}\left(\frac{N}{1.504V}\right)^{2/3}, \eqn{19.8}
+\end{equation}
+analogous to the Bose temperature given in Equation~\er{18.38}.
+
+\sect{The Calculation of \texorpdfstring{$\mu(T)$}{μ(T)}}{THE CALCULATION OF $\mu(T)$}
+
+Figures \fr{19.2} and \fr{19.3} show how the Fermi function changes with temperature. To obtain these curves, we must determine $\mu(T)$. The calculation is considerably more complicated than it was for $T = 0$. We have
+\begin{equation}
+N = \int_0^\infty f(\varepsilon)g(\varepsilon)d\varepsilon = 4\pi V\left(\frac{2m}{h^2}\right)^{3/2}\int_0^\infty \frac{\varepsilon^{1/2}d\varepsilon}{e^{(\varepsilon-\mu)/kT} + 1}. \eqn{19.9}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig19-02}
+\figcaption{19.2}{The Fermi function at $T = 0.2T_{\text{F}}$.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig19-03}
+\figcaption{19.3}{The Fermi function at $T = 1.2\,T_{\text{F}}$.}
+\end{figure}
+
+\noindent Let the integral be $I$ in this expression and equate Equation~\er{19.6} with Equation~\er{19.9}. The result is
+\begin{equation}
+\frac{2}{3}\mu(0)^{3/2} = I = \int_0^\infty \frac{\varepsilon^{1/2}d\varepsilon}{e^{(\varepsilon-\mu)/kT} + 1}. \eqn{19.10}
+\end{equation}
+% Source PDF 372
+\origpage{358}%
+The plus sign in the denominator of the integrand makes all the difference in our ability to evaluate the integral. It can be evaluated numerically. But we can find a very good infinite series approximation for $\mu(T)$ in the following way. Let
+\begin{equation}
+I = \int_0^\infty \od{F(\varepsilon)}{\varepsilon}f(\varepsilon)d\varepsilon, \eqn{19.11}
+\end{equation}
+where
+\[
+F(\varepsilon) = \frac{2}{3}\varepsilon^{3/2},
+\]
+and
+\[
+f(\varepsilon) = \frac{1}{e^{(\varepsilon-\mu)/kT} + 1}.
+\]
+Integrating Equation~\er{19.11} by parts, we obtain
+\[
+I = f(\varepsilon)F(\varepsilon)\bigg|_0^\infty - \int_0^\infty F(\varepsilon)\od{f(\varepsilon)}{\varepsilon}d\varepsilon.
+\]
+Now $F(\infty)$ is infinite but $f(\infty) = 0$ and its decay is exponential, so $f(\varepsilon)F(\varepsilon) = 0$ at the upper limit. At the lower limit, $f(0)$ is finite but $F(0) = 0$, so the product is zero. Hence
+\[
+I = -\int_0^\infty F(\varepsilon)\od{f(\varepsilon)}{\varepsilon}d\varepsilon.
+\]
+% Source PDF 373
+\origpage{359}%
+A quick look at Figure~\fr{19.1} shows that at $T = 0$, the function $f(\varepsilon)$ has a zero slope everywhere except at $\varepsilon = \mu(0)$, where the slope is infinite. Thus the derivative $df(\varepsilon)/d\varepsilon$ is a Dirac delta function. At temperatures less than $T_{\text{F}}$ but greater than zero, we might expect the derivative to be a kind of ``fuzzy'' delta function peaked at $\varepsilon = \mu$. This suggests that we expand $F(\varepsilon)$ in a Taylor series about $\mu$ since the only significant contributions to the integral $I$ will be in the vicinity of $\varepsilon = \mu$.\fn{This method of evaluating the chemical potential and the internal energy for low temperatures is known as the Sommerfeld expansion.} The expansion is
+\begin{align}
+F(\varepsilon) &= F(\mu) + F'(\mu)(\varepsilon - \mu) + \frac{1}{2!}F''(\mu)(\varepsilon - \mu)^2 + \ldots \notag\\
+&= \frac{2}{3}\mu^{3/2} + \mu^{1/2}(\varepsilon - \mu) + \frac{1}{4}\mu^{-1/2}(\varepsilon - \mu)^2 + \ldots. \eqn{19.12}
+\end{align}
+The contribution to the integral of the linear term is zero since $df(\varepsilon)/d\varepsilon$ is symmetric about $\mu$ and the areas under the curve to the left and right of $\mu$ will cancel. Thus
+\begin{equation}
+F(\varepsilon) \approx \frac{2}{3}\mu^{3/2} + \frac{1}{4}\mu^{-1/2}(\varepsilon - \mu)^2. \eqn{19.13}
+\end{equation}
+Evaluating the derivative $df(\varepsilon)/d\varepsilon$ in the integrand, we obtain
+\begin{equation}
+I = \frac{1}{kT}\int_0^\infty \frac{F(\varepsilon)e^{(\varepsilon-\mu)/kT}}{[e^{(\varepsilon-\mu)/kT} + 1]^2}d\varepsilon. \eqn{19.14}
+\end{equation}
+We set $y = (\varepsilon - \mu)/kT$ in the integrand, so that
+\[
+I = \int_{-\mu/kT}^\infty \frac{F(y)e^y dy}{(e^y + 1)^2}.
+\]
+The factor $e^y$ is already negligible at $\varepsilon = 0$ where $y = -\mu/kT$, and it's small for $\varepsilon < \varepsilon_{\text{F}}$, at least at low temperatures, which is the region of concern. Hence we can safely replace the lower limit by $-\infty$. Then, using Equation~\er{19.12}, we get
+\[
+I = \frac{2}{3}\mu^{3/2}\int_{-\infty}^\infty \frac{e^y dy}{(e^y + 1)^2} + \frac{(kT)^2}{4\mu^{1/2}}\int_{-\infty}^\infty \frac{y^2e^y dy}{(e^y + 1)^2}.
+\]
+% Source PDF 374
+\origpage{360}%
+The first integral has the value 1 and the second $\pi^2/3$. Thus, reminding ourselves of Equation~\er{19.10}, we have
+\[
+I = \frac{2}{3}\mu^{3/2} + \frac{\pi^2}{12}\frac{(kT)^2}{\mu^{1/2}} = \frac{2}{3}\mu(0)^{3/2}.
+\]
+A little algebra gives
+\begin{align*}
+\mu &= \mu(0)\left[1 + \frac{\pi^2}{8}\left(\frac{kT}{\mu}\right)^2\right]^{-2/3}\\
+&\approx \mu(0)\left[1 - \frac{\pi^2}{12}\left(\frac{kT}{\mu}\right)^2\right].
+\end{align*}
+Finally, we replace $\mu$ in the ``correction term'' by $\mu(0) = kT_{\text{F}}$, to obtain
+\begin{equation}
+\mu \approx \mu(0)\left[1 - \frac{\pi^2}{12}\left(\frac{T}{T_F}\right)^2\right] \qquad (T \ll T_{\text{F}}). \eqn{19.15}
+\end{equation}
+A comparison of this approximate expression with the ``exact'' numerical evaluation is shown in Figure~\fr{19.4}. The approximation gives $\mu = 0$ at $T/T_{\text{F}} = 1.10$ instead of 0.999, and $\mu = -0.85\,\mu(0)$ at $T/T_{\text{F}} = 1.5$ instead of $-1.1\mu(0)$.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig19-04}
+\figcaption{19.4}{Exact and approximate calculations of $\mu/\mu(0)$ versus $T/T_{\text{F}}$.}
+\end{figure}
+
+We especially note that $\mu$ is positive for temperatures below the Fermi temperature and negative for higher temperatures. As the temperature increases above $T_{\text{F}}$, more and more of the fermions are in the excited states and the mean occupancy of the ground state falls below 1/2. In this region,
+% Source PDF 375
+\origpage{361}%
+\[
+f(0) = \frac{1}{e^{-\mu/kT} + 1} < \frac{1}{2},
+\]
+which implies that
+\[
+\frac{\mu}{kT} < 0,
+\]
+or $\mu < 0$. We also note that the situation is different for a boson gas, where $\mu$ is negative at all temperatures and is zero at absolute zero.
+
+At high temperatures the fermion gas approximates the classical ideal gas. In the classical limit,
+\begin{equation}
+\mu = -kT \ln\left(\frac{Z}{N}\right), \eqn{19.16}
+\end{equation}
+with
+\begin{equation}
+\frac{Z}{N} = 2\left(\frac{2\pi mkT}{h^2}\right)^{3/2}\frac{V}{N}. \eqn{19.17}
+\end{equation}
+(The spin degeneracy factor is 2 for fermions.) For $T \gg T_{\text{F}}$, $\mu/kT$ takes on a large negative value and $\exp(-\mu/kT) \gg 1$. As an example, consider a kilomole of $^3$He gas atoms (which are fermions) at standard temperature and pressure (Problem~\probr{19-2}). The Fermi temperature is 0.069~K, so that $T/T_{\text{F}} = 3900$. Using Equations \er{19.16} and \er{19.17}, we find that $\mu/kT = -12.7$ and $\exp(-\mu/kT) = 3.3 \times 10^5$. The average occupancy of single particle states is very small, as in the case of an ideal dilute gas obeying the Maxwell-Boltzmann distribution.
+
+\sect{Free Electrons in a Metal}{FREE ELECTRONS IN A METAL}
+
+Statistical thermodynamics provides profound insights into the behavior of conduction electrons in metals at moderate temperatures. Electrons are spin 1/2 fermions. Each atom in the crystal lattice of the metal is assumed to part with some number of its outer valence electrons, which can then move freely about in the metal. There is an electric field due to the positive ions that varies widely from point to point. However, the effect of the field is canceled out except at the surface of the metal where there is a strong potential barrier, called the work function, that draws back into the metal any electron that happens to make a small excursion outside. The free electrons are therefore confined to the interior of the metal as gas molecules are confined to the interior of a container. We speak of the electrons as an \emph{electron gas.}
+
+% Source PDF 376
+\origpage{362}%
+In this model, the free electrons move in a potential box or well whose walls coincide with the boundaries of the specimen. They occupy energy states up to the so-called \emph{Fermi level,} which is the chemical potential $\mu(T)$. The work function $\phi$ is the energy required to remove an electron at the Fermi level from the metal surface. The depth of the potential well is equal to $\mu(T) + \phi$ (Figure~\fr{19.5}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig19-05}
+\figcaption{19.5}{Potential well for free electrons in a metal.}
+\end{figure}
+
+The Fermi level of the free electrons in most metals at room temperature is only fractionally less than the Fermi energy $\varepsilon_{\text{F}} \equiv \mu(0)$. It is often assumed that the two are equal, and this leads to confusion. The Fermi level, strictly speaking, is $\mu(T)$, which is an \emph{approximation} to the Fermi energy valid for $T \ll T_{\text{F}}$.
+
+A more realistic picture of the potential well is given in Figure~\fr{19.6}, which shows how the potential varies in the vicinity of the positive ions in the crystal lattice. The periodicity leads to a band structure in the density of quantum states, which is the foundation of semiconductor physics.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig19-06}
+\figcaption{19.6}{Sketch of the potential well showing periodicities associated with the positive ions of the crystal.}
+\end{figure}
+
+To get an idea of the magnitude of the quantities in the electron gas model, we consider the free electrons in silver, which is monovalent (one free
+% Source PDF 377
+\origpage{363}%
+electron per atom). The density of silver is $10.5 \times 10^3\unit{kg\,m^{-3}}$ and its atomic weight is 107. The concentration is therefore
+\[
+\frac{N}{V} = 10.5 \times 10^3\frac{\mathrm{kg}}{\mathrm{m^3}} \times \frac{1\unit{kilomole}}{107\unit{kg}} \times \frac{6.02 \times 10^{26}\unit{atoms}}{\mathrm{kilomole}} = 5.90 \times 10^{28}\unit{m^{-3}}.
+\]
+Since silver is monovalent, this is also the electron concentration. The Fermi energy is given by Equation~\er{19.7}:
+\[
+\varepsilon_{\text{F}} = \mu(0) = \frac{h^2}{2m}\left(\frac{3N}{8\pi V}\right)^{2/3}.
+\]
+Here $m$ is the electron mass, equal to $9.11 \times 10^{-31}\unit{kg}$. So
+\begin{align*}
+\varepsilon_{\text{F}} &= \frac{(6.63 \times 10^{-34})^2}{2 \times 9.11 \times 10^{-31}}\left(\frac{3 \times 5.90 \times 10^{28}}{8\pi}\right)^{2/3}\\
+&= 8.85 \times 10^{-19}\unit{J} \times \frac{1\unit{eV}}{1.6 \times 10^{-19}\unit{J}} = 5.6\unit{eV}.
+\end{align*}
+The Fermi temperature is
+\[
+T_{\text{F}} = \frac{\varepsilon_{\text{F}}}{k} = \frac{5.6\unit{eV}}{8.62 \times 10^{-5}\unit{eV\,K^{-1}}} = 65{,}000\unit{K}.
+\]
+The ratio $T/T_{\text{F}}$ at room temperature is
+\[
+\frac{T}{T_{\text{F}}} = \frac{300}{6.5 \times 10^4} = 0.00462.
+\]
+At room temperature, therefore, the electron gas is in the so-called \emph{degenerate region} $T \ll T_{\text{F}}$. The chemical potential (the Fermi \emph{level}) can be found from Equation~\er{19.15}. The computation gives
+\[
+\mu(T) = 0.999\varepsilon_{\text{F}}.
+\]
+This shows why $\mu(T)$ is often identified with $\varepsilon_{\text{F}}$.
+
+The work function $\phi$ depends on the metal and the condition of its surface and is typically of the order of 3--4~eV. At very high temperatures, some of
+% Source PDF 378
+\origpage{364}%
+the free electrons may have sufficient energies to leave the metal. This results in \emph{thermionic emission.} The condition for their escape is
+\[
+\frac{p_x^2}{2m} > \phi + \mu(T),
+\]
+where $p_x$ is the component of the electron's momentum normal to the surface of the metal.
+
+\sect{Properties of a Fermion Gas}{PROPERTIES OF A FERMION GAS}
+
+The function $N(\varepsilon)d\varepsilon$ is the number of fermions in the single particle energy range $\varepsilon$ to $\varepsilon + d\varepsilon$. We know that
+\[
+N(\varepsilon)d\varepsilon = f(\varepsilon)g(\varepsilon)d\varepsilon,
+\]
+where the Fermi function $f(\varepsilon)$ and the degeneracy function $g(\varepsilon)$ behave like the curves of Figure~\fr{19.7} for a temperature in the range $0 < T \ll T_{\text{F}}$.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig19-07}
+\figcaption{19.7}{The variation with single particle energy of (a) the Fermi function, and (b) the degeneracy function. The curves are sketched for $0 < T \ll T_{\text{F}}$.}
+\end{figure}
+
+The product of the two curves gives $N(\varepsilon)$ versus $\varepsilon$, as shown in Figure~\fr{19.8}. The electrons crowd around the Fermi energy because the degeneracy increases with energy; there are therefore more available quantum states to be occupied with 0 or 1 electron(s) per state. (It is the electrons in the tail of this distribution that have the best chance of escaping from the metal in the free electron model.)
+
+\begin{figure}[htbp]\centering
+\input{figures/fig19-08}
+\figcaption{19.8}{The energy distribution of fermions for $0 < T \ll T_{\text{F}}$.}
+\end{figure}
+
+% Source PDF 379
+\origpage{365}%
+The internal energy of a gas of $N$ fermions is
+\[
+U = \int_0^\infty \varepsilon N(\varepsilon)d\varepsilon = \int_0^\infty \varepsilon f(\varepsilon)g(\varepsilon)d\varepsilon = 4\pi V\left(\frac{2m}{h^2}\right)^{3/2}\int_0^\infty \frac{\varepsilon^{3/2}d\varepsilon}{e^{(\varepsilon-\mu)/kT} + 1}.
+\]
+An approximate evaluation of the integral can be carried out in the same manner in which we evaluated the similar integral in Section~\sr{19.2}. If the term of order $T^4$ is included, the result is
+\begin{equation}
+U \approx \frac{3}{5}N\varepsilon_{\text{F}}\left[1 + \frac{5\pi^2}{12}\left(\frac{T}{T_{\text{F}}}\right)^2 - \frac{\pi^4}{16}\left(\frac{T}{T_{\text{F}}}\right)^4 + \ldots\,\right]. \eqn{19.18}
+\end{equation}
+At $T = 0$, $U = (3/5)N\varepsilon_{\text{F}}$; this energy is large because all the electrons must occupy the lowest energy states up to the Fermi level. The average energy of a free electron in silver at $T = 0$ is
+\[
+\overline{\varepsilon}(0) = \frac{U(0)}{N} = \frac{3}{5}\varepsilon_{\text{F}} = \frac{3}{5}(5.6\unit{eV}) = 3.4\unit{eV}.
+\]
+Note that the mean kinetic energy of an electron, even at absolute zero, is two orders of magnitude greater than the mean kinetic energy of an ordinary gas molecule at room temperature.
+
+The electronic heat capacity $C_{\text{e}}$ can be found by taking the derivative of Equation~\er{19.18}:
+\begin{equation}
+C_{\text{e}} = \od{U}{T} = \frac{\pi^2}{2}Nk\left[\left(\frac{T}{T_{\text{F}}}\right) - \frac{3\pi^2}{10}\left(\frac{T}{T_{\text{F}}}\right)^3 + \ldots\,\right]. \eqn{19.19}
+\end{equation}
+For temperatures that are small compared with the Fermi temperature, we can neglect the second term in the expansion compared with the first and obtain
+% Source PDF 380
+\origpage{366}%
+\begin{equation}
+C_{\text{e}} \approx \frac{\pi^2}{2}Nk\left(\frac{T}{T_{\text{F}}}\right) = \frac{\pi^2}{2}Nk\left(\frac{kT}{\varepsilon_{\text{F}}}\right). \eqn{19.20}
+\end{equation}
+For silver at room temperature,
+\[
+C_{\text{e}} = \frac{\pi^2}{2}Nk\left(\frac{0.025\unit{eV}}{5.6\unit{eV}}\right) = 2.2 \times 10^{-2}\,Nk.
+\]
+Thus the electronic specific heat capacity is $2.2 \times 10^{-2}\,R$. This small value explains a puzzle. Metals have a specific heat capacity of about $3R$, the same as for other solids. It was originally believed that their free electrons should contribute an additional $(3/2)R$ associated with their three translational degrees of freedom. Our last calculation shows that the contribution is negligible.
+
+\emph{Why} is it so small? While the kinetic energy of the electrons is much greater than the thermal energy of electrons in a gas, the energy of the electrons \emph{changes} only slightly with temperature ($dU/dT$ is small). Only those electrons near the Fermi level can increase their energies as the temperature is raised, and there are precious few of them.
+
+At very low temperatures the picture is different. From the Debye theory, $C_V \propto T^3$ and so the heat capacity of a metal takes the form
+\[
+C_V = AT + BT^3,
+\]
+where the first term is the electronic contribution and the second is associated with the crystal lattice. At sufficiently low temperatures, the former can dominate, as the sketch of Figure~\fr{19.9} indicates.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig19-09}
+\figcaption{19.9}{Sketch of the heat capacity of a metal as a function of temperature showing the electronic and lattice contributions.}
+\end{figure}
+
+Whereas we have emphasized free electrons in metals, most of our results apply to any ideal gas of fermions. Using the fact that the reversible
+% Source PDF 381
+\origpage{367}%
+heat flow into a gas at constant volume is given by $TdS = C_VdT$, we can calculate the entropy from Equation~\er{19.19}:
+\begin{equation}
+S = \int_0^T \frac{C_{\text{e}}dT'}{T'} = \frac{\pi^2}{2}Nk\left[\left(\frac{T}{T_{\text{F}}}\right) - \frac{\pi^2}{10}\left(\frac{T}{T_{\text{F}}}\right)^3 + \ldots\,\right]. \eqn{19.21}
+\end{equation}
+Therefore $S = 0$ at $T = 0$, as it must be. The Helmholtz function $F \equiv U - TS$ is
+\begin{equation}
+F = NkT_F\left[\frac{3}{5} - \frac{\pi^2}{4}\left(\frac{T}{T_{\text{F}}}\right)^2 + \frac{\pi^4}{80}\left(\frac{T}{T_{\text{F}}}\right)^4 + \ldots\,\right]. \eqn{19.22}
+\end{equation}
+The fermion gas pressure is found from
+\begin{equation}
+P = -\pdc{F}{V}{T,N}. \eqn{19.23}
+\end{equation}
+It is left as Problem~\probr{19-9} to prove that
+\begin{equation}
+P = \frac{2}{5}\frac{NkT_{\text{F}}}{V}\left[1 + \frac{5\pi^2}{12}\left(\frac{T}{T_{\text{F}}}\right)^2 + \ldots\,\right]. \eqn{19.24}
+\end{equation}
+Comparison with Equation~\er{19.18} shows that $P = (2/3)U/V$.
+
+For silver we found that $N/V = 5.9 \times 10^{28}\unit{m^{-3}}$ and $T_{\text{F}} = 65{,}000\unit{K}$. Thus
+\[
+P \approx \frac{2}{5}(5.90 \times 10^{28})(1.38 \times 10^{-23})(6.5 \times 10^4) = 2.1 \times 10^{10}\unit{Pa}.
+\]
+Given this tremendous pressure, we can appreciate the role of the surface potential barrier in keeping the electrons from evaporating from the metal.
+
+\sect{Application to White Dwarf Stars}{APPLICATION TO WHITE DWARF STARS}
+
+Very high pressures, of the order of $10^{17}$~atm, exist in the degenerate electron gas of a white dwarf star. It is this pressure that prevents its gravitational collapse.
+
+A typical star has a hot core with a temperature of the order of $10^7$~K. The heat energy is supplied by thermonuclear reactions. The atoms are completely ionized ($kT$ is 900~eV at this temperature), creating a huge electron gas. In young stars the electron pressure is sufficient to withstand the weight of the material pressing on the center, thereby preventing collapse. In old stars, the hydrogen at the core has run out, fusion has stopped, and the core cools. However, the loss of gravitational energy results in an increase in the kinetic
+% Source PDF 382
+\origpage{368}%
+energy of the electrons and ions and the cooling process is partially offset. In white dwarfs the collapse beyond a certain point is prevented by the electron gas pressure. White dwarfs typically have the mass of the Sun and the radius of the Earth.
+
+The pressure of the electron gas in Sirius~B, a white dwarf, can be estimated using the formula
+\begin{equation}
+P = \frac{2}{5}\left(\frac{N}{V}\right)\varepsilon_{\text{F}}, \qquad T \ll T_{\text{F}}. \eqn{19.25}
+\end{equation}
+We need the following characteristics of Sirius~B:
+\begin{align*}
+\text{Mass } M &= 2.09 \times 10^{30}\unit{kg}\\
+\text{Radius } R &= 5.57 \times 10^6\unit{m}\\
+\text{Volume } V &= 7.23 \times 10^{20}\unit{m^3}.
+\end{align*}
+We assume that nuclear fusion has ceased---that all the core hydrogen has been converted to helium. We further assume that the helium is completely ionized---that each He atom has lost two electrons. In addition, we suppose that the number of nucleons in the star is equal to its mass divided by the mass of a nucleon. Thus
+\[
+\text{No.\ of nucleons} = \frac{2.09 \times 10^{30}}{1.66 \times 10^{-27}} = 1.26 \times 10^{57}.
+\]
+Since there are four nucleons and two electrons in a helium atom, the number of electrons $N$ in the fermion gas of Sirius~B is $0.63 \times 10^{57}$. Then, with $m_{\text{e}} = 9.11 \times 10^{-31}\unit{kg}$,
+\[
+\varepsilon_{\text{F}} = \frac{h^2}{2m_{\text{e}}}\left(\frac{3N}{8\pi V}\right)^{2/3} = 5.33 \times 10^{-14}\unit{J} = 0.33\unit{MeV}.
+\]
+Then $T_{\text{F}} = \varepsilon_{\text{F}}/k = 3.9 \times 10^9\unit{K}$. If $T = 10^7\unit{K}$, then the condition $T \ll T_{\text{F}}$ is satisfied.
+
+To a fair approximation, the electron gas pressure is given by Equation~\er{19.25}. Thus
+\[
+P = \frac{2}{5}\left(\frac{0.63 \times 10^{57}}{7.23 \times 10^{20}}\right)(5.33 \times 10^{-14}) = 1.8 \times 10^{22}\unit{Pa} = 1.8 \times 10^{17}\unit{atm}.
+\]
+We'd like to show that this pressure is sufficient to prevent further collapse.
+
+% Source PDF 383
+\origpage{369}%
+A white dwarf is stable when its total energy is a minimum. The energy is
+\begin{equation}
+U = U_{\text{e}} + U_{\text{grav}}, \eqn{19.26}
+\end{equation}
+where $U_{\text{e}}$ is the energy of the electron gas and $U_{\text{grav}}$ is the gravitational energy. We need to express each in terms of the star's radius $R$, then take the derivative of $U$ with respect to $R$ and set it equal to zero.
+
+For $T \ll T_{\text{F}}$,
+\[
+U_{\text{e}} \approx U(0) = \frac{3}{5}N\varepsilon_{\text{F}} = \frac{3}{5}\frac{h^2}{2m_{\text{e}}}\left(\frac{3}{8\pi V}\right)^{2/3}N^{5/3}.
+\]
+But $V = (4/3)\pi R^3$, so
+\begin{equation}
+U_{\text{e}} = \frac{a}{R^2}, \eqn{19.27}
+\end{equation}
+where
+\begin{equation}
+a = \frac{3h^2}{10m_{\text{e}}}\left(\frac{9}{32\pi^2}\right)^{2/3}N^{5/3}. \eqn{19.28}
+\end{equation}
+
+The gravitational energy of a solid sphere of mass $M$ and radius $R$ is known from classical mechanics to be
+\begin{equation}
+U_{\text{grav}} = -\frac{b}{R}, \eqn{19.29}
+\end{equation}
+where
+\begin{equation}
+b = \frac{3}{5}GM^2. \eqn{19.30}
+\end{equation}
+Thus
+\begin{equation}
+U = \frac{a}{R^2} - \frac{b}{R}. \eqn{19.31}
+\end{equation}
+Minimizing this function, we find that
+\begin{equation}
+R_{\text{min}} = \frac{2a}{b}. \eqn{19.32}
+\end{equation}
+% Source PDF 384
+\origpage{370}%
+Substituting the values of $a$ and $b$ from Equations \er{19.28} and \er{19.30}, respectively, we find that (see Problem~\probr{19-5})\ednote{So printed; the computation of $R_{\text{min}}$ is Problem~\probr{19-12}.}
+\begin{equation}
+R_{\text{min}} \approx 7 \times 10^6\unit{m}. \eqn{19.33}
+\end{equation}
+Since the observed value of the radius of Sirius~B is roughly equal to this, we conclude that the star has contracted down to its stable minimum size and is truly a white dwarf.
+
+White dwarfs are at present viewed as comprising a core of degenerate electron gas surrounded by a nondegenerate ($T > T_{\text{F}}$) outer layer. Nuclear reactions have stopped. The star is cooling slowly. The time before it becomes invisible is estimated to be $10^{10}$ years. Since the age of the universe is believed to be $1.5 \times 10^{10}$ years, it follows that very few white dwarfs have had time to become invisible.
+
+The stability of white dwarfs is but one example of the very extensive use of quantum statistics in the study of stellar evolution.\fn{The discussion of this section was motivated by Chapter~12 of \emph{Statistical Physics} by W.C.V. Rosser, Ellis Horwood, 1982. Rosser gives an extensive treatment of white dwarfs and neutron stars.}
+
+\problems
+
+\begin{problem}{19-1}
+Assume that for $T = 3T_{\text{F}}$ the value of the chemical potential is $-5.6\,\varepsilon_{\text{F}}$. Calculate the value of the Fermi function $f(\varepsilon)$ at the temperature $T$ for values of $\varepsilon/\varepsilon_{\text{F}}$ of (a) 0, (b) 0.5, (c) 1.0, and (d) 2.0.
+\end{problem}
+
+\begin{problem}{19-2}
+Consider a kilomole of $^3$He gas atoms under STP conditions.
+\begin{parts}
+\item What is the Fermi temperature of the gas?
+\item Calculate $\mu/kT$ and $\exp(-\mu/kT)$.
+\item Find the average occupancy $f(\varepsilon)$ of a single particle state that has an energy of $(3/2)\,kT$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{19-3}
+For a system of noninteracting electrons, show that the probability $f(\varepsilon)$ of finding an electron in a state with energy $\Delta$ \emph{above} the chemical potential $\mu$ is the same as the probability of finding an electron absent from a state with energy $\Delta$ \emph{below} $\mu$ at any given temperature $T$.
+\end{problem}
+
+\begin{problem}{19-4}
+\begin{parts}
+\item Verify that the average energy per fermion is $(3/5)\varepsilon_{\text{F}}$ at absolute zero by making a direct calculation of $U(0)/N$.
+\item Similarly, prove that the average speed of a fermion gas particle at $T = 0$ is $(3/4)v_{\text{F}}$, where the Fermi velocity $v_{\text{F}}$ is defined by $\varepsilon_{\text{F}} = (1/2)mv_{\text{F}}^2$.
+\end{parts}
+\end{problem}
+
+% Source PDF 385
+\origpage{371}%
+\begin{problem}{19-5}
+Calculate the first two terms of the series expansion of $U$ in Equation~\er{19.18}. Use the Sommerfeld expansion method applied to the calculation of $\mu(T)$ in Section~\sr{19.2}. Write $F(\varepsilon) = (2/5)\varepsilon^{5/2}$ and expand $F(\varepsilon)$ in a Taylor series about $\mu$, retaining the first three terms only. You will get an expression for $U$ in terms of $\mu$. As a final step, substitute the expression for $\mu$ of Equation~\er{19.15}.
+\end{problem}
+
+\begin{problem}{19-6}
+At very low temperatures, the electronic specific heat capacity of a metal is approximately
+\[
+c_{\text{e}} = AT,
+\]
+where $A$ can be determined by experiment. For gold, the constant $A$ is found to be $A = 0.73\unit{J\,kilomole^{-1}\,K^{-2}}$. Compare this result to the value obtained from Equation~\er{19.20}. (The atomic weight of gold is 197 and its density is $18.9 \times 10^3\unit{kg\,m^{-3}}$.)
+\end{problem}
+
+\begin{problem}{19-7}
+\begin{parts}
+\item Calculate $\varepsilon_{\text{F}}$ for aluminum assuming three electrons per aluminum atom.
+\item Show that for aluminum at $T = 1000\unit{K}$, $\mu$ differs from $\varepsilon_{\text{F}}$ by less than 0.01\%. (The density of aluminum is $2.69 \times 10^3\unit{kg\,m^{-3}}$ and its atomic weight is 27.)
+\item Calculate the electronic contribution to the specific heat capacity of aluminum at room temperature and compare it to $3R$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{19-8}
+In sodium there are approximately $2.6 \times 10^{28}$ conduction electrons per cubic meter, which behave as a free electron gas. Give an approximate value for the electronic specific heat of sodium at room temperature. (The atomic weight of sodium is 23.) In the series expansion for $c_{\text{e}}$, show that at this temperature the cubic term is negligible compared with the linear term.
+\end{problem}
+
+\begin{problem}{19-9}
+Derive the expression for the fermion gas pressure, Equation~\er{19.24}, using Equations \er{19.22} and \er{19.23}.
+\end{problem}
+
+\begin{problem}{19-10}
+Calculate the isothermal compressibility of the fermion gas consisting of the free electrons in silver. Compare your answer with the experimental value for silver of $0.99 \times 10^{-11}\unit{Pa^{-1}}$.
+\end{problem}
+
+\begin{problem}{19-11}
+Show that the gravitational energy of a uniformly solid sphere of mass $M$ and radius $R$ is $U_{\text{grav}} = -(3/5)\,GM^2/R$. (Consider the gravitational interaction between a solid sphere (core) of radius $r$ and a surrounding shell of thickness $dr$.)
+\end{problem}
+
+\begin{problem}{19-12}
+For the white dwarf star Sirius~B, do the computation leading to $R_{\text{min}} \approx 7 \times 10^6\unit{m}$. Use Equations \er{19.28} and \er{19.30} with the appropriate parameter values.
+\end{problem}
+
+\begin{problem}{19-13}
+Consider the collapse of the Sun into a white dwarf. For the Sun, $M = 2 \times 10^{30}\unit{kg}$, $R = 7 \times 10^8\unit{m}$, $V = 1.4 \times 10^{27}\unit{m^3}$.
+\begin{parts}
+\item Calculate the Fermi energy of the Sun's electrons.
+\item What is the Fermi temperature?
+\item What is the average speed of the electrons in the fermion gas (see Problem~\probr{19-4}). Compare your answer with the speed of light.
+\item What is the density of the electron gas? Compare it with the density of water.
+\end{parts}
+(Note: For a star with mass greater than a critical value of 1.44 times the mass of the Sun, the collapse continues beyond the white dwarf stage as gravitational attraction overcomes the electron pressure. The result is a very dense neutron star that eventually ends in a supernova explosion.)
+\end{problem}
+% Source PDF 386
+\origpage{372}%

@@ -1,0 +1,321 @@
+% Source PDF 405
+\chapter{Review of Partial Differentiation}\label{ch:A}
+\origpage{391}%
+\sect{Partial Derivatives}{PARTIAL DERIVATIVES}
+
+Consider a function of three variables
+\begin{equation}
+f(x, y, z) = 0. \eqn{A.1}
+\end{equation}
+Since only two variables are independent, we can write $x = x(y, z)$ and $y = y(x, z)$. Then
+\begin{equation}
+dx = \pdc{x}{y}{z}dy + \pdc{x}{z}{y}dz, \eqn{A.2}
+\end{equation}
+and
+\begin{equation}
+dy = \pdc{y}{x}{z}dx + \pdc{y}{z}{x}dz. \eqn{A.3}
+\end{equation}
+The subscripts denote the variables that are held constant in the differentiation and are often omitted. Substituting Equation~\er{A.3} in Equation~\er{A.2}, we obtain
+% Source PDF 406
+\origpage{392}%
+\begin{equation}
+dx = \pdc{x}{y}{z}\pdc{y}{x}{z}dx + \left[\pdc{x}{y}{z}\pdc{y}{z}{x} + \pdc{x}{z}{y}\right]dz. \eqn{A.4}
+\end{equation}
+If we choose $x$ and $z$ as the independent variables, then Equation~\er{A.4} holds for all values of $dx$ and $dz$. Thus, if $dz = 0$ and $dx \neq 0$, we have
+\begin{equation}
+\pdc{x}{y}{z} = \frac{1}{\displaystyle\pdc{y}{x}{z}}. \eqn{A.5}
+\end{equation}
+This expression is known as the \emph{reciprocal relation.}
+
+If $dx = 0$ and $dz \neq 0$, we get
+\begin{equation}
+\pdc{x}{y}{z}\pdc{y}{z}{x} = -\pdc{x}{z}{y}. \eqn{A.6}
+\end{equation}
+The reciprocal relation gives
+\[
+\pdc{x}{z}{y} = \frac{1}{\displaystyle\pdc{z}{x}{y}}.
+\]
+Substituting this in Equation~\er{A.6} yields
+\begin{equation}
+\pdc{x}{y}{z}\pdc{y}{z}{x}\pdc{z}{x}{y} = -1. \eqn{A.7}
+\end{equation}
+Equation~\er{A.7} is the \emph{cyclical rule,} or \emph{cyclical relation.}
+
+A function $u$ of three variables $x$, $y$, and $z$ can be written as a function of only two variables when they are related through Equation~\er{A.1}, that is, when only two variables are independent. Thus
+\begin{equation}
+u = u(x, y). \eqn{A.8}
+\end{equation}
+Alternatively, we can write
+\begin{equation}
+x = x(u, y). \eqn{A.9}
+\end{equation}
+Then
+\begin{equation}
+dx = \pdc{x}{u}{y}du + \pdc{x}{y}{u}dy. \eqn{A.10}
+\end{equation}
+% Source PDF 407
+\origpage{393}%
+If we divide Equation~\er{A.10} by $dz$ while holding $u$ constant, we obtain
+\begin{equation}
+\pdc{x}{z}{u} = \pdc{x}{y}{u}\pdc{y}{z}{u}. \eqn{A.11}
+\end{equation}
+This is the \emph{chain rule} of differentiation.
+
+\sect{Exact and Inexact Differentials}{EXACT AND INEXACT DIFFERENTIALS}
+
+Consider the function $z = z(x)$. The fundamental theorem of integral calculus is
+\begin{equation}
+\int_a^b \od{}{x}z(x)dx = \int_a^b dz = z(b) - z(a). \eqn{A.12}
+\end{equation}
+If the integration is taken around the closed path $C$ ($a$ to $b$ and $b$ to $a$), we have
+\begin{equation}
+\oint_C dz = \int_a^b dz + \int_b^a dz = \int_a^b dz - \int_a^b dz = 0. \eqn{A.13}
+\end{equation}
+This can be generalized to two independent variables. Let $z = z(x, y)$. Then
+\begin{equation}
+dz = M(x, y)dx + N(x, y)dy. \eqn{A.14}
+\end{equation}
+We wish to determine the condition under which the integral of $dz$ around a closed path is zero in this case.
+
+Consider the integral of $\partial N/\partial x$ over a rectangle $A$ in the $x$-$y$ plane. From Figure~\fr{A.1}, the integral is
+\begin{equation}
+\iint_A \pd{N}{x}dxdy = \int_c^d\!\int_a^b \pd{N}{x}dxdy = \int_c^d [N(b, y) - N(a, y)]dy. \eqn{A.15}
+\end{equation}
+
+\begin{figure}[htbp]
+\centering
+\input{figures/figA-01}
+\figcaption{A.1}{Contour $C$ enclosing the rectangular area $A$.}
+\end{figure}
+
+% Source PDF 408
+\origpage{394}%
+\noindent We now evaluate the integral $\oint_C N(x, y)dy$ around the path $C$ in a counterclockwise direction:
+\begin{align}
+\oint_C N(x, y)dy &= \int_c^d N(b, y)dy + \int_d^c N(a, y)dy \notag\\
+&= \int_c^d [N(b, y) - N(a, y)]dy. \eqn{A.16}
+\end{align}
+The contribution\ednote{Read ``contributions.''} along the horizontal segments of the path are zero since $dy = 0$ there. Combining Equations \er{A.15} and \er{A.16} gives
+\begin{equation}
+\iint_A \pd{N}{x}dxdy = \oint_C Ndy. \eqn{A.17}
+\end{equation}
+Similarly, it can be shown that
+\begin{equation}
+-\iint\limits_A \pd{M}{y}dxdy = \oint_C Mdx. \eqn{A.18}
+\end{equation}
+Adding these two equations, we obtain the result
+\begin{equation}
+\oint_C (Mdx + Ndy) = \oint_C dz = \iint\limits_A \left(\pd{N}{x} - \pd{M}{y}\right)dxdy. \eqn{A.19}
+\end{equation}
+It follows that the condition under which the integral of $dz$ around a closed path is zero is
+\begin{equation}
+\pd{M}{y} = \pd{N}{x}. \eqn{A.20}
+\end{equation}
+When this condition is satisfied, the differential $dz$ is said to be \emph{exact.}
+
+Note also that
+\begin{equation}
+dz = \left(\pd{z}{x}\right)dx + \left(\pd{z}{y}\right)dy, \eqn{A.21}
+\end{equation}
+and
+\[
+\pd{}{y}\left(\pd{z}{x}\right) = \frac{\partial^2 z}{\partial y\partial x} = \frac{\partial^2 z}{\partial x\partial y} = \pd{}{x}\left(\pd{z}{y}\right).
+\]
+% Source PDF 409
+\origpage{395}%
+Identifying the partial derivatives in Equation~\er{A.21} with $M$ and $N$, we again obtain Equation~\er{A.20}.
+
+If the differential $dz$ is exact, we wish to be able to integrate it to obtain $z$. If $M = M(x)$ and $N = N(y)$, the problem is trivial:
+\begin{equation}
+z = \int M(x)dx + \int N(y)dy. \eqn{A.22}
+\end{equation}
+However, this will not be the case in general. We define
+\[
+u \equiv \int\limits_y Mdx,
+\]
+the partial integral of $M$ with $y$ fixed. That the function $N - \partial u/\partial y$ depends on $y$ only can be seen as follows:
+\begin{align*}
+\pd{}{x}\left(N - \pd{u}{y}\right) &= \pd{N}{x} - \pd{}{x}\left(\pd{u}{y}\right) = \pd{N}{x} - \pd{}{y}\left[\pd{}{x}\int_y Mdx\right]\\
+&= \pd{N}{x} - \pd{M}{y} = 0.
+\end{align*}
+The last step is a consequence of our assumption that $dz$ is exact.
+
+As a trial solution, we take
+\begin{align}
+z &= u + \int\left(N - \pd{u}{y}\right)dy \notag\\
+&= \int\limits_y Mdx + \int\left(N - \pd{u}{y}\right)dy \notag\\
+&= \int\limits_y Mdx + g(y). \eqn{A.23}
+\end{align}
+This gives us a recipe for finding $z$: carry out the integration indicated in Equation~\er{A.23}, take the differential $dz$ including the term $g'(y)dy$, and compare the result with the original differential to find $g'$. A final integration gives $g$.
+
+As an example, consider the exact differential
+\begin{equation}
+dz = (x + y)dx + (x + 2y)dy. \eqn{A.24}
+\end{equation}
+% Source PDF 410
+\origpage{396}%
+Then
+\begin{align*}
+z &= \int (x + y)dx + g(y)\\
+&= \frac{x^2}{2} + xy + g(y).
+\end{align*}
+So
+\begin{align*}
+dz &= xdx + ydx + xdy + g'(y)dy\\
+&= (x + y)dx + [x + g'(y)]dy.
+\end{align*}
+Comparing this with the original differential, we see that $g'(y) = 2y$, so that $g(y) = y^2 + C$. Therefore
+\begin{equation}
+z = \frac{x^2}{2} + xy + y^2 + C. \eqn{A.25}
+\end{equation}
+Alternatively, we could have written
+\begin{equation}
+z = \int_x Ndy + h(x), \eqn{A.26}
+\end{equation}
+which leads to the same result.
+
+What if $dz$ is inexact? Consider the example
+\[
+dz = ydx - xdy,
+\]
+which doesn't satisfy Equation~\er{A.20}, the criterion for exactness. To indicate that $dz$ is not exact, we write
+\[
+\dbar z = ydx - xdy.
+\]
+This cannot be integrated. However, we notice that if we multiply the equation by $1/y^2$, we obtain an exact differential:
+\[
+\frac{\dbar z}{y^2} = \frac{ydx - xdy}{y^2} = d\left(\frac{x}{y}\right).
+\]
+The term $1/y^2$ is known as an \emph{integrating factor.} It can be proved that it is always possible to find an integrating factor for an inexact differential that is a function of two independent variables, and hence to obtain a differential that is integrable. This fact is of great importance in thermodynamics.
+
+% Source PDF 411
+\origpage{397}%
+An integrating factor is not unique; for a given inexact differential, many integrating factors can often be found. The following are all integrating factors for the differential $ydx - xdy$:
+\[
+\frac{1}{y^2},\ \frac{1}{x^2},\ \frac{1}{xy},\ \frac{1}{x^2 + y^2},\ \frac{1}{x^2 - y^2},\ \frac{1}{(x + y)^2},\ \frac{1}{(x - y)^2}.
+\]
+
+A formal method exists for finding an integrating factor $\mu$. Let
+\begin{equation}
+\mu\,\dbar z \equiv dw = \mu Mdx + \mu Ndy. \eqn{A.27}
+\end{equation}
+If $dw$ is exact, then
+\[
+\pd{}{y}(\mu M) = \pd{}{x}(\mu N),
+\]
+or
+\[
+\pd{\mu}{y}M + \mu\pd{M}{y} = \pd{\mu}{x}N + \mu\pd{N}{x}.
+\]
+In general, this cannot be solved for $\mu$. However, suppose that $\mu$ is a function of $x$ only. Then $\partial\mu/\partial y = 0$, and
+\[
+\mu\pd{M}{y} = \od{\mu}{x}N + \mu\pd{N}{x},
+\]
+or
+\[
+\frac{d\mu}{\mu} = \frac{1}{N}\left(\pd{M}{y} - \pd{N}{x}\right)dx.
+\]
+Integrating, and setting the constant of integration equal to zero, we obtain
+\begin{equation}
+\mu = \exp\left[\int\frac{1}{N}\left(\pd{M}{y} - \pd{N}{x}\right)dx\right]. \eqn{A.28}
+\end{equation}
+Note that if the differential is exact to begin with, the integral is zero and $\mu = 1$.
+
+In practice, the formal integration of Equation~\er{A.28} is unnecessary, as we can see from the following example. Let
+\[
+\dbar z = \sin ydx + \cos ydy.
+\]
+% Source PDF 412
+\origpage{398}%
+Then
+\[
+\mu\,\dbar z = \mu\sin ydx + \mu\cos ydy \equiv dw.
+\]
+For exactness,
+\[
+\pd{}{y}(\mu\sin y) = \pd{}{x}(\mu\cos y),
+\]
+or
+\[
+\pd{\mu}{y}\sin y + \mu\cos y = \pd{\mu}{x}\cos y.
+\]
+If $\mu = \mu(x)$, $\partial\mu/\partial y = 0$, and $d\mu/\mu = dx$, or $\mu = e^x$. Thus
+\[
+dw = e^x\sin ydx + e^x\cos ydy.
+\]
+which is exact. If we choose to select $\mu = \mu(y)$, then $\mu = 1/\!\sin y$ and
+\[
+dw = dx + \cot ydy.
+\]
+Thus we have obtained two integrating factors; usually one is easier to calculate than the other.
+
+From this analysis it is evident that the differential $dz = Mdx + Ndy$ is exact if the equivalent statements hold:
+\begin{equation}
+\begin{aligned}
+&\textbf{1.}\quad \pd{M}{y} = \pd{N}{x}\\[1.2ex]
+&\textbf{2.}\quad \oint_C dz = 0\\[1.2ex]
+&\textbf{3.}\quad \int_a^b dz \text{ is independent of the path.}
+\end{aligned}
+\eqn{A.29}
+\end{equation}
+This means that if a problem can be formulated in terms of exact differentials, or differentials made exact through the use of an integrating factor, then the path of integration between the end points is arbitrary, and we are free to select one that leads to a simple evaluation.
+
+In thermodynamics all state variables are, by definition, exact differentials whose integrals are path-independent. However, there exist certain ther%
+% Source PDF 413
+\origpage{399}%
+modynamic quantities such as the differentials of \emph{work} and \emph{heat} whose integrals depend on the path of integration. Thus the search for appropriate integrating factors that allow us to express fundamental relationships in terms of variables of state is an important goal of the mathematical theory.
+
+\problems
+
+\begin{problem}{A-1}
+Test the following differentials for exactness. For the cases in which the differential is exact find the function $z(x, y)$.
+\begin{parts}
+\item $dz = 2x\ln ydx + (x^2/y)dy$.
+\item $dz = (y - 1)dx + (x - 3)dy$.
+\item $dz = (2y^3 - 3x)dx - 4xydy$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{A-2}
+\begin{parts}
+\item Show that $dz = ydx + (x + 2y)dy$ is exact and integrate it to find $z(x, y)$.
+\item Show that $\dbar z = xdx + (x + 2y)dy$ is inexact.
+\item Integrate the two previous differentials counterclockwise around the triangle whose vertices are the three points (0,0), (1,1), and (0,1).
+\end{parts}
+\end{problem}
+
+\begin{problem}{A-3}
+Consider the differential $dz = (2xy - 3)dx + x^2dy$.
+\begin{parts}
+\item Show that $dz$ is an exact differential.
+\item Find $z = z(x, y)$.
+\item Referring to Figure~\fr{A.2}, evaluate the line integral $\int dz$ from (1,0) to (0,1) along\\[.4ex]
+  Path $A$:\enspace lines parallel to the axes;\\
+  Path $B$:\enspace circular arc;\\
+  Path $C$:\enspace straight line diagonal.
+\end{parts}
+\end{problem}
+
+\begin{figure}[htbp]
+\centering
+\input{figures/figA-02}
+\figcaption{A.2}{Paths of integration for Problem~\probr{A-3}.}
+\end{figure}
+
+% Source PDF 414
+\origpage{400}%
+\begin{problem}{A-4}
+In the following cases show that $\dbar z$ is not an exact differential. Find an integrating factor such that $dw \equiv \mu\,\dbar z$ is an exact differential and check that this is so.
+\begin{parts}
+\item $\dbar z = 2y\,dx + 3x\,dy$.
+\item $\dbar z = y\,dx + (2x - y^2)dy$.
+\item $\dbar z = (x^4 + y^4)dx - xy^3dy$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{A-5}
+Find an integrating factor $\mu$ and integrate $dw = \mu\,\dbar z$, where
+\[
+\dbar z = (y\cos^3 x - 1)dx + \sin x\cos^2 x\,dy.
+\]
+\end{problem}

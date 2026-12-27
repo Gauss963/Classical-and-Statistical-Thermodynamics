@@ -1,0 +1,23 @@
+% scan page 407
+\begin{tikzpicture}[scan]
+\draw[axis] (462.3,1666) -- (462.3,1370.6);
+\draw[axis] (462.3,1666) -- (860,1666);
+\foreach \y in {1428,1551} \draw[dashes] (462.3,\y) -- (581,\y);
+\foreach \x in {581,814.7} \draw[dashes] (\x,1551) -- (\x,1666);
+% contour, counterclockwise
+\draw[curve] (581,1551) rectangle (814.7,1428);
+\begin{scope}[curve,-{Latex[length=2.3mm,width=2mm]}]
+\draw (581,1551) -- (708.6,1551);
+\draw (814.7,1551) -- (814.7,1481.4);
+\draw (814.7,1428) -- (688.6,1428);
+\draw (581,1428) -- (581,1500.5);
+\end{scope}
+\node[lab] at (463,1351.5) {$y$};
+\node[lab] at (876,1665.5) {$x$};
+\node[lab] at (445,1429) {$d$};
+\node[lab] at (445.5,1553) {$c$};
+\node[lab] at (776,1406) {$C$};
+\node[lab] at (698,1491.5) {$A$};
+\node[lab] at (581.5,1689.5) {$a$};
+\node[lab] at (817,1686) {$b$};
+\end{tikzpicture}

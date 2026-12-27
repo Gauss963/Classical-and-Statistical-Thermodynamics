@@ -1,0 +1,25 @@
+% scan page 312
+\begin{tikzpicture}[scan]
+  % (a) Einstein model
+  \fill[Fluid] (254.5,1217) rectangle (281,1508);
+  \draw[axis] (123.5,1508) -- (123.5,1170);
+  \draw[axis] (123.5,1508) -- (441,1508);
+  \foreach \x in {254.5,281} {
+    \draw[curve,line cap=butt] (\x,1508) -- (\x,1217) (\x,1211) -- (\x,1193) (\x,1189) -- (\x,1171);
+  }
+  \draw[pointer] plot[smooth] coordinates {(200,1312.5) (219,1317) (235.5,1328) (251.5,1345) (264,1362)} -- (271.5,1374);
+  \node[lab,anchor=east] at (195,1311) {$3N$};
+  \node[lab] at (91,1340) {$g(\nu)$};
+  \node[lab] at (457,1509) {$\nu$};
+  \node[lab] at (279.5,1575) {(a)};
+  % (b) Debye model
+  \fill[Fluid] (578.0,1510.5) .. controls (764.6,1491.8) and (822.2,1314.6) .. (838.0,1243.0) -- (838,1510.5) -- cycle;
+  \draw[axis] (578,1510.5) -- (578,1175);
+  \draw[axis] (578,1510.5) -- (895,1510.5);
+  \draw[curve,line join=miter,miter limit=20] (578.0,1510.5) .. controls (764.6,1491.8) and (822.2,1314.6) .. (838.0,1243.0) -- (838,1510.5);
+  \draw[pointer] plot[smooth] coordinates {(743,1341.5) (756,1344) (769.5,1350) (785.5,1363) (801,1383)} -- (813,1401);
+  \node[lab,anchor=east] at (738,1339.5) {$3N$};
+  \node[lab] at (546,1346) {$g(\nu)$};
+  \node[lab] at (912,1512) {$\nu$};
+  \node[lab] at (733,1576) {(b)};
+\end{tikzpicture}%
