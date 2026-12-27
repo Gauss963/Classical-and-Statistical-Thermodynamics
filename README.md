@@ -64,7 +64,7 @@ The whole book is transcribed. The scan has no title or copyright page; the titl
 - Every chapter, the appendices, the bibliography and the answers were read against the scan twice, the second time by a reader who had not transcribed them, and compared with the scan's OCR text for missing words. The index was read once, then checked against the OCR text and by searching the pages it refers to.
 - Every figure was laid over the scan. Where the scan is tilted, the drawing is upright.
 - Many commas and semicolons in the scan have lost their tails and look like full stops; they were restored from the sense.
-- 57 apparent misprints are kept as printed, each with a § note on its page.
+- 76 apparent misprints are kept as printed, each with a § note on its page.
 - Answers in the back of the book are kept as printed, without notes, even where a recalculation disagrees: 4-1(c), 6-2(a), 7-2, 7-3(c), 7-7 (unit), 7-16, 12-11, 19-7(a) and (c), 20-6. Not every answer was recalculated.
 
 # Classical-and-Statistical-Thermodynamics
