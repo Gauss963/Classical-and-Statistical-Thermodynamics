@@ -1,0 +1,851 @@
+% Source PDF 195
+\chapter{The Kinetic Theory of Gases}\label{ch:11}
+\origpage{181}%
+\begin{opening}
+\opensec{11.1}{Basic Assumptions}
+\opensec{11.2}{Molecular Flux}
+\opensec{11.3}{Gas Pressure and the Ideal Gas Law}
+\opensec{11.4}{Equipartition of Energy}
+\opensec{11.5}{Specific Heat Capacity of an Ideal Gas}
+\opensec{11.6}{Distribution of Molecular Speeds}
+\opensec{11.7}{Mean Free Path and Collision Frequency}
+\opensec{11.8}{Effusion}
+\opensec{11.9}{Transport Processes}
+\end{opening}
+% Source PDF 196
+\origpage{182}%
+% Source PDF 197
+\origpage{183}%
+\sect{Basic Assumptions}{BASIC ASSUMPTIONS}
+
+In the nineteenth century, scientists realized that in order to go beyond the limitations of classical thermodynamics, we must take into account the structure of matter. The recognition that bulk matter is composed of particles led to the kinetic theory, which assumes that atoms and molecules obey the same laws of mechanics that apply to macroscopic systems. This assumption was ultimately challenged by quantum theory and, indeed, statistical thermodynamics is best treated from the quantum mechanical point of view.
+
+Nonetheless, kinetic theory yields far deeper insight into such concepts as pressure, internal energy, and specific heat than classical thermodynamics provides, and is therefore well worth investigating. In addition, it gives an explanation of transport processes such as viscosity, heat conduction, and diffusion that is quite satisfactory for most purposes.
+
+Kinetic theory, as the name implies, is concerned with the motion of molecules rather than the forces between them. It is therefore especially suitable for describing the behavior of gases at relatively low pressures.
+
+The fundamental assumptions of the kinetic theory of gases are:
+
+\begin{enumerate}
+\item \emph{A macroscopic volume contains a large number of molecules.}\\
+What do we mean by this statement? We know that Avogadro's number is
+\[
+N_A = 6.02 \times 10^{26}\unit{molecules\ kilomole^{-1}}
+\]
+and that at standard temperature and pressure (STP), one kilomole of a gas occupies a volume of $22.4\unit{m^3}$. This gives a molecular density of about $3 \times 10^{25}\unit{molecules\ m^{-3}}$ or $3 \times 10^{19}\unit{molecules\ cm^{-3}}$. Even at high vacuums down to $10^{-11}$ atmospheres of pressure, at ordinary temperatures there are still many millions of molecules in each cubic centimeter.
+\item \emph{The separation of molecules is large compared with molecular dimensions and with the range of intermolecular forces.}\par
+% Source PDF 198
+\origpage{184}%
+Take a volume of $22.4\unit{m^3}$, divide it into cubical cells with one molecule in each cell. The volume of each cell (at STP) is $22.4\unit{m^3}/6.02 \times 10^{26} \approx 30 \times 10^{-27}\unit{m^3}$. Thus the distance between molecules in this case is equal to the cube root of this volume, or roughly $3 \times 10^{-9}\unit{m}$. This is a factor of about 10 greater than the diameter of a typical gas molecule.
+
+\vspace{1.2ex}%
+We must also consider the range of the forces of interaction between molecules, which are electrical in nature. The force between two molecules is strong and repulsive at separations approximately equal to the molecular diameter and is associated with the overlap of electron clouds. At greater distances the force is attractive and is due to induced electrical dipoles. The behavior is often characterized by the total potential energy
+\begin{equation}
+V(r) = 4(\Delta E)\left[\left(\frac{d}{r}\right)^{\!12} - \left(\frac{d}{r}\right)^{\!6}\right], \eqn{11.1}
+\end{equation}
+where $\Delta E$ and $d$ are empirically determined parameters. Equation~\er{11.1} is known as the Lennard-Jones, or ``6--12'' potential, and is plotted in Figure~\fr{11.1}. The curve has a minimum at $r/d = 2^{1/6} = 1.12$, where $V(r) = -\Delta E$. To the left of the minimum, the curve is very steep; to the right it is comparatively flat. Typically, $\Delta E$ lies in the range of $2 \times 10^{-4}$~eV to $5 \times 10^{-2}$~eV, and $d$ varies between $2.2 \times 10^{-10}\unit{m}$ and $4.5 \times 10^{-10}\unit{m}$. For molecular separations of an order of magnitude greater, the interaction force is evidently negligibly small.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-01}
+\figcaption{11.1}{Variation of the intermolecular potential $V(r)$ with the intermolecular distance $r$ for a pair of gas molecules.}
+\end{figure}
+
+\vspace{1.2ex}%
+In a liquid or solid, the molecules have nearest neighbors at a distance $r$ only slightly greater than $d$. Thus there is substantial interaction between them. In contrast, the molecules of a gas under normal conditions are most of the time traveling freely through space. An ideal gas is a good
+% Source PDF 199
+\origpage{185}%
+approximation at these low densities; dry air at STP deviates from the ideal gas law by less than 0.1 percent. For high density gases, on the other hand, it is essential to include the intermolecular forces, as is done in the van der Waals model.
+\item \emph{No forces exist between molecules except those associated with collisions.}\\
+That is, molecules move in straight-line paths between collisions with constant velocities. Each molecule moves forever in a zigzag path, for it collides many million times per second with other molecules of the gas or with the molecules that make up the walls of the container. These collisions are so brief that in our analysis we entirely ignore their duration. Furthermore, the distance a molecule moves between collisions can lie between zero and thousands of times the molecular diameter. However, the very short and very long distances are unusual. The \emph{average} distance between collisions is called the \emph{mean free path.} In oxygen at STP, the mean free path is about $10^{-7}\unit{m}$.
+\item \emph{The collisions are elastic.}\\
+Both momentum and mechanical energy are conserved in the collision process.
+\item \emph{The molecules are uniformly distributed within a container.}
+\item \emph{The directions of the velocities of the molecules are uniformly distributed.}
+\end{enumerate}
+
+The last two assumptions characterize the randomness of the motion. The basic idea of kinetic theory is that the molecules of the gas are moving rapidly and randomly, colliding with each other and with the walls of the container, thereby creating a pressure due to their countless impacts. We are concerned with a gas that is in thermal equilibrium at a fixed temperature and in mechanical equilibrium with the walls. It follows from these assumptions that the average molecular speed and the probability distribution of speeds are unchanging.
+
+Let $f(v)dv$ be the fractional number of molecules in the speed range $v$ to $v + dv$. The probability density function $f(v)$ has the dimensions of $v^{-1}$ since
+\[
+\int_0^\infty f(v)dv = 1.
+\]
+The mean speed is given by
+\begin{equation}
+\overline{v} \equiv \int_0^\infty vf(v)dv, \eqn{11.2}
+\end{equation}
+and the mean square speed is
+\begin{equation}
+\overline{v^2} \equiv \int_0^\infty v^2f(v)dv. \eqn{11.3}
+\end{equation}
+% Source PDF 200
+\origpage{186}%
+The square root of $\overline{v^2}$ is called the \emph{root mean square} or \emph{rms} speed:
+\begin{equation}
+v_{\mathit{rms}} \equiv \sqrt{\overline{v^2}}. \eqn{11.4}
+\end{equation}
+The $n$th moment of the distribution is defined as
+\[
+\overline{v^n} \equiv \int_0^\infty v^nf(v)dv.
+\]
+We shall also be interested in the most probable speed, obtained by differentiating $f(v)$ and setting the derivative equal to zero. The speed distribution will be derived in Section~\sr{11.6}. We can develop the fundamental aspects of the kinetic theory, however, without knowing the exact form of the distribution function.
+
+\sect{Molecular Flux}{MOLECULAR FLUX}
+
+In many applications of kinetic theory, we need to know the molecular flux, the number of molecules striking a unit area per unit time. Consider a slanting cylinder of slant height $vdt$ at angle $\theta$ measured with respect to the normal to the elementary area $dA$ (Figure~\fr{11.2}). We want to find the number of molecules that strike the area $dA$ in time $dt$.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-02}
+\figcaption{11.2}{Slant cylinder geometry used to calculate the number of molecules that strike the area $dA$ in time $dt$.}
+\end{figure}
+
+% Source PDF 201
+\origpage{187}%
+We define $\underline{\underline{n}} \equiv N/V$, the number of molecules per unit volume. Now, the number of molecules with speeds $v$ to $v + dv$ in the cylinder is $\underline{\underline{n}}f(v)dv \times \text{(volume of the cylinder)}$. Since the volume of the cylinder is $(dA\cos\theta)(vdt)$, the number of molecules with speeds $v$ to $v + dv$ in the cylinder is $\underline{\underline{n}}\,v\,f(v)\,dv\cos\theta\,dA\,dt$. Only a few of these molecules are traveling toward $dA$. Let the velocity of each molecule be represented by a vector, and imagine that all the velocity vectors are moved parallel to themselves to a common origin (Figure~\fr{11.3}). Assumption 6 states that the head ends are distributed uniformly in a spherical shell of radius $v$ and thickness $dv$. The element of area of the surface of this sphere is
+\[
+d\sigma = v^2\sin\theta\,d\theta\,d\phi,
+\]
+with
+\[
+\int_{\text{sphere}} d\sigma = 4\pi v^2.
+\]
+Therefore, the fraction of the total number of molecules with angular distributions $\theta$ to $\theta + d\theta$, $\phi$ to $\phi + d\phi$, is
+\[
+\frac{d\sigma}{\displaystyle\int_{\text{sphere}} d\sigma} = \frac{\sin\theta\,d\theta\,d\phi}{4\pi}.
+\]
+The number of molecules in the cylinder at time $t$ traveling with speeds $v$ to $v + dv$ \emph{toward} $dA$ (i.e., the $\theta$, $\phi$ molecules) is
+\begin{equation}
+dN = \underline{\underline{n}}v\,f(v)dv\cos\theta\,dA\,dt\,\frac{\sin\theta\,d\theta\,d\phi}{4\pi}. \eqn{11.5}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-03}
+\figcaption{11.3}{(a) Randomly oriented molecular velocities; (b) the same vectors referred to a common origin.}
+\end{figure}
+
+% Source PDF 202
+\origpage{188}%
+\noindent The corresponding particle flux is, by definition,
+\begin{equation}
+d\Phi = \frac{dN}{dA\,dt}. \eqn{11.6}
+\end{equation}
+Substituting Equation~\er{11.5} in Equation~\er{11.6} and integrating, we obtain
+\begin{equation}
+\Phi = \frac{\underline{\underline{n}}}{4\pi}\int_0^\infty vf(v)\,dv\int_0^{\pi/2}\sin\theta\cos\theta\,d\theta\int_0^{2\pi}d\phi, \eqn{11.7}
+\end{equation}
+or
+\begin{equation}
+\Phi = \frac{1}{4}\underline{\underline{n}}\overline{v}, \eqn{11.8}
+\end{equation}
+where $\overline{v}$ is the mean speed, defined in Equation~\er{11.2}.
+
+\sect{Gas Pressure and the Ideal Gas Law}{GAS PRESSURE AND THE IDEAL GAS LAW}
+
+Next we consider a single molecule colliding with a surface. The normal component of the change of momentum is (Figure~\fr{11.4})
+\[
+mv\cos\theta - (-mv\cos\theta) = 2mv\cos\theta.
+\]
+The change of momentum $dp$ produced by all the molecules with speeds $v$ to $v + dv$ traveling toward an element of the surface $dA$ in time $dt$ is
+\begin{align*}
+dp &= \int 2mv\cos\theta\,dN\\
+ &= \int\!\!\int\!\!\int 2\,mv\cos\theta\cdot\underline{\underline{n}}vf(v)dv\cos\theta\,dA\,dt\cdot\frac{\sin\theta\,d\theta\,d\phi}{4\pi}\\
+ &= \frac{\underline{\underline{n}}m\,dA\,dt}{2\pi}\int_0^\infty v^2f(v)dv\int_0^{\pi/2}\sin\theta\cos^2\theta\,d\theta\int_0^{2\pi}d\phi\\
+ &= \frac{1}{3}\underline{\underline{n}}m\overline{v^2}\,dA\,dt.
+\end{align*}
+From Newton's second law and the definition of the pressure $P$, we know that
+\[
+\frac{dp}{dAdt} = P,
+\]
+% Source PDF 203
+\origpage{189}%
+so that
+\begin{equation}
+P = \frac{1}{3}\underline{\underline{n}}m\overline{v^2}. \eqn{11.9}
+\end{equation}
+We note that $\underline{\underline{n}}m = Nm/V$. Then
+\begin{equation}
+PV = \frac{1}{3}\,Nm\overline{v^2} = \frac{2}{3}\left(\frac{1}{2}Nm\overline{v^2}\right). \eqn{11.10}
+\end{equation}
+The right-hand side is two-thirds of the average translational kinetic energy of the molecules of the gas.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-04}
+\figcaption{11.4}{Change in momentum of a molecule striking a surface element $dA$.}
+\end{figure}
+
+Equation~\er{11.10} is highly suggestive of the ideal gas law
+\begin{equation}
+PV = nRT. \eqn{11.11}
+\end{equation}
+The number of kilomoles is simply related to $N$:
+\[
+n = \text{no.\ of kilomoles} = \frac{\text{no.\ of molecules}}{\text{no.\ of molecules kilomole}^{-1}} = \frac{N}{N_A},
+\]
+where $N_A$ is Avogadro's number. Thus
+\begin{equation}
+PV = NkT, \eqn{11.12}
+\end{equation}
+where
+\[
+k = \frac{R}{N_A} = \frac{8.31 \times 10^3\unit{J\ kilomole^{-1}\ K^{-1}}}{6.02 \times 10^{26}\unit{molecules\ kilomole^{-1}}} = 1.38 \times 10^{-23}\unit{JK^{-1}}.
+\]
+Here $k$ is Boltzmann's constant; it is the ratio of two universal constants and is therefore also a universal constant. We see that Equation~\er{11.12} will agree
+% Source PDF 204
+\origpage{190}%
+with Equation~\er{11.10}, the result we derived from kinetic theory, if we make the association
+\[
+NkT = \frac{1}{3}Nm\overline{v^2},
+\]
+or
+\begin{equation}
+\frac{3}{2}kT = \frac{1}{2}m\overline{v^2}. \eqn{11.13}
+\end{equation}
+Thus, the theory has provided a statistical interpretation of the absolute temperature of a dilute gas---namely, the temperature is proportional to the average kinetic energy of a molecule. The result is one of the great insights given to us by the kinetic theory.
+
+From Equation~\er{11.13} it is apparent that the mean kinetic energy is independent of the pressure, the volume, or the molecular species. At a given temperature, the mean kinetic energies of different gases are all the same.
+
+It is instructive to note that at room temperature (293~K),
+\begin{equation}
+\frac{3}{2}kT = 6.06 \times 10^{-21}\unit{J} = 0.038\unit{eV}. \eqn{11.14}
+\end{equation}
+We can compare this energy with $\Delta E$, the depth of the potential ``well'' discussed at the beginning of the chapter. There we observed that $\Delta E$ has a magnitude ranging from about 0.0002~eV to 0.05~eV.
+
+\sect{Equipartition of Energy}{EQUIPARTITION OF ENERGY}
+
+Let the molecular velocity have components ($v_x$, $v_y$, $v_z$). Then
+\[
+\overline{v^2} = \overline{v_x^2} + \overline{v_y^2} + \overline{v_z^2},
+\]
+since taking an average is a linear operation. By assumption, there are no preferred directions, so
+\[
+\overline{v_x^2} = \overline{v_y^2} = \overline{v_z^2} = \frac{1}{3}\overline{v^2}.
+\]
+Thus the mean kinetic energy per molecule associated with any one component---the $x$-component, for example---is
+\[
+\frac{1}{2}m\overline{v_x^2} = \frac{1}{6}m\overline{v^2} = \frac{1}{2}kT.
+\]
+% Source PDF 205
+\origpage{191}%
+since
+\begin{equation}
+\frac{1}{2}m\overline{v^2} = \frac{3}{2}kT. \eqn{11.15}
+\end{equation}
+It follows that the average translational kinetic energy associated with each component of velocity is one-third the total and has a magnitude of $kT/2$. Each component represents a \emph{degree of freedom} $f$ of a mechanical system. An atom or a monatomic molecule, for example, has three translational degrees of freedom so that $f = 3$.
+
+A diatomic molecule is modeled as two masses connected by a spring. As such, it has seven degrees of freedom: three translational, two rotational, and two vibrational. There are two rotational degrees of freedom, because two angles are needed to specify the orientation of an axially symmetric molecule. The vibrational motion is represented by a one-dimensional harmonic oscillator. For simple harmonic motion, the energy is partly kinetic and partly potential; the average values of the two are equal, and both are expressible as quadratic forms. Thus these are two vibrational degrees of freedom.
+
+The equipartition theorem (proved in Chapter~\chr{14}) states that (1)~there is one degree of freedom associated with every form of energy expressible in quadratic form, and (2)~the mean value of the energy of a molecule corresponding to each degree of freedom is $kT/2$. Thus the total average energy of a molecule $\overline{\varepsilon}$ is $f\,kT/2$. It follows that the internal energy of a gas must be the total average energy of its $N$ molecules. That is,
+\begin{equation}
+U = N\overline{\varepsilon} = \frac{f}{2}NkT = \frac{f}{2}nRT, \eqn{11.16}
+\end{equation}
+or
+\begin{equation}
+u = \frac{U}{n} = \frac{f}{2}RT. \eqn{11.17}
+\end{equation}
+
+\sect{Specific Heat Capacity of an Ideal Gas}{SPECIFIC HEAT CAPACITY OF AN IDEAL GAS}
+
+For a reversible process, the specific heat capacity at constant volume is given by
+\[
+c_v = \pdc{u}{T}{v}.
+\]
+From Equation~\er{11.17}, this gives
+\[
+c_v = \od{}{T}\left(\frac{f}{2}RT\right) = \frac{f}{2}R.
+\]
+% Source PDF 206
+\origpage{192}%
+Mayer's equation for an ideal gas is $c_P = c_v + R$. Hence,
+\[
+c_P = \frac{f}{2}R + R = \left(\frac{f + 2}{2}\right)R,
+\]
+and the ratio of specific heats is
+\[
+\gamma = \frac{c_P}{c_v} = \frac{f + 2}{f}.
+\]
+For a monatomic gas,
+\[
+f = 3, \quad c_v = \frac{3}{2}R, \quad c_P = \frac{5}{2}R, \quad \gamma = \frac{5}{3} = 1.67.
+\]
+These results are in good agreement with measured values at temperatures in the vicinity of room temperature (Table~\tr{11.1}).
+
+\begin{table}[htbp]\centering
+\begin{minipage}{.66\linewidth}
+\tabcaption{11.1}{Ratio of specific heat capacities of various gases at temperatures close to room temperature. The values are obtained by measuring the velocity of sound in the gas.}
+\small
+\begin{tabular*}{\linewidth}{@{\hspace{1em}\extracolsep{\fill}}cccccc@{\hspace{1em}}}
+\toprule
+Gas & $\gamma$ & Gas & $\gamma$ & Gas & $\gamma$\\
+\midrule
+He & 1.66 & $\mathrm{H_2}$ & 1.40 & $\mathrm{CO_2}$ & 1.29\\
+Ne & 1.64 & $\mathrm{O_2}$ & 1.40 & $\mathrm{NH_3}$ & 1.33\\
+Ar & 1.67 & $\mathrm{N_2}$ & 1.40 & $\mathrm{CH_4}$ & 1.30\\
+Kr & 1.69 & CO & 1.42 & Air & 1.40\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{table}
+
+For a diatomic gas,
+\[
+f = 7, \quad c_v = \frac{7}{2}R, \quad c_P = \frac{9}{2}R, \quad \gamma = \frac{9}{7} = 1.28.
+\]
+Here the agreement is poor; the number of degrees of freedom is too large. We try
+\[
+f = 5, \quad c_v = \frac{5}{2}R, \quad c_P = \frac{7}{2}R, \quad \gamma = \frac{7}{5} = 1.40.
+\]
+Good agreement is obtained with this adjustment. Evidently, near room temperature the rotational degrees of freedom \emph{or} the vibrational degrees of freedom are excited, but \emph{not both.} Maxwell considered the resolution of this question the most pressing challenge confronting the kinetic theory. It took statistical thermodynamics to provide the final answer (see Chapter~\chr{15}).
+
+% Source PDF 207
+\origpage{193}%
+Two other observations are noteworthy. For large molecules, $f$ will be large and $\gamma \rightarrow 1$. In general,
+\[
+1 \leq \gamma \leq 1.67,
+\]
+in pretty fair agreement with experimental results.
+
+The kinetic theory predicts that $c_v$ and $c_P$ are constants for an ideal gas. We have seen that this is not true at low temperatures when both must approach zero. Kinetic theory, which is a classical theory, is incapable of accounting for this behavior. A quantum mechanical description is required.
+
+\sect{Distribution of Molecular Speeds}{DISTRIBUTION OF MOLECULAR SPEEDS}
+
+We have yet to derive the probability distribution of molecular speeds from which various averages can then be found. In Chapter~\chr{14}, the so-called Maxwell-Boltzman\ednote{``Boltzman,'' here and in several places below, is a misprint for ``Boltzmann.''} distribution will be determined from a knowledge of the distribution of particles among energy levels. We include here a more physically satisfying derivation that makes reference to the molecular collisions through which the speed distribution is maintained.\fn{See, for example, \emph{Thermal Physics}, by M. Sprackling, American Institute of Physics, New York, 1991.}
+
+In a dilute gas, it is reasonable to assume that collisions are binary events, involving only two molecules. Simultaneous collisions of more than two molecules are exceedingly rare. In a binary collision, the velocity of particle 1 is changed from $\boldsymbol{v}_1$ to $\boldsymbol{v}'_1$ and the velocity of particle 2 is changed from $\boldsymbol{v}_2$ to $\boldsymbol{v}'_2$. (Here we use boldface symbols to denote vectors.) For identical point masses, conservation of momentum implies coplanar collisions, with
+\begin{equation}
+\boldsymbol{v}_1 + \boldsymbol{v}_2 = \boldsymbol{v}'_1 + \boldsymbol{v}'_2. \eqn{11.18}
+\end{equation}
+The assumptions of kinetic theory ensure that under equilibrium conditions, for each binary collision there is an inverse collision in which the original velocities are restored (Figure~\fr{11.5}). The velocity vectors are collinear with the original set.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-05}
+\figcaption{11.5}{(a) A binary molecular collision; (b) the corresponding inverse collision.}
+\end{figure}
+
+If we let $F(\boldsymbol{v})\,d\boldsymbol{v}$ be the number of molecules with velocities in the range $\boldsymbol{v}$ to $\boldsymbol{v} + d\boldsymbol{v}$, then the number of collisions occurring between molecules 1 and 2 per unit time will be $aF(\boldsymbol{v}_1)\,F(\boldsymbol{v}_2)$, where $a$ is a constant of proportionality.
+
+For the inverse collisions, the number will be $a'F(\boldsymbol{v}'_1)F(\boldsymbol{v}'_2)$. Because the velocity distribution is unchanged by the total of all the elastic collisions, the two rates must be the same. Also, the collisions will be completely equivalent when viewed in a center of mass frame of reference, so $a = a'$. Thus
+% Source PDF 208
+\origpage{194}%
+\[
+F(\boldsymbol{v}_1)F(\boldsymbol{v}_2) = F(\boldsymbol{v}'_1)F(\boldsymbol{v}'_2),
+\]
+or
+\begin{equation}
+\ln F(\boldsymbol{v}_1) + \ln F(\boldsymbol{v}_2) = \ln F(\boldsymbol{v}'_1) + \ln F(\boldsymbol{v}'_2). \eqn{11.19}
+\end{equation}
+Since kinetic energy is conserved and $\boldsymbol{v} \cdot \boldsymbol{v} = |v|^2 = v^2$, we also have
+\begin{equation}
+v_1^2 + v_2^2 = v_1^{\prime2} + v_2^{\prime2}. \eqn{11.20}
+\end{equation}
+The functional relation of Equation~\er{11.19}, with the constraint of Equation~\er{11.20}, can be solved by inspection.\fn{The solution can also be found by the method of Lagrange multipliers, discussed in Chapter~\chr{13}.} A solution is
+\begin{equation}
+F(\boldsymbol{v}) = A\exp(-\alpha\boldsymbol{v} \cdot \boldsymbol{v}), \eqn{11.21}
+\end{equation}
+where $A$ and $\alpha$ are constants. This is the Maxwell-Boltzman \emph{velocity} distribution. To obtain a \emph{speed} distribution, we let $N(v)dv$ be the number of molecules whose speeds lie in the range $v$ to $v + dv$, irrespective of direction. As in Figure~\fr{11.3}, we can visualize the velocity vectors as displaced parallel to themselves with their ends at a common point. Since the directions are random, the velocity distribution has spherical symmetry. Therefore $N(v)dv$ is the number
+% Source PDF 209
+\origpage{195}%
+of velocity vectors whose tips lie within the spherical shell between radii $v$ and $v + dv$. It follows that
+\begin{equation}
+N(v)dv = 4\pi v^2F(v)dv = 4\pi v^2Ae^{-\alpha v^2}\,dv. \eqn{11.22}
+\end{equation}
+The constants $A$ and $\alpha$ can be found from two conditions. The total number of particles $N$ is given by
+\begin{equation}
+N = \int_0^\infty N(v)dv, \eqn{11.23}
+\end{equation}
+and the total energy of the molecules in the container is
+\begin{equation}
+\frac{3}{2}NkT = \frac{1}{2}m\int_0^\infty v^2N(v)dv. \eqn{11.24}
+\end{equation}
+To determine $\alpha$ we can divide Equation~\er{11.24} by Equation~\er{11.23} and use Equation~\er{11.22}. The result is
+\begin{equation}
+\frac{3kT}{m} = \frac{\displaystyle\int_0^\infty v^2N(v)dv}{\displaystyle\int_0^\infty N(v)dv}
+ = \frac{\displaystyle\int_0^\infty v^4e^{-\alpha v^2}dv}{\displaystyle\int_0^\infty v^2e^{-\alpha v^2}dv}
+ = \frac{\dfrac{3\sqrt{\pi}}{8\alpha^{5/2}}}{\dfrac{\sqrt{\pi}}{4\alpha^{3/2}}} = \frac{3}{2\alpha}. \eqn{11.25}
+\end{equation}
+(The values of the definite integrals are given in Appendix~\chr{D}.) Thus, $\alpha = m/2kT$.
+
+The constant $A$ can be then found from Equation~\er{11.23}:
+\begin{equation}
+N = \int_0^\infty N(v)dv = 4\pi A\int_0^\infty v^2e^{-\alpha v^2}dv = 4\pi A\left(\frac{\sqrt{\pi}}{4\alpha^{3/2}}\right). \eqn{11.26}
+\end{equation}
+Hence
+\begin{equation}
+A = \left(\frac{\alpha}{\pi}\right)^{\!3/2}N = \left(\frac{m}{2\pi kT}\right)^{\!3/2}N. \eqn{11.27}
+\end{equation}
+Finally,
+\begin{equation}
+N(v)dv = 4\pi N\left(\frac{m}{2\pi kT}\right)^{\!3/2}v^2e^{-mv^2/2kT}\,dv. \eqn{11.28}
+\end{equation}
+The function $N(v)$ is shown schematically in Figure~\fr{11.6}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-06}
+\figcaption{11.6}{Graph of the Maxwell speed distribution for three temperatures: $T_3 > T_2 > T_1$.}
+\end{figure}
+
+% Source PDF 210
+\origpage{196}%
+If we divide Equation~\er{11.28} by $N$, we normalize $N(v)$ and obtain a probability density function $f(v) = N(v)/N$ that can then be used to obtain some useful average values. As noted in Section~\sr{11.1}, the definition of the mean value of $v^n$ is
+\[
+\overline{v^n} = \int_0^\infty v^nf(v)dv,
+\]
+where $f(v)$ is the probability density function. Three speeds that characterize the Maxwell-Boltzmann distribution are of special importance:
+
+\begin{enumerate}
+\item \emph{Mean speed:}
+\begin{align}
+\overline{v} &= \frac{1}{N}\int_0^\infty vN(v)dv \notag\\
+ &= 4\pi\left(\frac{m}{2\pi kT}\right)^{\!3/2}\int_0^\infty v^3e^{-\alpha v^2}dv, \notag\\
+ &= \left(\frac{8kT}{\pi m}\right)^{\!1/2} = 1.596\left(\frac{kT}{m}\right)^{\!1/2}. \eqn{11.29}
+\end{align}
+\item \emph{Root mean square speed:}\\
+The mean square speed is given by
+\begin{align*}
+\overline{v^2} &= \frac{1}{N}\int_0^\infty v^2N(v)dv\\
+ &= 4\pi\left(\frac{m}{2\pi kT}\right)^{\!3/2}\int_0^\infty v^4e^{-\alpha v^2}dv\\
+ &= \left(\frac{3kT}{m}\right).
+\end{align*}
+% Source PDF 211
+\origpage{197}%
+The root mean square (rms) speed is, then,
+\begin{equation}
+v_{\mathit{rms}} \equiv \sqrt{\overline{v^2}} = \left(\frac{3kT}{m}\right)^{\!1/2} = 1.732\left(\frac{kT}{m}\right)^{\!1/2}. \eqn{11.30}
+\end{equation}
+\item \emph{Most probable speed:}\\
+This is the value $v_m$ for which $N(v)/N$ is a maximum, or for which
+\[
+\od{}{v}(v^2e^{-\alpha v^2}) = 0, \quad \alpha = \frac{m}{2kT}.
+\]
+\end{enumerate}
+The derivative is zero for $v = (1/\alpha)^{1/2}$, which yields
+\begin{equation}
+v_m = \left(\frac{2kT}{m}\right)^{\!1/2} = 1.414\left(\frac{kT}{m}\right)^{\!1/2}. \eqn{11.31}
+\end{equation}
+It is evident that (Figure~\fr{11.7})
+\begin{align}
+v_m : \overline{v} : v_{\mathit{rms}} &= 1.414 : 1.596 : 1.732 \notag\\
+ &= 1 : 1.128 : 1.225. \eqn{11.32}
+\end{align}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-07}
+\figcaption{11.7}{The Maxwell-Boltzmann speed distribution function at a particular temperature showing the most probable speed $v_m$, the mean speed $\overline{v}$, and the root mean square speed $v_{\mathit{rms}}$.}
+\end{figure}
+
+For a nitrogen molecule ($m = 4.65 \times 10^{-26}$~kg) at $T = 273$~K, $v_{\mathit{rms}} = 493\unit{ms^{-1}}$, which is slightly greater than the speed of a sound wave in nitrogen gas. Numerical values of the mean speed and root mean square speed for various gases are given in Table~\tr{11.2}.
+
+% Source PDF 212
+\origpage{198}%
+\begin{table}[htbp]\centering
+\begin{minipage}{.36\linewidth}
+\tabcaption{11.2}{Molecular Speeds at 273~K, in $\mathrm{ms^{-1}}$}
+\small
+\begin{tabular*}{\linewidth}{@{\hspace{1em}\extracolsep{\fill}}lcc@{\hspace{1em}}}
+\toprule
+Gas & $\overline{v}$ & $v_{\mathit{rms}}$\\
+\midrule
+$\mathrm{H_2}$ & 1690 & 1840\\
+He & 1210 & 1310\\
+$\mathrm{H_2O}$ & \phantom{0}570 & \phantom{0}620\\
+Ne & \phantom{0}530 & \phantom{0}580\\
+$\mathrm{N_2}$ & \phantom{0}450 & \phantom{0}490\\
+$\mathrm{O_2}$ & \phantom{0}420 & \phantom{0}460\\
+Ar & \phantom{0}400 & \phantom{0}430\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{table}
+
+There are other speed distributions of less interest to us; one is the number of particles whose $x$-component of velocity lies in the range $v_x$ \emph{to} $v_x + dv_x$ regardless of the values of the other components:
+\begin{equation}
+N(v_x)dv_x = N\left(\frac{m}{2\pi kT}\right)^{\!1/2}e^{-m{v_x}^2/2kT}\,dv_x. \eqn{11.33}
+\end{equation}
+(Figure~\fr{11.8}). Clearly, $\overline{v}_x = \overline{v}_y = \overline{v}_z$ since the velocity \emph{directions} are assumed to be uniformly distributed over all angles in space.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-08}
+\figcaption{11.8}{The Maxwell-Boltzman distribution function for the $x$-component of velocity for three temperatures: $T_3 > T_2 > T_1$. (The distributions for the $y$- and $z$-components are identical with this distribution.)}
+\end{figure}
+
+\sect{Mean Free Path and Collision Frequency}{MEAN FREE PATH AND COLLISION FREQUENCY}
+
+We are interested in how far the molecules of a gas travel between collisions and how often they undergo collisions. These concepts are called, respectively, the mean free path $\ell$ and the collision frequency $f_c$.
+
+Suppose that the radius of a molecule of the gas is $R$. Then a collision occurs when one molecule approaches another within a center-to-center distance $2R$. In time $t$, a moving molecule sweeps out a cylindrical ``exclusion'' volume of length $\overline{v}t$ and cross-sectional area $\sigma = \pi(2R)^2$ (Figure~\fr{11.9}). If the neighboring molecules were at rest, the number of molecules with centers in this volume would be $\underline{\underline{n}}\sigma\overline{v}t$ and the mean free path would therefore be
+\[
+\ell = \frac{\overline{v}t}{\underline{\underline{n}}\sigma\overline{v}t} = \frac{1}{\underline{\underline{n}}\sigma}.
+\]
+This answer is only approximately correct because we have used the mean speed $\overline{v}$ for all the molecules instead of performing an integration over the Maxwell-Boltzman speed distribution. If that is done, and the most probable
+% Source PDF 213
+\origpage{199}%
+speed is used in place of $\overline{v}$, then
+\begin{equation}
+\ell = \frac{1}{\sqrt{\dfrac{8}{\pi}}\,\underline{\underline{n}}\sigma}, \eqn{11.34}
+\end{equation}
+which is the correct expression for the mean free path. The corresponding collision frequency is
+\begin{equation}
+f_c = \frac{v_m}{\ell} = \sqrt{\frac{8}{\pi}}\,v_m\underline{\underline{n}}\sigma. \eqn{11.35}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-09}
+\figcaption{11.9}{Exclusion volume swept out in time t by a particle of radius $R$ traveling with average speed $\overline{v}$.}
+\end{figure}
+
+Note that the mean free path is independent of the molecular speed and therefore of temperature. Since the number of molecules per unit volume $\underline{\underline{n}}$ is directly proportional to the pressure, the mean free path increases as the pressure decreases. For an oxygen molecule, $2R \approx 3.6 \times 10^{-10}\unit{m}$. Under standard temperature and pressure, $\underline{\underline{n}} = 2.7 \times 10^{25}\unit{m^{-3}}$ and $v_m = 370\unit{ms^{-1}}$. Thus
+\[
+\ell \approx 5.7 \times 10^{-8}\unit{m}
+\]
+and
+\[
+f_c \approx 6.5 \times 10^9\unit{s^{-1}}.
+\]
+The average time between collisions, the reciprocal of the collision frequency, is approximately $1.5 \times 10^{-10}\unit{s}$. Note that $\ell$ is the order of $300R$, validating our kinetic theory assumption that the separation of molecules is large compared with molecular dimensions.
+
+% Source PDF 214
+\origpage{200}%
+The actual distance that a molecule will travel between collisions is subject to a large statistical variation, independent of time. Let the probability that a collision will occur in a distance $dx$ be $\alpha dx$. Then the probability that a collision will \emph{not} occur when the molecule travels a distance $dx$ will be $1 - \alpha dx$. If $p(x)$ is the probability that a molecule will travel a finite distance $x$ before making a collision, then $p(x)(1 - \alpha dx)$ is the probability that a molecule will travel a distance $x + dx$ before experiencing a collision. Thus
+\[
+p(x + dx) = p(x)(1 - \alpha dx).
+\]
+Expanding $p(x + dx)$ in a Taylor series and retaining the first two terms, we have
+\[
+p(x) + \od{p(x)}{x}dx = p(x) - \alpha p(x)dx,
+\]
+or
+\[
+\od{p(x)}{x} = -\alpha p(x).
+\]
+Integrating, we obtain
+\[
+p(x) = Ae^{-\alpha x},
+\]
+where $A$ is a constant. Since $p(0)$ must be unity, $A = 1$ and
+\[
+p(x) = e^{-\alpha x}.
+\]
+
+To determine the mean free path, we need the probability density function $f(x)$ associated with the probability $p(x)$. Because $p(x) = \int f(x)dx$, it follows that $f(x) = |dp(x)/dx| = \alpha e^{-\alpha x}$, since $f(x)$ must be positive. Then
+% Source PDF 215
+\origpage{201}%
+\[
+\ell \equiv \overline{x} = \int_0^\infty xf(x)dx = \alpha\int_0^\infty xe^{-\alpha x}dx = \frac{1}{\alpha},
+\]
+so that
+\begin{equation}
+p(x) = e^{-x/\ell}. \eqn{11.36}
+\end{equation}
+
+The probability $p(x)$ can be interpreted as the ratio $N/N_0$, where $N_0$ is the initial number of particles in a molecular beam, and $N$ is the number of particles remaining in the beam after a distance $x$. Figure~\fr{11.10} is a graph of this so-called ``survival equation.'' We see that the fraction of molecules with free paths longer than $\ell$ is $e^{-1}$ or 37 percent, while the fraction with free paths shorter than the mean is 63 percent. Equation~\er{11.36} shows how a beam of particles is attenuated due to collisions as it passes through a low density gas. Use of this curve is independent of the starting point: the probability of a collision in a length $\ell$ is independent of where the last collision occurred.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-10}
+\figcaption{11.10}{Graph of the survival equation.}
+\end{figure}
+
+\sect{Effusion}{EFFUSION}
+
+If a container of gas, surrounded by a vacuum, has a small hole in its wall, the contained gas will leak through the hole into the surrounding space. If the hole is sufficiently small, the equilibrium state of the gas in the container will not be appreciably affected. In that case, the number of molecules escaping through the hole will be the same as the number that would impinge upon the area of the hole if the latter were not present. The emergence of molecules through the hole is a process known as \emph{effusion.}
+
+How small must the hole be? Molecules move unimpeded through a distance approximately equal to the mean free path $\ell$. Thus the density of molecules at a given point is maintained by the flow of molecules from the surface
+% Source PDF 216
+\origpage{202}%
+of an imagined sphere of radius $\ell$ and area $4\pi\ell^2$. If the flow from the area $A$ of a circular hole is to be cut off without making much of a difference to the molecular density at the center of the sphere, then $A \ll 4\pi\ell^2$. Let the diameter of the hole be $D$. Then $\pi D^2/4 \ll 4\pi\ell^2$, or $D^2 \ll 16\ell^2$. We may interpret this somewhat arbitrarily as $D^2 < 0.16\ell^2$ or $D < 0.4\ell$. At room temperature and atmospheric pressure, $\ell \approx 10^{-7}\unit{m}$. Thus, the opening must be extremely small if the state of the gas in the container is to remain virtually undisturbed. Since the mean free path is inversely proportional to the pressure, it follows that there is an upper limit to the pressure for which effusion occurs. Effusion is essentially a low pressure phenomenon.
+
+In Section~\sr{11.2} we found that the number of molecules with speeds in the range $v$ to $v + dv$ that strike a surface, per unit area and per unit time, is
+\begin{equation}
+\Phi_vdv = \frac{1}{4}\,v\underline{\underline{n}}_vdv. \eqn{11.37}
+\end{equation}
+Here $\underline{\underline{n}}_vdv$ is the number of molecules per unit volume with speeds between $v$ and $v + dv$. Assuming that the molecules have a Maxwell-Boltzman speed distribution, we know that
+\begin{equation}
+\underline{\underline{n}}_vdv = 4\pi\underline{\underline{n}}\left(\frac{m}{2\pi kT}\right)^{\!3/2}v^2e^{-mv^2/2kT}\,dv. \eqn{11.38}
+\end{equation}
+Substituting this in Equation~\er{11.37}, we have
+\begin{equation}
+\Phi_vdv = \pi\underline{\underline{n}}\left(\frac{m}{2\pi kT}\right)^{\!3/2}v^3e^{-mv^2/2kT}\,dv. \eqn{11.39}
+\end{equation}
+This is the number of molecules that escape through the hole in the container wall that have speeds from $v$ to $v + dv$, per unit area and per unit time.
+
+We wish to determine the mean speed $\overline{v}_e$ of escaping molecules. Following the usual procedure, we multiply $v$ by $\Phi_vdv$, integrate over all possible values of $v$, and divide by the integral of $\Phi_vdv$. The last step is necessary to ensure that the weighting function used in calculating the mean value is a true probability density function. Thus
+\[
+\overline{v}_e = \frac{\displaystyle\int_0^\infty v\Phi_vdv}{\displaystyle\int_0^\infty\Phi_vdv}
+ = \frac{\displaystyle\int_0^\infty v^4e^{-mv^2/2kT}\,dv}{\displaystyle\int_0^\infty v^3e^{-mv^2/2kT}\,dv}.
+\]
+Values of the integrals are given in Appendix~\chr{D}. The result is
+\begin{equation}
+\overline{v}_e = \frac{3}{4}\left(\frac{2\pi kT}{m}\right)^{\!1/2}. \eqn{11.40}
+\end{equation}
+% Source PDF 217
+\origpage{203}%
+Comparing this with the mean speed $\overline{v}$ of molecules within the container (Equation~\er{11.29}), we note that $\overline{v}_e$ is slightly higher than $\overline{v}$:
+\begin{equation}
+\overline{v}_e = \frac{3\pi}{8}\overline{v} = 1.18\overline{v}. \eqn{11.41}
+\end{equation}
+This is because the faster molecules have a greater probability of ``finding'' the hole in a given time.
+
+Effusion has found an important application in experimental physics. Molecules allowed to escape from a small hole in a container into surroundings maintained at low pressure can be collimated to form a well-defined molecular beam. (Standard methods involving electric or magnetic fields that are used to guide charged particles are not applicable to neutral molecules.) The effusion technique makes it possible to study individual molecules whose interactions with other molecules are negligibly small. Molecular beams have also been used to verify the Maxwell-Boltzman velocity distribution.
+
+Another use of effusion is in the separation of isotopes. The principle is based on the fact that the rate of effusion of a molecule is dependent on its mass. The rate per unit area is the molecular flux $\Phi = \underline{\underline{n}}\overline{v}/4$; for an ideal gas, $PV = NkT$, so $\underline{\underline{n}} = N/V = P/kT$ and $\overline{v} = (8kT/\pi m)^{1/2}$. Combining these expressions, we see that
+\begin{equation}
+\Phi = \frac{P}{\sqrt{2\pi mkT}}. \eqn{11.42}
+\end{equation}
+Thus light molecules escape more rapidly than heavier ones.
+
+A gas mixture of two isotopes is permitted to effuse through tiny holes in the wall of a container. After a period of time, the relative concentration of the heavier isotope will exceed that of the lighter isotope in the container. In the gas that has effused, the reverse will be the case. It is interesting to note that the effusion method was one of the methods used to separate the isotopes $\mathrm{U}^{235}$ and $\mathrm{U}^{238}$ in the making of the atomic bomb.
+
+\sect{Transport Processes}{TRANSPORT PROCESSES}
+
+Transport processes involve the reaction of a gas to small departures from thermal equilibrium due to gradients in the medium. From a knowledge of the average speed and the mean free path of the molecules, it is possible to give an elementary derivation of three common properties of a dilute gas: its viscosity, thermal conductivity, and coefficient of diffusion.
+
+In a transport process, each molecule conveys momentum, energy, and mass (the molecule itself) from one collision to the next. At each collision it acquires the average properties of the molecules in the neighborhood of the
+% Source PDF 218
+\origpage{204}%
+collision. Hence, as it travels along the next free path, it carries a sample of the properties of the gas in the vicinity of its previous collision. If there are gradients present, the properties in the region of its next collision may differ from those carried by the molecule. During the next collision the molecule will give up this difference to the gas in the new region. In their motion from one collision to the next, the molecules will couple the properties of the gas at one point with those at another. The ultimate result is an equalization of the properties throughout the gas. This is the essence of transport processes.
+
+Consider a fluid such as a gas between two large parallel plates. The upper plate is moved horizontally while the lower plate remains at rest (Figure~\fr{11.11}). Since real fluids are viscous, the fluid is pulled parallel with the moving plate. The magnitude of the fluid velocity $u$ in the horizontal direction changes from the speed of the upper plate to zero at the stationary plate. In other words, a velocity gradient $du/dz$ exists in the $z$ direction, perpendicular to the plates.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-11}
+\figcaption{11.11}{Flow of a viscous fluid between a moving upper plate and a stationary lower plate.}
+\end{figure}
+
+Owing to the gradient, the molecules that are continually moving from positive values of $z$ are passing through the $z = 0$ plane, transferring their higher momenta in the $x$-direction to the layer below, thereby increasing the average momentum of the layer. Similarly, the molecules moving from negative values of $z$ through the plane are carrying with them the lower momenta corresponding to the region where they last underwent a collision. The net momentum transfer per unit time through unit area gives the tangential stress $P_{zx}$ (the viscous force per unit area), which a layer below the $xy$ plane exerts on the fluid above it due to the velocity gradient.
+
+For small gradients, we expect a relation of the form
+\begin{equation}
+P_{zx} = \eta\od{u}{z}, \eqn{11.43}
+\end{equation}
+where the proportionality factor $\eta$ is the coefficient of viscosity of the fluid. Viscosity has traditionally been measured in units of $\mathrm{dyne\cdot s\,cm^{-2}}$, called a
+% Source PDF 219
+\origpage{205}%
+``poise,'' after Poiseuille\fn{Jean Louis Marie Poiseuille, a French anatomist, was interested in the physics of the circulation of the blood. His work on the flow of liquids through capillaries was published in 1842.}, who studied viscous flow. The SI unit is $\mathrm{Pa\cdot s}$, which is equal to 10 poise.
+
+The coefficient of viscosity for a dilute gas can be calculated using kinetic theory and Newton's second law. We must first determine the average distance $\overline{z}$ above the $xy$ plane at which a molecule makes its last collision before crossing the plane. From Figure~\fr{11.12}, $z = \ell\cos\theta$. Then $\overline{z}$ can be found by multiplying this quantity by the incremental flux $d\Phi_\theta$ in the $\theta$ direction, integrating over $\theta$, and dividing by the total flux $\Phi$. Using Equations \er{11.7} and \er{11.8}, we obtain
+\begin{equation}
+\overline{z} = \frac{\displaystyle\int\ell\cos\theta\,d\Phi_\theta}{\Phi}
+ = \frac{\displaystyle\frac{1}{2}\underline{\underline{n}}\overline{v}\ell\int\limits_0^{\pi/2}\sin\theta\cos^2\theta\,d\theta}{\displaystyle\frac{1}{4}\underline{\underline{n}}\overline{v}} = \frac{2}{3}\ell. \eqn{11.44}
+\end{equation}
+Thus, on the average, a molecule crossing the $xy$ plane makes its last collision before crossing at a distance equal to two-thirds of a mean free path.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig11-12}
+\figcaption{11.12}{Molecule crossing the $z = 0$ plane after its last collision at a distance $\ell\cos\theta$ above the plane.}
+\end{figure}
+
+If $u(0)$ is the forward velocity of the fluid at $z = 0$, then at a distance $2\ell/3$ above the plane, the fluid velocity is
+\begin{equation}
+u\left(\frac{2}{3}\ell\right) = u(0) + \frac{2}{3}\,\ell\od{u}{z}. \eqn{11.45}
+\end{equation}
+% Source PDF 220
+\origpage{206}%
+Here we assume that the gradient does not vary appreciably over the distance of a mean free path. The momentum of a molecule with this velocity in the $x$-direction is $mu(2\ell/3)$ and the total momentum transferred across the plane per unit time and per unit area by all of the molecules crossing from above is
+\[
+\frac{1}{4}\underline{\underline{n}}m\overline{v}\left[u(0) + \frac{2}{3}\,\ell\od{u}{z}\right].
+\]
+Similarly, the total momentum transported per unit time and per unit area across the plane by the molecules crossing from below is
+\[
+\frac{1}{4}\underline{\underline{n}}m\overline{v}\left[u(0) - \frac{2}{3}\,\ell\od{u}{z}\right].
+\]
+The net rate of momentum transport per unit area is the difference between these two quantities, or
+\[
+\frac{1}{3}\underline{\underline{n}}m\overline{v}\ell\od{u}{z}.
+\]
+From Newton's second law, this is equal to the viscous force per unit area given by Equation~\er{11.43}. It follows that
+\begin{equation}
+\eta = \frac{1}{3}\underline{\underline{n}}m\overline{v}\ell. \eqn{11.46}
+\end{equation}
+Recalling that $\ell = (\sqrt{8/\pi}\,\underline{\underline{n}}\sigma)^{-1}$, we see that the coefficient of viscosity can be written
+\begin{equation}
+\eta = \frac{1}{6}\sqrt{\frac{\pi}{2}}\cdot\frac{m\overline{v}}{\sigma}. \eqn{11.47}
+\end{equation}
+The mean kinetic energy of a molecule is proportional to the temperature. Thus $\overline{v} \propto (T/m)^{1/2}$ and
+\begin{equation}
+\eta = \frac{(\mathit{const})T^{1/2}}{\sigma}. \eqn{11.48}
+\end{equation}
+This result may seem surprising. Intuitively, we might expect the viscosity to decrease with increasing temperature and to increase with increasing collision cross section. But higher temperatures mean higher molecular speeds, and a small cross section means a large mean free path. Both factors contribute to a more effective transfer of momentum from one fluid layer to the next and hence to a higher viscosity. This behavior differs markedly from that of the viscosity of
+% Source PDF 221
+\origpage{207}%
+liquids, which decreases rapidly with increasing temperature. That is because in a liquid the molecules are closer together and momentum transport across a surface involves interaction forces between molecules on the two sides of the surface as well as molecular motion across the surface.
+
+An especially useful expression for calculating the viscosity is obtained by solving for $\underline{\underline{n}}$ in Equation~\er{11.9} and substituting the result in Equation~\er{11.46}. Then, assuming that $\overline{v^2} \approx (\overline{v})^2$, we get
+\begin{equation}
+\eta \approx \frac{P\ell}{\overline{v}}. \eqn{11.49}
+\end{equation}
+For oxygen under standard conditions ($P = 1.01 \times 10^5$~Pa, $T = 273$~K),
+\[
+\eta = \frac{(1.01 \times 10^5\unit{Pa})(5.7 \times 10^{-8}\unit{m})}{(420\unit{ms^{-1}})} \approx 14 \times 10^{-6}\unit{Pa\cdot s}.
+\]
+This compares with the measured value of close to $19 \times 10^{-6}\unit{Pa\cdot s}$. The discrepancy is due to the approximate nature of kinetic theory, which treats the molecules of a gas as hard spheres. Also, the factor $1/3$ in Equation~\er{11.46} is not to be taken too seriously, because it depends on how various quantities are averaged.
+
+The calculation of the thermal conductivity proceeds in a similar way. The only difference is that it is the thermal energy that is transported rather than the momentum. The upper and lower plates in Figure~\fr{11.11} are both assumed to be stationary but are held at different temperatures so that there is a temperature gradient rather than a velocity gradient in the gas. The thermal conductivity results from the net flux of molecular kinetic energy across a surface. The average kinetic energy of a molecule is $c_vT/N_A$, where $c_v$ is the specific heat capacity and $N_A$ is Avogadro's number. The thermal conductivity $\lambda$ is found to be
+\begin{equation}
+\lambda = \frac{1}{3}\underline{\underline{n}}\overline{v}\ell\left(\frac{c_v}{N_A}\right) = \frac{1}{6}\sqrt{\frac{\pi}{2}}\,\frac{c_v\overline{v}}{N_A\sigma}. \eqn{11.50}
+\end{equation}
+It is interesting to note that the ratio of the thermal conductivity to the viscosity is
+\[
+\frac{\lambda}{\eta} = \frac{c_v}{mN_A} = \frac{c_v}{M},
+\]
+so that
+\[
+\frac{\lambda M}{\eta c_v} = 1,
+\]
+where $M$ is the molecular weight of the gas. Measured values are closer to 2, but kinetic theory gives the right order of magnitude.
+
+% Source PDF 222
+\origpage{208}%
+Finally, the transport of mass across a surface as a result of random molecular motion gives rise to diffusion if a concentration gradient exists. The treatment of diffusion is complicated when there is more than one type of molecule present, but its main features can be understood by considering the motion of molecules in a single constituent gas, a phenomenon known as \emph{self-diffusion.} The coefficient of self-diffusion $D$ can be easily calculated by mean free path arguments like those used in the discussion of viscosity and heat conductivity. The result is
+\begin{equation}
+D = \frac{1}{3}\overline{v}\ell = \frac{1}{6}\sqrt{\frac{\pi}{2}}\,\frac{\overline{v}}{\underline{\underline{n}}\sigma}. \eqn{11.51}
+\end{equation}
+Since $\underline{\underline{n}} = 3P/m\overline{v^2}$ and both $\overline{v}$ and $(\overline{v^2})^{1/2}$ are proportional to $T^{1/2}$,
+\[
+D = (\mathit{const})T^{3/2}
+\]
+at a fixed pressure and
+\[
+D = \frac{(\mathit{const})}{P}
+\]
+at a fixed temperature. The ratio of the coefficients of viscosity and self-diffusion is
+\[
+\frac{D}{\eta} = \frac{1}{\underline{\underline{n}}m} = \frac{1}{\rho},
+\]
+where $\rho$ is the mass density of the gas. Thus
+\[
+\frac{D\rho}{\eta} = 1.
+\]
+Experimentally, $D\rho/\eta$ lies in the range 1.3 to 1.5. The extent of the agreement between theory and experiment must be considered satisfactory in view of the approximations made in our physical model.
+
+\problems
+
+% The number of this problem is printed with a point.
+\begin{problem}{11.1}\label{prob:11-1}%
+The distribution of particle speeds of a certain hypothetical gas is given by
+\[
+N(v)dv = Ave^{-v/v_0}dv,
+\]
+where $A$ and $v_0$ are constants.
+% Source PDF 223
+\origpage{209}%
+\begin{parts}
+\item Determine $A$ so that $f(v) \equiv N(v)/N$ is a true probability density function; i.e., $\int_0^\infty f(v)dv = 1$. Sketch $f(v)$ versus $v$.
+\item Find $\overline{v}$ and $v_{\mathit{rms}}$ in terms of $v_0$.
+\item Differentiate $f(v)$ with respect to $v$ and set the result equal to zero to find the most probable speed $v_m$.
+\item The standard deviation of the speeds from the mean is defined as
+\[
+\sigma \equiv \left[\overline{(v - \overline{v})^2}\right]^{1/2},
+\]
+where the bar denotes the mean value. Show that
+\[
+\sigma = [\overline{v}^2 - (\overline{v})^2]^{1/2}
+\]
+in general.\ednote{The first term in the bracket should be $\overline{v^2}$.} What is $\sigma$ for this problem?
+\end{parts}
+\end{problem}
+
+\begin{problem}{11-2}
+At standard temperature and pressure the mean speed of hydrogen molecules is $1.70 \times 10^3\unit{ms^{-1}}$. What is the particle flux?
+\end{problem}
+
+\begin{problem}{11-3}
+What is the number density of molecules at a temperature of 77~K in an ultrahigh vacuum at $10^{-10}$~torr?
+\end{problem}
+
+\begin{problem}{11-4}
+Compute the \emph{rms} speed of helium atoms at 2~K; of nitrogen molecules at 27\degC; and of mercury atoms at 100\degC.
+\end{problem}
+
+\begin{problem}{11-5}
+Compute the mean energy in electron volts and the \emph{rms} speed in $\mathrm{ms^{-1}}$ of an electron at 1000~K. At 10,000~K, what fraction of the speed of light is the rms speed?
+\end{problem}
+
+\begin{problem}{11-6}
+At what values of the speed does the Maxwell speed distribution have half its maximum value? Give your answers as a constant time\ednote{Misprint for ``times.''} $(kT/m)^{1/2}$.
+\end{problem}
+
+\begin{problem}{11-7}
+\begin{parts}
+\item Show that the Maxwell speed distribution can be written as
+\[
+N(x)dx = \frac{4N}{\sqrt{\pi}}\,x^2e^{-x^2}\,dx,
+\]
+where $x \equiv v/v_m$.
+\item Show that the number of molecules with speeds less than some specified speed $v_0$ is given by
+\[
+N_{0\rightarrow x_0} = N\left[\mathit{erf}(x_0) - \frac{2}{\sqrt{\pi}}\,x_0e^{-x_0^2}\right],
+\]
+where $x_0 \equiv v_0/v_m$. Here $\mathit{erf}(x_0)$ is the error function, defined by
+\[
+\mathit{erf}(x) \equiv \frac{2}{\sqrt{\pi}}\int_0^x e^{-u^2}du.
+\]
+\item Find the fractional number of molecules with speeds less than $v_m$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{11-8}
+Compute $v_m$, $\overline{v}$, and $v_{\mathit{rms}}$ for an oxygen molecule at 300~K. What are the corresponding values at 10,000~K?
+\end{problem}
+
+\begin{problem}{11-9}
+\begin{parts}
+\item Show that the mean speed of a nitrogen molecule at 300~K is $476\unit{ms^{-1}}$.
+\item What is the ratio of the probability of finding a nitrogen molecule whose speed is $476\unit{ms^{-1}}$ at 300~K to the probability of finding a nitrogen molecule with the same speed at 600~K?
+\end{parts}
+\end{problem}
+
+% Source PDF 224
+\origpage{210}%
+\begin{problem}{11-10}
+Find the \emph{rms} free path in terms of the mean free path. What is the most probable free path? Use $\ell^{-1}e^{-x/\ell}$ as the probability density function.
+\end{problem}
+
+\begin{problem}{11-11}
+For carbon dioxide (molecular weight 44, molecular diameter $4.6 \times 10^{-10}\unit{m}$) at 1~atm and 300~K, find the mean free path $\ell$ using Equation~\er{11.34}. What is the ratio of $\ell$ to the molecular diameter? What is the collision frequency?
+\end{problem}
+
+\begin{problem}{11-12}
+The number density of the gas, mainly hydrogen, that fills interstellar space is one molecule per cubic centimeter ($10^6\unit{m^{-3}}$). If the molecular diameter is $10^{-10}\unit{m}$, what is the mean free path in interstellar space? What is the collision frequency of a hydrogen molecule in collisions per century if the temperature of interstellar space is 10~K?
+\end{problem}
+
+\begin{problem}{11-13}
+A beam of oxygen molecules start together. The pressure is $1.8 \times 10^3$~torr\ednote{The answer at the end of the book is for $1.8 \times 10^{-3}$~torr.} and the temperature is 300~K. The diameter of an oxygen molecule is approximately $3.6 \times 10^{-10}\unit{m}$. How long will half the molecules remain unscattered? (Assume that all the particles have a speed equal to the mean speed.)
+\end{problem}
+
+\begin{problem}{11-14}
+A thin-walled vessel containing 1~liter of carbon dioxide is kept at a temperature of 0\degC. The gas slowly leaks out through a circular hole of diameter $100\unit{\mu m}$. The outside pressure is low enough that leakage back into the vessel is negligible. (The diameter of a $\mathrm{CO_2}$ molecule is about $4.6 \times 10^{-10}\unit{m}$ and its molecular weight is $44\unit{kg\ kilomole^{-1}}$.)
+\begin{parts}
+\item Estimate the upper limit of the pressure in the container for effusion to occur through the hole.
+\item Estimate the time, starting at this pressure, for the pressure to drop to one-half its initial value.
+\end{parts}
+\end{problem}
+
+\begin{problem}{11-15}
+A vessel is divided into two parts of equal volume by means of a plane partition, in the middle of which is a very small hole. Initially, both parts of the vessel contain ideal gas at a temperature of 300~K and a low pressure $P$. The temperature of one-half of the vessel is then raised to 600~K while the temperature of the other half remains at 300~K. Determine the pressure difference in terms of $P$ between the two parts of the vessel when steady conditions are achieved.
+\end{problem}
+
+\begin{problem}{11-16}
+A vessel has porous walls containing many tiny holes. Gas molecules can pass through these holes by effusion and then be pumped off to some collecting chamber. The vessel is filled with a dilute gas consisting of two types of molecules that have different masses $m_1$ and $m_2$ by virtue of the fact that they contain two different isotopes of the same atom. The concentrations of these molecules are $c_1$ and $c_2$ respectively. (The concentration $c_i$ is the ratio of the number of molecules of type $i$ to the total number of molecules.) The concentrations can be kept constant in the vessel by providing a steady flow of fresh gas through it so as to replenish any gas that has effused. If ${c_1}'$ and ${c_2}'$ denote the concentrations of the two types of molecules in the collecting chamber, what is the ratio ${c_2}'/{c_1}'$?
+\end{problem}
+
+\begin{problem}{11-17}
+Diffusion can be regarded as a random walk problem in which the successive displacements of a gas molecule are statistically independent. In this model, the distance $L$ traveled by a molecule after $N$ displacements is related to the mean free path $\ell$ by the expression $L^2 = N\ell^2$, and the time $t$ required to move a distance $L$ is given by $t = N\ell/\overline{v}$. Using these relations, estimate how long it would
+% Source PDF 225
+\origpage{211}%
+take a molecule in a room of macroscopically ``still'' air with uniform temperature and pressure to move a distance of 5~meters.
+\end{problem}
+
+\begin{problem}{11-18}
+The experimental value of the viscosity of argon gas is found to be $22.0 \times 10^{-6}\unit{Pa\cdot s}$ at 15\degC\ and atmospheric pressure. The atomic weight of argon is 39.94. Estimate the diameter of an argon atom.
+\end{problem}
+
+\begin{problem}{11-19}
+The radius of an air molecule is approximately $1.8 \times 10^{-10}\unit{m}$, its mass is about $4.8 \times 10^{-26}\unit{kg}$, and it has 5 degrees of freedom. The molecular weight of air is 29 and its density is $1.29\unit{kg\ m^{-3}}$ under standard conditions.
+\begin{parts}
+\item Estimate the values of the coefficient of viscosity $\eta$, the thermal conductivity $\lambda$, and the diffusion coefficient $D$ under these conditions.
+\item Check that for air,
+\[
+\frac{\lambda M}{\eta c_v} \approx 1 \quad\text{and}\quad \frac{D\rho}{\eta} \approx 1.
+\]
+Also, check that these quantities are indeed dimensionless.
+\end{parts}
+\end{problem}
+% Source PDF 226
+\origpage{212}%

@@ -1,0 +1,14 @@
+% scan page 244
+\begin{tikzpicture}[scan]
+\draw[axis] (451.6,580) -- (451.6,179);
+\draw[axis] (451.6,580) -- (807,580);
+\foreach \x in {501.5,564.1,626.7,689.3,751.9} \foreach \y in {197.6,263.2,328.8,394.4,460,525.6} \node[dot,minimum size=1.3mm] at (\x,\y) {};
+% semi-axes 282.3 and 297.9, as printed
+\draw[curve] (733.9,580) arc[start angle=0,end angle=-90,x radius=282.3,y radius=297.9];
+\draw[line width=.5pt] (451.6,580) -- (555.2,499.3);
+\draw[pointer] (584.6,476.4) -- (678.7,403.1);
+\node[lab] at (570.5,488.5) {R};
+\node[lab,anchor=base] at (451,156) {$n_y$};
+\node[lab,anchor=base west] at (818,585) {$n_x$};
+\node[lab,anchor=base] at (451,611) {0};
+\end{tikzpicture}

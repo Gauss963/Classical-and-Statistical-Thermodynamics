@@ -1,0 +1,8 @@
+% scan page 240
+\begin{tikzpicture}[scan]
+\foreach \y/\X in {167.8/{113,266.3,416.9,569,720},274.8/{113,266.3,416.9},382.6/{113}}
+  \foreach \x in \X \draw (\x,\y-26.5) -- (\x,\y) -- (\x+101.6,\y) -- (\x+101.6,\y-26.5);
+\foreach \n/\g/\y in {3/5/160.5,2/3/267.5,1/1/375.3} {
+  \node[lab,anchor=base] at (81.5,\y) {$\varepsilon_{\n}$};
+  \node[lab,anchor=base west] at (846,\y) {$g_{\n} = \g$};}
+\end{tikzpicture}

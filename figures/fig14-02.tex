@@ -1,0 +1,23 @@
+% scan page 280
+\begin{tikzpicture}[scan]
+% (a)
+\draw[axis] (100.7,505.4) -- (100.7,175);
+\draw[axis] (100.7,505.4) -- (389,505.4);
+\foreach \x/\y in {126.7/300,152.7/337,178.7/371,204.7/400,230.7/431,256.7/463.5,282.7/478,308.7/488}
+  \draw (\x,\y) -- (\x,505.4);
+\node[lab,anchor=base] at (102,163) {$e^{-\varepsilon_j/kT}$};
+\node[lab] at (86,261) {1};
+\node[lab,anchor=base] at (251,253) {low $T$};
+\node[lab,anchor=base west] at (398,510.5) {$\varepsilon_j$};
+\node[lab,anchor=base] at (243.5,577) {(a)};
+% (b)
+\draw[axis] (508,505.8) -- (508,175);
+\draw[axis] (508,505.8) -- (884.5,505.8);
+\foreach \x/\y in {534.1/271,560.3/280,586.5/290,612.6/299,638.8/308,664.9/320,691.0/327,717.2/339,743.4/346,769.5/355,795.6/363,821.8/379}
+  \draw (\x,\y) -- (\x,505.8);
+\node[lab,anchor=base] at (510,163) {$e^{-\varepsilon_j/kT}$};
+\node[lab] at (493.5,261) {1};
+\node[lab,anchor=base] at (699,255) {high $T$};
+\node[lab,anchor=base west] at (893.5,511.5) {$\varepsilon_j$};
+\node[lab,anchor=base] at (692,577) {(b)};
+\end{tikzpicture}

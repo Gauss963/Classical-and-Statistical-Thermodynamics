@@ -1,0 +1,11 @@
+% scan page 256
+\begin{tikzpicture}[scan]
+\foreach \x in {145,257.3,369.5,481.8,594,706.3,818.5}
+  \draw (\x,1600) -- (\x,1626) -- (\x+89.6,1626) -- (\x+89.6,1600);
+\foreach \x in {145,369.5,481.8} \node[dot] at (\x+44.8,1613.5) {};
+\node[lab,anchor=base] at (98,1593) {$j^{\text{th}}$};
+\node[lab,anchor=base] at (98,1619.5) {energy};
+\node[lab,anchor=base] at (98,1646) {level};
+\node[lab,anchor=base west] at (930,1591) {$g_j = 7$};
+\node[lab,anchor=base west] at (930,1645) {$N_j = 3$};
+\end{tikzpicture}

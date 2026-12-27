@@ -1,0 +1,35 @@
+% scan page 279
+\begin{tikzpicture}[scan]
+% (a)
+\draw[axis] (101.9,1490) -- (101.9,1166.5);
+\draw[axis] (101.9,1490) -- (462,1490);
+\draw[curve,dash pattern=on 7.2pt off 2.4pt] plot[smooth] coordinates {(101.9,1242.1) (106.9,1253.3) (116.9,1274.1) (131.9,1301.5) (151.9,1331.9)
+  (176.9,1362.2) (206.9,1390.2) (241.9,1414.6) (279.2,1433.8) (325,1450.4) (371.3,1460.5) (406,1464.1) (435.9,1465.2)};
+\draw (279.2,1433.8) -- (279.2,1490);
+\draw (371.3,1460.5) -- (371.3,1490);
+\node[lab,anchor=base] at (102,1154) {$e^{-\varepsilon_j/kT}$};
+\node[lab] at (87,1242) {1};
+\node[lab,anchor=base] at (293,1251) {low $T$};
+\node[lab,anchor=base west] at (471,1495) {$\varepsilon_j$};
+\node[lab,anchor=base] at (100,1513) {$\varepsilon_0$};
+\node[lab,anchor=base] at (278.5,1513) {$\varepsilon_1$};
+\node[lab,anchor=base] at (370,1513) {$\varepsilon_2$};
+\node[lab,anchor=base] at (278.5,1583) {(a)};
+% (b)
+\draw[axis] (579.8,1490) -- (579.8,1164.5);
+\draw[axis] (579.8,1490) -- (931.5,1490);
+\draw[curve,dash pattern=on 7.2pt off 2.4pt] plot[smooth] coordinates {(579.8,1242.4) (584.8,1251) (594.8,1266.6) (609.8,1286.3) (629.8,1307.1)
+  (654.8,1326.6) (684.8,1343.9) (719.8,1358.9) (757.4,1371.4) (804,1382.8) (848.9,1389.5) (895.1,1392.9) (913.8,1393.9)};
+\draw (757.4,1371.4) -- (757.4,1490);
+\draw (848.9,1389.5) -- (848.9,1490);
+\draw (895.1,1392.9) -- (895.1,1490);
+\node[lab,anchor=base] at (581,1152) {$e^{-\varepsilon_j/kT}$};
+\node[lab] at (565,1242) {1};
+\node[lab,anchor=base] at (771,1249) {high $T$};
+\node[lab,anchor=base west] at (940,1495) {$\varepsilon_j$};
+\node[lab,anchor=base] at (578,1513) {$\varepsilon_0$};
+\node[lab,anchor=base] at (756,1513) {$\varepsilon_1$};
+\node[lab,anchor=base] at (847,1513) {$\varepsilon_2$};
+\node[lab,anchor=base] at (893.5,1513) {$\varepsilon_3$};
+\node[lab,anchor=base] at (774,1585) {(b)};
+\end{tikzpicture}

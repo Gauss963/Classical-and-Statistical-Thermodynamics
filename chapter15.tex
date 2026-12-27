@@ -1,0 +1,406 @@
+% Source PDF 291
+\chapter{The Heat Capacity of a Diatomic Gas}\label{ch:15}
+\origpage{277}%
+\begin{opening}
+\opensec{15.1}{Introduction}
+\opensec{15.2}{The Quantized Linear Oscillator}
+\opensec{15.3}{Vibrational Modes of Diatomic Molecules}
+\opensec{15.4}{Rotational Modes of Diatomic Molecules}
+\opensec{15.5}{Electronic Excitation}
+\opensec{15.6}{The Total Heat Capacity}
+\end{opening}
+% Source PDF 292
+\origpage{278}%
+% Source PDF 293
+\origpage{279}%
+\sect{Introduction}{INTRODUCTION}
+
+We have seen how statistical thermodynamics provides deep insight into the classical description of a monatomic ideal gas. We might have reason to hope, therefore, that the statistical model can resolve a thorny problem we encountered in the application of classical thermodynamics to a diatomic gas. As discussed in Chapter~\chr{11}, the principle of equipartition of energy fails to give the observed value of the specific heat capacity. The explanation of this discrepancy was considered by Maxwell to be the most important challenge facing the statistical theory. In this chapter we shall see how the problem is solved.
+
+\sect{The Quantized Linear Oscillator}{THE QUANTIZED LINEAR OSCILLATOR}
+
+Until now we have confined our attention to systems of particles that have translational degrees of freedom only. To deal with particles such as diatomic molecules, we need to investigate so-called \emph{internal} degrees of freedom such as vibrations, rotations, and electronic excitations. We shall address vibrations first.
+
+We consider an assembly of $N$ one-dimensional harmonic oscillators. We assume that the oscillators are \emph{loosely coupled} in that the energy exchange among them is small. This means that each particle can oscillate nearly independently of the others. We further assume that each oscillator is free to vibrate in one dimension only with some natural frequency $\nu$.
+
+From quantum mechanics, the single particle energy levels are given by
+\begin{equation}
+\varepsilon_j = \left(j + \frac{1}{2}\right)h\nu, \quad j = 0, 1, 2, \ldots\;. \eqn{15.1}
+\end{equation}
+Note that the energies are equally spaced and that the ground state has ``zero-point'' energy equal to $h\nu/2$. The states are nondegenerate in that $g_j = 1$ for all $j$.
+
+For the internal degrees of freedom, Boltzmann statistics applies. The assumption may seem questionable since Boltzmann statistics characterizes \emph{distinguishable} particles (localized in a crystal lattice, for example) and would
+% Source PDF 294
+\origpage{280}%
+therefore appear to be inappropriate for the treatment of an assembly of diatomic molecules. However, in the dilute gas approximation, the number of \emph{translational} quantum states is so much larger than the number of particles ($g_j \gg N_j$) that the great majority of states are unoccupied, a few are occupied by a single particle, and virtually none have a population greater than one. Thus, in our treatment of the internal degrees of freedom of diatomic molecules, we can regard the particles as differentiated by the translational quantum states that they occupy.
+
+We begin by evaluating the partition function
+\begin{equation}
+Z = \sum_{j=0}^{\infty}g_je^{-\varepsilon_j/kT} = \sum_{j=0}^{\infty}e^{-(j+1/2)h\nu/kT}. \eqn{15.2}
+\end{equation}
+The temperature at which $kT = h\nu$ is called the characteristic temperature $\theta$:
+\[
+\theta = \frac{h\nu}{k}.
+\]
+Using this in Equation~\er{15.2}, we have
+\begin{align*}
+Z &= \sum_{j=0}^{\infty}e^{-(j+1/2)\theta/T} = e^{-\theta/2T}\sum_{j=0}^{\infty}e^{-j\theta/T}\\
+&= e^{-\theta/2T}(1 + e^{-\theta/T} + e^{-2\theta/T} + \ldots\,)\\
+&= e^{-\theta/2T}[1 + e^{-\theta/T} + (e^{-\theta/T})^2 + \ldots\,].
+\end{align*}
+The sum in this expression is just an infinite geometric series of the form
+\[
+1 + y + y^2 + \ldots,
+\]
+which equals $(1 - y)^{-1}$. This can easily be seen by taking the product $(1 - y)$ times $(1 + y + y^2 + \ldots\,)$. Here $y = \exp(-\theta/T)$, so
+\begin{equation}
+Z = \frac{e^{-\theta/2T}}{1 - e^{-\theta/T}}. \eqn{15.3}
+\end{equation}
+
+We shall also be concerned with the occupation numbers, or with $N_j/N$, the fraction of the total number of particles with energy $\varepsilon_j$. The Boltzmann distribution for $g_j = 1$ is
+\begin{align}
+\frac{N_j}{N} = \frac{e^{-\varepsilon_j/kT}}{Z} &= e^{-\varepsilon_j/kT}[e^{\theta/2T}(1 - e^{-\theta/T})]\notag\\
+&= (1 - e^{-\theta/T})e^{-\varepsilon_j/kT + \theta/2T}. \eqn{15.4}
+\end{align}
+% Source PDF 295
+\origpage{281}%
+The exponent of the term outside the parentheses can be written
+\begin{equation}
+\frac{-\varepsilon_j}{kT} + \frac{\theta}{2T} = -\left(j + \frac{1}{2}\right)\frac{h\nu}{kT} + \frac{h\nu}{2kT} = -j\frac{h\nu}{kT} = -j\frac{\theta}{T}. \eqn{15.5}
+\end{equation}
+Thus Equation~\er{15.4} becomes
+\begin{equation}
+\frac{N_j}{N} = e^{-j\theta/T}(1 - e^{-\theta/T}). \eqn{15.6}
+\end{equation}
+A sketch of Equation~\er{15.6} for two temperatures shows that the lower the temperature, the more rapidly the occupation numbers decrease with $j$ (Figure~\fr{15.1}). At higher temperatures, more particles populate the higher energy levels.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig15-01}
+\figcaption{15.1}{Fractional occupation numbers for quantized linear oscillators with (a) $T = \theta/2$, and (b) $T = 2\theta$.}
+\end{figure}
+
+Next we compute the internal energy of the assembly of oscillators. The expression we obtained for $U$ in terms of the derivative of $\ln w$\ednote{For $\ln w$ read $\ln Z$; see Equation~\er{15.7}.} (Equation~\er{14.7}) applies here because the Boltzmann distribution is the same as the Maxwell-Boltzmann distribution. We have
+\begin{equation}
+U = NkT^2\pdc{\ln Z}{T}{V}. \eqn{15.7}
+\end{equation}
+Substituting Equation~\er{15.3} in this equation and carrying out the differentiation, we obtain
+\begin{equation}
+U = Nk\theta\left(\frac{1}{2} + \frac{1}{e^{\theta/T} - 1}\right). \eqn{15.8}
+\end{equation}
+
+% Source PDF 296
+\origpage{282}%
+Note that for $T \to 0$, $U = Nk\theta/2 = Nh\nu/2$, the zero-point energy. For high temperatures such that $T/\theta \gg 1$ or $\theta/T \ll 1$, we can expand in a series the denominator of the second term in Equation~\er{15.8}:
+\[
+e^{\theta/T} - 1 = 1 + \left(\frac{\theta}{T}\right) + \frac{1}{2!}\left(\frac{\theta}{T}\right)^{\!2} + \cdots - 1 \approx \frac{\theta}{T}.
+\]
+Thus
+\[
+U \approx Nk\theta\left(\frac{1}{2} + \frac{T}{\theta}\right) \approx NkT, \quad \frac{T}{\theta} \gg 1.
+\]
+This is exactly what we would expect for a diatomic molecule with two vibrational degrees of freedom, one associated with the kinetic energy and the other with the potential energy. Note that in our model we have suppressed any kinetic energy of translation. The variation of $U$ with $T$ is sketched in Figure~\fr{15.2}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig15-02}
+\figcaption{15.2}{Variation with temperature of the internal energy of an assembly of linear oscillators.}
+\end{figure}
+
+\sect{Vibrational Modes of Diatomic Molecules}{VIBRATIONAL MODES OF DIATOMIC MOLECULES}
+
+The most important application of these results is to the molecules of a diatomic gas. From classical thermodynamics,
+\[
+C_V = \pdc{U}{T}{V}
+\]
+for a reversible process. Using Equation~\er{15.8}, we have
+\[
+C_V = Nk\theta\frac{\partial}{\partial T}(e^{\theta/T} - 1)^{-1},
+\]
+% Source PDF 297
+\origpage{283}%
+or
+\begin{equation}
+C_V = Nk\left(\frac{\theta}{T}\right)^{\!2}\frac{e^{\theta/T}}{(e^{\theta/T} - 1)^2}. \eqn{15.9}
+\end{equation}
+At very high temperatures $T/\theta \gg 1$ or $\theta/T \ll 1$ and
+\[
+C_V \approx Nk\left(\frac{\theta}{T}\right)^{\!2}\frac{1}{\left(\dfrac{\theta}{T}\right)^{\!2}} = Nk.
+\]
+That is, the heat capacity approaches the constant $Nk$. In the low temperature limit, for $T/\theta \ll 1$ or $\theta/T \gg 1$, we have $e^{\theta/T} \gg 1$ and
+\[
+\frac{e^{\theta/T}}{(e^{\theta/T} - 1)^2} \to \frac{1}{e^{\theta/T}} = e^{-\theta/T},
+\]
+so that
+\[
+C_V \to Nk\left(\frac{\theta}{T}\right)^{\!2}e^{-\theta/T}.
+\]
+The rate at which the exponential factor approaches zero as $T \to 0$ is greater than the rate of growth of $(\theta/T)^2$ so that
+\[
+C_V \to 0 \quad\text{as}\quad T \to 0,
+\]
+consistent with the third law. The variation of $C_V$ with $T$ is shown schematically in Figure~\fr{15.3}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig15-03}
+\figcaption{15.3}{Variation with temperature of the heat capacity of an assembly of linear oscillators.}
+\end{figure}
+
+% Source PDF 298
+\origpage{284}%
+At an extremely low temperature $T \ll \theta$ or $kT \ll h\nu$; the oscillators (particles) are ``frozen'' into the ground state, in that virtually none are thermally excited at any one time. We have $U = Nh\nu/2$ and $C_V = 0$. This is the extreme ``quantum limit.'' The discrete quantum nature of the states totally dominates the physical properties.
+
+At the opposite extreme of temperature for which $T \gg \theta$ or $kT \gg h\nu$, we reach a ``classical limit.'' Here the expressions for $U$ and $C_V$ do not involve $h\nu$. Planck's constant, the scale of the energy level separation, is irrelevant. Oscillators of any frequency have the same average energy $kT$. The dependence of $U$ on $kT$ is associated with the classical law of energy equipartition: each degree of freedom contributes $NkT/2$ to the internal energy. But the question left unanswered by the classical law is: when is a degree of freedom excited and when is it frozen out?
+
+The total internal energy of a diatomic molecule is made up of four contributions that can be treated separately: (1)~the kinetic energy associated with the translational motion of the center of the mass of the molecule (this is $(3/2)kT$, the same as that for a monatomic molecule); (2)~the rotational energy due to the rotation of the two atoms about the center of mass of the molecule; (3)~the vibrational motion of the two atoms along the axis joining them; and (4)~the energy of excitation of the atomic electrons. The last three are internal modes of possessing energy. Because the four contributions can vary independently, it follows that the partition function is a product of the corresponding factors. This can be seen by noting that the internal energy is a function of the logarithm of $Z$.
+
+Having considered the vibrational motion in Section~\sr{15.3}, we turn our attention to the \emph{rotational} contribution.
+
+\sect{Rotational Modes of Diatomic Molecules}{ROTATIONAL MODES OF DIATOMIC MOLECULES}
+
+The rotation of a diatomic molecule is modeled as the motion of a quantum mechanical rigid rotator. The rotation takes place about an axis through the center of mass of the molecule and perpendicular to the line joining the two atoms. We take $I$ as the moment of inertia of the molecule about this axis; $I = \mu r_0^2$, where $\mu = m_1m_2/(m_1 + m_2)$ is the reduced mass of the two atoms and $r_0$ is the equilibrium value of the distance between the nuclei.
+
+Quantum mechanics states that the allowed values of the square of the angular momentum are $l(l + 1)\hbar^2$, where $\hbar$ is Planck's constant divided by $2\pi$ and $l = 0, 1, 2, 3, \ldots\,$. Recall from classical mechanics that the rotational energy is $(1/2)I\omega^2$, where $\omega$ is the angular velocity. The angular momentum $L$ is $I\omega$ so the energy is $L^2/2I$. The quantized energy levels are therefore
+\begin{equation}
+\varepsilon_l = l(l + 1)\frac{\hbar^2}{2I}. \eqn{15.10}
+\end{equation}
+% Source PDF 299
+\origpage{285}%
+We define a characteristic temperature for rotation:
+\begin{equation}
+\theta_{\text{rot}} \equiv \frac{\hbar^2}{2Ik}, \eqn{15.11}
+\end{equation}
+so that
+\begin{equation}
+\varepsilon_l = l(l + 1)k\theta_{\text{rot}}. \eqn{15.12}
+\end{equation}
+Experimental values of $\theta_{\text{rot}}$ are given in Table~\tr{15.1} for several gases; they are found from infrared spectroscopy, in which the energies required to excite the molecules to higher rotational states are measured.
+
+\begin{table}[htbp]\centering
+\begin{minipage}{.42\linewidth}
+\hrule height .08em \vspace{1ex}
+\tabcaption{15.1}{Characteristic temperature of rotation of diatomic molecules.}
+\small
+\begin{tabular*}{\linewidth}{@{\hspace{2.5em}\extracolsep{\fill}}cr@{\hspace{2.8em}}}
+\toprule
+Substance & \multicolumn{1}{c@{\hspace{2.5em}}}{$\theta_{\text{rot}}$ (K)}\\
+\midrule
+H$_2$ & 85.4\phantom{0}\\
+O$_2$ & 2.1\phantom{0}\\
+N$_2$ & 2.9\phantom{0}\\
+HCl & 15.2\phantom{0}\\
+CO & 2.8\phantom{0}\\
+NO & 2.4\phantom{0}\\
+Cl$_2$ & 0.36\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{table}
+
+The energy levels of Equation~\er{15.12} are degenerate; quantum mechanics gives
+\[
+g_l = (2l + 1)
+\]
+states for level $l$ corresponding to different possible directions of the angular momentum vector. Given these results, we can write down the partition function for rotation:
+\begin{equation}
+Z = \sum_l g_le^{-\varepsilon_l/kT} = \sum_l(2l + 1)e^{-l(l+1)\theta_{\text{rot}}/T}. \eqn{15.13}
+\end{equation}
+The important quantity in this expression is the argument of the exponential. For $T \ll \theta_{\text{rot}}$, virtually all the molecules are in the few lowest rotational states, and the series can be truncated with negligible error after the first two or three terms. It can be shown that in this case both the internal energy and the heat capacity at constant volume vanish as the temperature approaches zero (see Problem~\probr{15-4}).
+
+For all diatomic gases except hydrogen, the rotational characteristic temperature is of the order of 10~K or less. Since these gases have liquefied
+% Source PDF 300
+\origpage{286}%
+(indeed, solidified) at such low temperatures, it is always true that $T \gg \theta_{\text{rot}}$ at ordinary temperatures. Hence a great many closely spaced energy states are excited and the sum in Equation~\er{15.13} may be replaced by an integral. We write $x \equiv l(l + 1)$ and treat $x$ as a continuous variable. Note that $dx = (2l + 1)dl$. In this approximation,\ednote{In the integral, $[\exp(-\theta_{\text{rot}}/T)x]$ stands for $\exp[(-\theta_{\text{rot}}/T)x]$.}
+\begin{equation}
+Z = \int_0^\infty[\exp(-\theta_{\text{rot}}/T)x]\,dx = \frac{T}{\theta_{\text{rot}}}, \quad T \gg \theta_{\text{rot}}. \eqn{15.14}
+\end{equation}
+This result is too large by a factor of 2 for homonuclear molecules such as H$_2$, O$_2$, and N$_2$. For two identical nuclei, two opposite positions of the molecular axis correspond to the same state of the molecule. This slight modification has no effect on the thermodynamic properties of the system such as the internal energy and the heat capacity.
+
+Using Equation~\er{15.14} in
+\begin{equation}
+U = NkT^2\pdc{\ln Z}{T}{V}, \eqn{15.15}
+\end{equation}
+we find that for $T \gg \theta_{\text{rot}}$,
+\begin{equation}
+U_{\text{rot}} = NkT, \eqn{15.16}
+\end{equation}
+and
+\begin{equation}
+C_{V,\text{rot}} = Nk, \quad T \gg \theta_{\text{rot}}. \eqn{15.17}
+\end{equation}
+Thus, at significantly high temperatures, the rigid rotator exhibits the equipartition of energy between two degrees of freedom.
+
+At very low temperatures such that $\theta_{\text{rot}} \gg T$, the partition function, Equation~\er{15.13}, can be expanded as
+\[
+Z = 1 + 3e^{-2\theta_{\text{rot}}/T} + 5e^{-6\theta_{\text{rot}}/T} + \ldots\,.
+\]
+Retaining only the first two terms, we can write
+\[
+\ln Z \approx \ln(1 + 3e^{-2\theta_{\text{rot}}/T})
+\]
+Since the exponential term is small compared with unity, we can use the approximate relation
+\[
+\ln(1 + \varepsilon) \approx \varepsilon, \quad \varepsilon \ll 1
+\]
+% Source PDF 301
+\origpage{287}%
+and obtain the result
+\[
+\ln Z \approx 3e^{-2\theta_{\text{rot}}/T}.
+\]
+Hence
+\begin{equation}
+U = NkT^2\pdc{\ln Z}{T}{V} = 6Nk\theta_{\text{rot}}e^{-2\theta_{\text{rot}}/T}, \quad \theta_{\text{rot}} \gg T \eqn{15.18}
+\end{equation}
+and
+\begin{equation}
+C_{V,\text{rot}} = \pdc{U}{T}{V} = 3Nk\left(\frac{2\theta_{\text{rot}}}{T}\right)^{\!2}e^{-2\theta_{\text{rot}}/T}, \quad \theta_{\text{rot}} \gg T \eqn{15.19}
+\end{equation}
+Again, we see that $C_V$ approaches zero as $T$ approaches zero, as it must. Figure~\fr{15.4} shows schematically the contribution of rotation to the heat capacity as a function of temperature.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig15-04}
+\figcaption{15.4}{Variation with temperature of the heat capacity of an assembly of rigid rotators.}
+\end{figure}
+
+\sect{Electronic Excitation}{ELECTRONIC EXCITATION}
+
+The electronic partition function can be written
+\begin{equation}
+Z \approx g_0 + g_1e^{-\theta_e/T}, \eqn{15.20}
+\end{equation}
+where $g_0$ and $g_1$ are, respectively, the degeneracies of the ground state and the first excited state, and $\theta_e$ is the energy separation of the two lowest states divided by Boltzmann's constant $k$. For most gases, the higher electronic states are not excited ($\theta_e \sim 120{,}000$~K for hydrogen) and $Z \approx g_0$. Thus the partition
+% Source PDF 302
+\origpage{288}%
+function at practical temperatures makes no contribution to the external\ednote{For ``external'' read ``internal.''} energy or heat capacity.
+
+\sect{The Total Heat Capacity}{THE TOTAL HEAT CAPACITY}
+
+We are finally in a position to account fully for the behavior of $C_V$ as a function of $T$ for a diatomic gas at temperatures in the usual range of interest. Assuming that electronic excitations are negligible, we have
+\[
+C_V = C_{V,\text{tr}} + C_{V,\text{rot}} + C_{V,\text{vib}}.
+\]
+Thus, at ordinary temperatures,
+\[
+C_V = \frac{3}{2}Nk + Nk + Nk\left(\frac{\theta_{\text{vib}}}{T}\right)^{\!2}\frac{e^{\theta_{\text{vib}}/T}}{(e^{\theta_{\text{vib}}/T} - 1)^2},
+\]
+or
+\begin{equation}
+C_V = Nk\left[\frac{5}{2} + \left(\frac{\theta_{\text{vib}}}{T}\right)^{\!2}\frac{e^{\theta_{\text{vib}}/T}}{(e^{\theta_{\text{vib}}/T} - 1)^2}\right]. \eqn{15.21}
+\end{equation}
+Table~\tr{15.2} gives values for $\theta_{\text{vib}}$ for several diatomic gases.
+
+\begin{table}[htbp]\centering
+\begin{minipage}{.42\linewidth}
+\hrule height .08em \vspace{1ex}
+\tabcaption{15.2}{Characteristic temperatures of vibration of diatomic molecules.}
+\small
+\begin{tabular*}{\linewidth}{@{\hspace{2.5em}\extracolsep{\fill}}cr@{\hspace{3.2em}}}
+\toprule
+Substance & \multicolumn{1}{c@{\hspace{2.5em}}}{$\theta_{\text{vib}}$ (K)}\\
+\midrule
+H$_2$ & 6140\\
+O$_2$ & 2239\\
+N$_2$ & 3352\\
+HCl & 4150\\
+CO & 3080\\
+NO & 2690\\
+Cl$_2$ & 810\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{table}
+
+At the lowest temperatures at which the system exists in the gaseous phase, the molecular motion is solely translational, contributing $(3/2)Nk = (3/2)nR$ to the heat capacity. As the temperature increases and approaches $\theta_{\text{rot}}$, rotational quantum states are excited. Eventually, for $T \gg \theta_{\text{rot}}$, the rotational contribution becomes equal to $nR$, corresponding to two rotational degrees of freedom. Therefore, the heat capacity steps up to $(5/2)nR$ in the region $\theta_{\text{rot}} \ll T \ll \theta_{\text{vib}}$. Since room temperature lies within this range, this is the value usually given for the heat capacity of a diatomic gas.
+
+% Source PDF 303
+\origpage{289}%
+At elevated temperatures, the higher vibrational states are excited and the heat capacity exhibits two additional degrees of freedom, rising asymptotically to a value of $(7/2)nR$ for $T \gg \theta_{\text{vib}}$. The characteristic temperature of vibration depends on the bond strength between the two atoms of the molecule and on their masses. In some cases, the diatomic molecules disassociate as the vibrational energy overcomes the bonding energy.
+
+Experimental values of the heat capacity at constant volume are close to predicted values over a wide range of temperature. Values of $C_V/nR$ are shown for hydrogen on a logarithmic scale in Figure~\fr{15.5}. An understanding of the temperature variation of the heat capacity of diatomic gases is surely an outstanding triumph of quantum statistical theory.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig15-05}
+\figcaption{15.5}{Values of $C_V/nR$ for hydrogen (H$_2$) as a function of temperature. The temperature scale is logarithmic. (Adapted from \emph{Thermodynamics, Kinetic Theory, and Statistical Thermodynamics,} 3rd edition, by F.W. Sears and G.L. Salinger, Addison-Wesley, 1975.)}
+\end{figure}
+
+\problems
+
+\begin{problem}{15-1}
+\begin{parts}
+\item Calculate the fractional number $N_j/N$ of oscillators in the three lowest quantum states ($j = 0, 1, 2$) for $T = \theta/4$ and for $T = \theta$.
+\item Sketch $N_j/N$ versus $j$ for the two temperatures.
+\end{parts}
+\end{problem}
+
+\begin{problem}{15-2}
+\begin{parts}
+\item For a system of localized \emph{distinguishable} oscillators, Boltzmann statistics applies. Show that the entropy $S$ is given by
+\[
+S = -k\sum_jN_j\ln\left(\frac{N_j}{N}\right).
+\]
+% Source PDF 304
+\origpage{290}%
+\item Substitute the Boltzmann distribution in the previous result to show that
+\[
+S = \frac{U}{T} + Nk\ln Z.
+\]
+\item Using the expressions derived in the text for $U$ and $T$,\ednote{For $T$ read $Z$; the expressions are Equations~\er{15.8} and~\er{15.3}.} prove that
+\[
+S = Nk\left[\frac{\theta/T}{e^{\theta/T} - 1} - \ln(1 - e^{-\theta/T})\right],
+\]
+where $\theta = h\nu/k$. Examine the behavior of $S$ as $T$ approaches zero.
+\end{parts}
+\end{problem}
+
+\begin{problem}{15-3}
+Consider 1000 diatomic molecules at a temperature $\theta_{\text{vib}}/2$.
+\begin{parts}
+\item Find the number in each of the three lowest vibrational states.
+\item Find the vibrational energy of the system.
+\end{parts}
+\end{problem}
+
+\begin{problem}{15-4}
+\begin{parts}
+\item In the low temperature approximation of Section~\reflink{sec:15.4}{15-4}, show that the Helmholtz function for rotation is
+\[
+F_{\text{rot}} = -3NkTe^{-2\theta_{\text{rot}}/T}.
+\]
+\item Use the reciprocal relation $S = -\spdc{F}{T}{V}$ to find the entropy $S_{\text{rot}}$ in the same approximation. Note that $S \to 0$ as $T \to 0$, in agreement with the third law.
+\end{parts}
+\end{problem}
+
+\begin{problem}{15-5}
+As an alternative evaluation of $Z_{\text{rot}}$ to that given in the text, assume that for $T \gg \theta_{\text{rot}}$ the numbers $l$ in the sum of Equation~\er{15.13} are large compared with unity and replace the summation by integration with respect to $l$. Show that $Z_{\text{rot}} = T/\theta_{\text{rot}}$.
+\end{problem}
+
+\begin{problem}{15-6}
+Use the data of Table~\tr{15.1} to determine $r_0$, the equilibrium distance between the nuclei, for
+\begin{parts}
+\item an H$_2$ molecule;
+\item a CO molecule.
+\end{parts}
+\end{problem}
+
+\begin{problem}{15-7}
+Consider a diatomic gas near room temperature. Show that the entropy is
+\[
+S = Nk\left\{\frac{7}{2} + \ln\left[\frac{V}{N}\left(\frac{2\pi mk}{h^2}\right)^{\!3/2}\frac{T^{5/2}}{2\theta_{\text{rot}}}\right]\right\},
+\]
+if the atoms of the diatomic molecule are identical.
+\end{problem}
+
+\begin{problem}{15-8}
+For a kilomole of nitrogen (N$_2$) at standard temperature and pressure, compute (a)~the internal energy $U$; (b)~the Helmholtz function $F$; and (c)~the entropy $S$.
+\end{problem}
+
+\begin{problem}{15-9}
+Using the relation
+\[
+P = NkT\pdc{\ln Z}{V}{T},
+\]
+show that the equation of state of a diatomic gas is the same as that of a monatomic gas.
+\end{problem}
+
+\begin{problem}{15-10}
+Calculate the specific heat capacity at constant volume for hydrogen (H$_2$) at $T = 2000$~K.
+\end{problem}

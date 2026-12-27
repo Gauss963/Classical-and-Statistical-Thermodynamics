@@ -1,0 +1,12 @@
+% scan page 264
+% levels at x=525.8+43k, tops y=1474.7+32.1k; both lines have the slope 32.1/43 and are 116.5 apart horizontally
+\begin{tikzpicture}[scan]
+\draw[axis] (472.5,1688.3) -- (472.5,1401);
+\draw[axis] (472.5,1688.3) -- (898,1688.3);
+\foreach \x/\y in {525.8/1474.7,568.8/1506.8,611.8/1538.9,654.8/1571,697.8/1603.1}
+  \draw[curve,-{Latex[length=2.3mm,width=1.7mm]}] (\x,1688.3) -- (\x,\y) -- (\x+116.5,\y);
+\draw[curve,dash pattern=on 6.4pt off 3.8pt] (503.2,1457.8) -- (752,1643.5);
+\draw[curve,dash pattern=on 3.2pt off 3.4pt] (595,1439.4) -- (843.2,1624.7);
+\node[lab] at (448.5,1478) {$N_j$};
+\node[lab] at (918,1692) {$\varepsilon_j$};
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+% scan page 234
+\begin{tikzpicture}[scan]
+\draw[dashes,dash pattern=on 6pt off 3.4pt] (502.8,174.8) -- (936,174.8);
+\draw[axis] (502.8,539.3) -- (502.8,147.5);
+\draw[axis] (502.8,539.3) -- (950,539.3);
+\draw (700.5,539.3) -- (700.5,520.5);
+\draw (898.2,539.3) -- (898.2,519.5);
+\draw[curve] (502.8,539.3) -- (650,533) .. controls (680,531.5) and (686.3,522) .. (687,506)
+  .. controls (687.8,470) and (689.8,360) .. (691,290) .. controls (691.9,235) and (691,174.8) .. (699.6,174.8)
+  .. controls (706,174.8) and (706.2,215) .. (708.4,284) .. controls (710,350) and (713.6,455) .. (715,506)
+  .. controls (716,524) and (722,532) .. (745,533) -- (898.2,539.3);
+\draw[pointer] (721,150) -- (701.3,172.5);
+\node[lab,anchor=base east] at (491,183.5) {$10^{300}$};
+\node[lab,anchor=base west] at (727,157) {totally random region};
+\node[lab,anchor=base east] at (667,286) {ordered region};
+\node[lab,anchor=base west] at (726,286) {ordered region};
+\node[lab,anchor=base] at (493.5,569) {0};
+\node[lab,anchor=base] at (700.5,569) {500};
+\node[lab,anchor=base] at (899,569) {1000};
+\node[lab,anchor=base] at (701,606) {$N_1$};
+\node[lab,anchor=base] at (450,371) {$w$};
+\end{tikzpicture}

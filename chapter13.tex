@@ -1,0 +1,802 @@
+% Source PDF 247
+\chapter{Classical and Quantum Statistics}\label{ch:13}
+\origpage{233}%
+\begin{opening}
+\opensec{13.1}{Boltzmann Statistics}
+\opensec{13.2}{The Method of Lagrange Multipliers}
+\opensec{13.3}{The Boltzmann Distribution}
+\opensec{13.4}{The Fermi-Dirac Distribution}
+\opensec{13.5}{The Bose-Einstein Distribution}
+\opensec{13.6}{Dilute Gases and the Maxwell-Boltzmann Distribution}
+\opensec{13.7}{The Connection Between Classical and Statistical Thermodynamics}
+\opensec{13.8}{Comparison of the Distributions}
+\opensec{13.9}{Alternative Statistical Models}
+\end{opening}
+% Source PDF 248
+\origpage{234}%
+% Source PDF 249
+\origpage{235}%
+\sect{Boltzmann Statistics}{BOLTZMANN STATISTICS}
+
+We wish to determine the equilibrium configuration for an assembly of $N$ \textit{distinguishable} noninteracting particles subject to the constraints (Equations~\er{12.8} and \er{12.9})
+\begin{align}
+\sum_{j=1}^{n} N_j &= N, \eqn{13.1}\\
+\sum_{j=1}^{n} N_j\varepsilon_j &= U. \eqn{13.2}
+\end{align}
+Here $N_j$ is the number of particles with single-particle energy $\varepsilon_j$; $N$ and $U$ are assumed to be fixed quantities. Our goal is to find the occupation number of each energy level when the thermodynamic probability is a maximum.
+
+We need to allow for degeneracy. Consider the first energy level, $j = 1$. The number of ways of selecting $N_1$ particles from a total of $N$ to be placed in the first level is
+\[
+\binom{N}{N_1} = \frac{N!}{N_1!(N - N_1)!}.
+\]
+We ask: in how many ways can these $N_1$ particles be arranged in the first level? There are $g_1$ quantum states in the first level, so for each particle there are $g_1$ choices. That is, there are $(g_1)^{N_1}$ possibilities in all. (Suppose that $g_1 = 2$ and $N_1 = 3$. For each particle there are two choices, so there are $2^3$ choices total (Figure~\fr{13.1}).)
+
+\begin{figure}[htbp]\centering
+\input{figures/fig13-01}
+\figcaption{13.1}{The eight arrangements of three distinguishable particles in two quantum states, a and b. The particles are labeled 1, 2 and 3.}
+\end{figure}
+
+Thus the number of ways to put $N_1$ particles into a level containing $g_1$ distinct options is
+\[
+\frac{N!\,{g_1}^{N_1}}{N_1!(N - N_1)!}.
+\]
+% Source PDF 250
+\origpage{236}%
+For the second energy level, the situation is the same, except that there are only $(N - N_1)$ particles remaining to deal with:
+\[
+\frac{(N - N_1)!\,{g_2}^{N_2}}{N_2!(N - N_1 - N_2)!}
+\]
+Continuing the process, we obtain
+\begin{align}
+w_{\text{B}}(N_1, N_2 \ldots N_n) &= \frac{N!\,{g_1}^{N_1}}{N_1!(N - N_1)!} \times \frac{(N - N_1)!\,{g_2}^{N_2}}{N_2!(N - N_1 - N_2)!}\notag\\[1ex]
+&\quad \times \frac{(N - N_1 - N_2)!\,{g_3}^{N_3}}{N_3!(N - N_1 - N_2 - N_3)!}\cdots\notag\\[1ex]
+&= N!\,\frac{{g_1}^{N_1}{g_2}^{N_2}{g_3}^{N_3}\ldots}{N_1!\,N_2!\,N_3!\ldots} = N!\prod_{j=1}^{n}\frac{{g_j}^{N_j}}{N_j!}. \eqn{13.3}
+\end{align}
+Having developed the statistics $w_{\text{B}}$ for the so-called Boltzmann distribution, our task is to maximize $w$, subject to the conditions of Equations~\er{13.1} and \er{13.2}.
+
+\sect{The Method of Lagrange Multipliers}{THE METHOD OF LAGRANGE MULTIPLIERS}
+
+The so-called method of Lagrange multipliers is tailor-made for our problem. Suppose we wish to maximize a function $f(x, y)$ of two variables subject to the constraint $\phi(x, y) = \text{constant}$. We must satisfy the condition
+\[
+df = \pd{f}{x}\,dx + \pd{f}{y}\,dy = 0.
+\]
+% Source PDF 251
+\origpage{237}%
+If $dx$ and $dy$ were independent, we would conclude that $\partial f/\partial x = \partial f/\partial y = 0$. However, they are not independent but are related by the constraint equation, which can be differentiated to give
+\[
+d\phi = \pd{\phi}{x}\,dx + \pd{\phi}{y}\,dy = 0.
+\]
+It follows that
+\[
+\frac{\partial f/\partial x}{\partial\phi/\partial x} = \frac{\partial f/\partial y}{\partial\phi/\partial y}.
+\]
+If we let the common ratio be the constant $-\alpha$, we then have
+\begin{equation}
+\pd{f}{x} + \alpha\pd{\phi}{x} = 0, \quad \pd{f}{y} + \alpha\pd{\phi}{y} = 0. \eqn{13.4}
+\end{equation}
+These are exactly the expressions we would get if we attempted to maximize the function $f + \alpha\phi$ without the constraint. The method adds a new unknown $\alpha$ called the Lagrange multiplier; it is the price we pay for the constraint.
+
+The extension to a function of $n$ variables is straightforward. Let
+\begin{equation}
+f = f(x_1, x_2, \ldots\, x_n) \eqn{13.5}
+\end{equation}
+be subject to the condition
+\begin{equation}
+\phi = \phi(x_1, x_2, \ldots\, x_n) = \text{constant}. \eqn{13.6}
+\end{equation}
+For a maximum, $df = 0$. Since $\phi$ is a constant, $d\phi = 0$. The method gives
+\begin{equation}
+\pd{f}{x_i} + \alpha\pd{\phi}{x_i} = 0, \quad i = 1, 2, 3 \ldots n. \eqn{13.7}
+\end{equation}
+These equations, together with Equation~\er{13.6}, constitute a set of $n + 1$ equations that can in principle be solved for the independent variables $x_1, x_2, \ldots\, x_n$ and the Lagrange multiplier $\alpha$.
+
+If there are \textit{two} constraint relations, as in our case (Equations~\er{13.1} and \er{13.2}),
+\begin{align}
+\phi &= \phi(x_1, x_2, \ldots\, x_n), \eqn{13.8}\\
+\psi &= \psi(x_1, x_2, \ldots\, x_n), \eqn{13.9}
+\end{align}
+% Source PDF 252
+\origpage{238}%
+we must introduce two arbitrary multipliers $\alpha$ and $\beta$. In this case, we have a set of $n + 2$ equations---the two constraint equations and the $n$ equations of the form
+\begin{equation}
+\pd{f}{x_i} + \alpha\pd{\phi}{x_i} + \beta\pd{\psi}{x_i} = 0, \quad i = 1, 2, 3 \ldots n. \eqn{13.10}
+\end{equation}
+Thus the problem is fully specified. The multipliers are often called ``undetermined,'' but they can be found.
+
+\sect{The Boltzmann Distribution}{THE BOLTZMANN DISTRIBUTION}
+
+Because $\ln w$ is a monotonically increasing function of $w$, maximizing $\ln w$ is equivalent to maximizing $w$. The logarithm is much easier to work with. From Equation~\er{13.3}, we have
+\begin{equation}
+\ln w = \ln N! + \sum_{i=1}^{n} N_i\ln g_i - \sum_{i=1}^{n}\ln N_i!. \eqn{13.11}
+\end{equation}
+
+Since we are concerned with very large numbers, we can safely use Stirling's approximation and write
+\begin{equation}
+\ln w = \ln N! + \sum_i N_i\ln g_i - \sum_i N_i\ln N_i + \sum_i N_i. \eqn{13.12}
+\end{equation}
+We needn't approximate $\ln N!$ because it is a constant that vanishes upon differentiation.
+
+In applying the method of Lagrange multipliers, we take partial derivatives with respect to a particular value $N_j$ of the set $(N_1, N_2, \ldots\, N_i \ldots N_n)$. Thus
+\begin{equation}
+\pd{\ln w}{N_j} + \alpha\pd{\phi}{N_j} + \beta\pd{\psi}{N_j} = 0, \eqn{13.13}
+\end{equation}
+where
+\begin{equation}
+\phi = \sum_i N_i \quad\text{and}\quad \psi = \sum_i N_i\varepsilon_i. \eqn{13.14}
+\end{equation}
+So
+\begin{equation}
+\pd{}{N_j}\biggl[\sum_i N_i\ln g_i - \sum_i N_i\ln N_i + \sum_i N_i\biggr] + \alpha\pd{}{N_j}\biggl(\sum_i N_i\biggr) + \beta\pd{}{N_j}\biggl(\sum_i N_i\varepsilon_i\biggr) = 0. \eqn{13.15}
+\end{equation}
+% Source PDF 253
+\origpage{239}%
+In working out the derivatives, we note that the only terms of the sums whose derivatives with respect to $N_j$ are other than zero are those for which $i = j$. Therefore, Equation~\er{13.15} reduces to
+\begin{equation}
+\ln g_j - \ln N_j {\underbrace{{}- \frac{N_j}{N_j} + 1}_{=0}} + \alpha + \beta\varepsilon_j = 0. \eqn{13.16}
+\end{equation}
+Then
+\[
+\ln\left(\frac{N_j}{g_j}\right) = \alpha + \beta\varepsilon_j,
+\]
+or
+\begin{equation}
+\frac{N_j}{g_j} = e^{\alpha + \beta\varepsilon_j} \equiv f_j(\varepsilon_j). \eqn{13.17}
+\end{equation}
+Equation~\er{13.17} gives, for every energy level of the system, the number of particles per quantum state for the equilibrium configuration of the assembly. The result, obtained under the assumption of distinguishable particles, is called the Boltzmann distribution function.
+
+The constants $\alpha$ and $\beta$ are related to the physical properties of the assembly. We consider $\beta$ first. If we multiply Equation~\er{13.16} by $N_j$ and sum over $j$, we obtain
+\[
+\sum_j N_j\ln g_j - \sum_j N_j\ln N_j + \alpha\sum_j N_j + \beta\sum_j N_j\varepsilon_j = 0,
+\]
+or
+\[
+\sum_j N_j\ln g_j - \sum_j N_j\ln N_j = -\alpha N - \beta U.
+\]
+The two terms on the left-hand side appear in the expression for $\ln w$ of Equation~\er{13.12}. Making the substitution, we get
+\[
+\ln w = \ln N! + N - \alpha N - \beta U.
+\]
+Simplifying, we have
+\[
+\ln w = C - \beta U,
+\]
+% Source PDF 254
+\origpage{240}%
+where $C$ is a constant. Using the statistical definition of entropy,
+\begin{equation}
+S = k\ln w = S_0 - k\beta U, \eqn{13.18}
+\end{equation}
+where $S_0$ is the constant $kC$.
+
+From classical theory,
+\[
+dS = \frac{dU}{T} + \frac{P\,dV}{T} = \pdc{S}{U}{V}dU + \pdc{S}{V}{U}dV,
+\]
+giving
+\begin{equation}
+\pdc{S}{U}{V} = \frac{1}{T}. \eqn{13.19}
+\end{equation}
+From Equation~\er{13.18},
+\begin{equation}
+\pdc{S}{U}{V} = -k\beta. \eqn{13.20}
+\end{equation}
+It follows that
+\begin{equation}
+\beta = -\frac{1}{kT}. \eqn{13.21}
+\end{equation}
+The association of the classical expression with the statistical expression for the entropy suggests that the temperature is a Lagrange multiplier!\fn{Some texts give $\beta = +1/kT$. The positive sign comes from the choice of sign of the Lagrange multiplier, which is arbitrary.} Note that the partial derivative in Equation~\er{13.19} is taken with the volume held constant. The constancy of $V$ is implied when we write Equation~\er{13.2}, since $\varepsilon_j \propto V^{-2/3}$, as we saw in Chapter~\chr{12}.
+
+Substituting Equation~\er{13.21} in Equation~\er{13.17}, we obtain
+\[
+N_j = g_j e^{\alpha}e^{-\varepsilon_j/kT}.
+\]
+The value of $\alpha$ can easily be found from the first constraint equation (Equation~\er{13.1}):
+\[
+N = \sum_j N_j = e^{\alpha}\sum_j g_j e^{-\varepsilon_j/kT},
+\]
+% Source PDF 255
+\origpage{241}%
+so that
+\[
+e^{\alpha} = \frac{N}{\displaystyle\sum_j g_j e^{-\varepsilon_j/kT}},
+\]
+and hence
+\begin{equation}
+f_j = \frac{N_j}{g_j} = \frac{Ne^{-\varepsilon_j/kT}}{\displaystyle\sum_j g_j e^{-\varepsilon_j/kT}} \quad\text{(Boltzmann distribution)}, \eqn{13.22}
+\end{equation}
+where $f_j$ is the probability of occupation of a single state belonging to the $j$th energy level.
+
+The sum in the denominator has a special significance. It is called the \textit{partition function} or sum-over-states (\textit{Zustandsumme} in German), and is represented by the symbol $Z$:
+\begin{equation}
+Z \equiv \sum_{j=1}^{n} g_j e^{-\varepsilon_j/kT}. \eqn{13.23}
+\end{equation}
+The partition function depends on the temperature and on the parameters that determine the energy levels and quantum states.
+
+If the energy levels are crowded together very closely, as they are for a gaseous assembly, the degeneracy $g_j$ may be replaced by $g(\varepsilon)\,d\varepsilon$, the number of states in the energy range from $\varepsilon$ to $\varepsilon + d\varepsilon$. Correspondingly, $N_j$ can be replaced by $N(\varepsilon)\,d\varepsilon$, the number of particles in the range $\varepsilon$ to $\varepsilon + d\varepsilon$. We then obtain the continuous distribution function
+\begin{equation}
+f(\varepsilon) \equiv \frac{N(\varepsilon)}{g(\varepsilon)} = \frac{Ne^{-\varepsilon/kT}}{\displaystyle\int g(\varepsilon)e^{-\varepsilon/kT}\,d\varepsilon}. \eqn{13.24}
+\end{equation}
+The equation is completely analogous to the expression for the discrete energy spectrum.
+
+It is worth noting that the occupation numbers are fully determined by the temperature and the volume (which established the energy levels and the degeneracies). The set of occupation numbers, in turn, that maximize $w$ specify the equilibrium macrostate. Thus two state variables define a thermodynamic state, exactly as in the classical theory.
+
+The maximization of $w$ does not absolutely require the use of Lagrange multipliers; an alternative method is given in Appendix~\chr{C}.
+
+% Source PDF 256
+\origpage{242}%
+\sect{The Fermi-Dirac Distribution}{THE FERMI-DIRAC DISTRIBUTION}
+
+As we have discussed, Boltzmann statistics can be applied when the particles of the assembly are distinguishable---say, by their positions in a solid lattice. In this section we assume (1) that the particles are identical and \textit{indistinguishable}, and (2) that they obey the \textit{Pauli exclusion principle}. This means that no quantum state can accept more than one particle, taking spin into account. Such particles have half-integer spin and are given the generic name \textit{fermion}. Examples of fermions are electrons, positrons, protons, neutrons, and muons. An important application of Fermi-Dirac statistics is to the behavior of free electrons in metals and semi-conductors.
+
+Invoking once again our picture of energy level shelves with quantum state boxes resting on them, we emphasize that in the Fermi-Dirac case, one particle or no particle occupies a given state so that $N_j \leq g_j$ for all $j$ (Figure~\fr{13.2}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig13-02}
+\figcaption{13.2}{Fermions in quantum states with energy $\varepsilon_j$.}
+\end{figure}
+
+In determining the thermodynamic probability for a given macrostate we note that the group of $g_j$ states is divisible into two subgroups: $N_j$ of the states are to contain one particle and $(g_j - N_j)$ of the states must be unoccupied. The counting problem is precisely the same as that of the coin-tossing experiment, where we divided $N$ particles into $N_1$ heads and $N - N_1$ tails and obtained
+\[
+w = \frac{N!}{N_1!(N - N_1)!}.
+\]
+Here
+\begin{equation}
+w_j = \frac{g_j!}{N_j!(g_j - N_j)!} \eqn{13.25}
+\end{equation}
+for the $j$th energy level. The total number of microstates corresponding to an allowable configuration is simply the product of the individual factors of the form of Equation~\er{13.25} for all the levels:
+\begin{equation}
+w_{\text{FD}}(N_1, N_2, \ldots\, N_n) = \prod_{j=1}^{n}\frac{g_j!}{N_j!(g_j - N_j)!}. \eqn{13.26}
+\end{equation}
+To maximize $w_{\text{FD}}$ we follow exactly the same procedure as in the case of Boltzmann statistics. We use the method of Lagrange multipliers, assuming
+% Source PDF 257
+\origpage{243}%
+conservation of particles and energy, to calculate the occupation numbers for the equilibrium macrostate. Taking the logarithm of $w_{\text{FD}}$, we have
+\begin{equation}
+\ln w_{\text{FD}} = \sum_i \ln g_i! - \sum_i \ln N_i! - \sum_i \ln(g_i - N_i)!. \eqn{13.27}
+\end{equation}
+Using Stirling's approximation, this becomes
+\begin{align}
+\ln w_{\text{FD}} &= \sum_i[g_i\ln g_i - g_i - N_i\ln N_i + N_i - (g_i - N_i)\ln(g_i - N_i) + (g_i - N_i)]\notag\\
+&= \sum_i[g_i\ln g_i - N_i\ln N_i - (g_i - N_i)\ln(g_i - N_i)]. \eqn{13.28}
+\end{align}
+Since $\displaystyle\sum_i N_i = N$ and $\displaystyle\sum_i N_i\varepsilon_i = U$, the equations
+\[
+\pd{(\ln w_{\text{FD}})}{N_j} + \alpha\pd{\phi}{N_j} + \beta\pd{\psi}{N_j} = 0, \quad j = 1, 2, \ldots\, n.
+\]
+lead to
+\begin{align}
+-\pd{}{N_j}\biggl[\sum_i N_i\ln N_i &+ \sum_i(g_i - N_i)\ln(g_i - N_i)\biggr]\notag\\
+{}+ \alpha\pd{}{N_j}\biggl(\sum_i N_i\biggr) &+ \beta\pd{}{N_j}\biggl(\sum_i N_i\varepsilon_i\biggr) = 0. \eqn{13.29}
+\end{align}
+Here we have taken into account that
+\[
+-\pd{}{N_j}\biggl(\sum_i g_i\ln g_i\biggr) = 0,
+\]
+since the $g_i$'s are not functions of the $N_i$'s. Working out the derivatives, we obtain
+\[
+-\ln N_j - {\underbrace{\frac{N_j}{N_j}}_{1}} + \ln(g_j - N_j) - {\underbrace{\frac{(g_j - N_j)}{(g_j - N_j)}(-1)}_{-1}} = -\alpha - \beta\varepsilon_j,
+\]
+or
+\[
+\ln\left(\frac{g_j}{N_j} - 1\right) = -\alpha - \beta\varepsilon_j,
+\]
+% Source PDF 258
+\origpage{244}%
+or
+\begin{equation}
+\frac{N_j}{g_j} = \frac{1}{e^{-\alpha - \beta\varepsilon_j} + 1}. \eqn{13.30}
+\end{equation}
+As before, we set $\beta = -1/kT$. However, the determination of the other Lagrange multiplier by summing over the $N_j$'s doesn't work for this distribution. Provisionally, we associate $\alpha$ with the chemical potential $\mu$ divided by $kT$, and reserve for later the physical interpretation of this connection. Thus we set
+\begin{equation}
+\alpha = \frac{\mu}{kT}, \eqn{13.31}
+\end{equation}
+so that \er{13.30} becomes
+\begin{equation}
+f_j \equiv \frac{N_j}{g_j} = \frac{1}{e^{(\varepsilon_j - \mu)/kT} + 1} \quad\text{(Fermi-Dirac distribution)}. \eqn{13.32}
+\end{equation}
+The corresponding result for the continuous energy spectrum is
+\begin{equation}
+f(\varepsilon) = \frac{1}{e^{(\varepsilon - \mu)/kT} + 1}. \eqn{13.33}
+\end{equation}
+
+\sect{The Bose-Einstein Distribution}{THE BOSE-EINSTEIN DISTRIBUTION}
+
+Not all elementary particles obey the Pauli exclusion principle; photons are the most notable exception. Thus we need statistics for \textit{indistinguishable} particles, any number of which can occupy a given quantum state. Such particles have zero or integer spin and are called \textit{bosons}. The statistics developed for this case leads to the Bose-Einstein distribution, named after its inventors.
+
+Counting microstates here is slightly more complicated than it is for Fermi-Dirac statistics. For the $j$th energy level there will be $g_j$ quantum states containing a total of $N_j$ identical particles with no restriction on the number of particles in each state. It is convenient to depict the arrangement of the $N_j$ particles among the $g_j$ states by $(g_j - 1)$ partitions or lines and $N_j$ dots (Figure~\fr{13.3}).
+% Source PDF 259
+\origpage{245}%
+Now, we can obtain new microstates by shuffling the lines and dots while keeping the numbers $g_j$ and $N_j$ fixed. We ask: in how many ways can the $(N_j + g_j - 1)$ symbols (lines and dots) be arranged into $(g_j - 1)$ lines and $N_j$ dots? Again we have the binomial problem of the coin-tossing experiment. Clearly the answer is
+\begin{equation}
+w_j = \frac{(N_j + g_j - 1)!}{N_j!(g_j - 1)!} \eqn{13.34}
+\end{equation}
+for the $j$th energy level. The number of microstates for a given macrostate is, then, the extended product
+\begin{equation}
+w_{\text{BE}}(N_1, N_2 \ldots N_n) = \prod_{j=1}^{n}\frac{(N_j + g_j - 1)!}{N_j!(g_j - 1)!}. \eqn{13.35}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig13-03}
+\figcaption{13.3}{Bosons in quantum states with energy $\varepsilon_j$.}
+\end{figure}
+
+Taking the logarithm of Equation~\er{13.35}, we have
+\begin{equation}
+\ln w_{\text{BE}} = \sum_i \ln(N_i + g_i - 1)! - \sum_i \ln N_i! - \sum_i \ln(g_i - 1)!. \eqn{13.36}
+\end{equation}
+Invoking Stirling's approximation, we obtain
+\begin{align}
+\ln w_{\text{BE}} &= \sum_i[(N_i + g_i - 1)\ln(N_i + g_i - 1) - (N_i + g_i - 1) - N_i\ln N_i\notag\\
+&\qquad {}+ N_i - (g_i - 1)\ln(g_i - 1) + (g_i - 1)]\notag\\[.6ex]
+&= \sum_i[(N_i + g_i - 1)\ln(N_i + g_i - 1) - N_i\ln N_i - (g_i - 1)\ln(g_i - 1)]. \eqn{13.37}
+\end{align}
+With the constraints taken into consideration, the method of Lagrange multipliers gives
+\[
+\pd{(\ln w_{\text{BE}})}{N_j} + \alpha\pd{\phi}{N_j} + \beta\pd{\psi}{N_j} = 0, \quad j = 1, 2, 3, \ldots\, n,
+\]
+which leads to
+\begin{align}
+\pd{}{N_j}\biggl[\sum_i(N_i + g_i - 1)&\ln(N_i + g_i - 1) - \sum_i N_i\ln N_i\biggr]\notag\\
+{}+ \alpha\pd{}{N_j}\biggl(\sum_i N_i\biggr) &+ \beta\pd{}{N_j}\biggl(\sum_i N_i\varepsilon_i\biggr) = 0, \eqn{13.38}
+\end{align}
+% Source PDF 260
+\origpage{246}%
+or
+\[
+\ln(N_j + g_j - 1) + {\underbrace{\frac{N_j + g_j - 1}{N_j + g_j - 1}}_{1}} - \ln N_j - {\underbrace{\frac{N_j}{N_j}}_{1}} = -\alpha - \beta\varepsilon_j.
+\]
+This gives
+\[
+\ln\left(\frac{N_j + g_j - 1}{N_j}\right) = -\alpha - \beta\varepsilon_j.
+\]
+Neglecting unity compared with $N_j + g_j$, we obtain the result
+\begin{equation}
+\frac{N_j}{g_j} = \frac{1}{e^{-\alpha - \beta\varepsilon_j} - 1}. \eqn{13.39}
+\end{equation}
+With $\beta = -1/kT$ and $\alpha = \mu/kT$, we have
+\begin{equation}
+f_j \equiv \frac{N_j}{g_j} = \frac{1}{e^{(\varepsilon_j - \mu)/kT} - 1} \quad\text{(Bose-Einstein distribution)}. \eqn{13.40}
+\end{equation}
+For the continuous energy spectrum,
+\begin{equation}
+f(\varepsilon) = \frac{1}{e^{(\varepsilon - \mu)/kT} - 1}. \eqn{13.41}
+\end{equation}
+
+\sect{Dilute Gases and the Maxwell-Boltzmann Distribution}{DILUTE GASES AND THE MAXWELL-BOLTZMANN DISTRIBUTION}
+
+Since elementary particles have half-integral or integral spins, the particles of a \textit{gas} are either fermions or bosons; they are clearly one or the other. However, it is useful to consider another kind of statistics pertinent to a so-called \textit{dilute gas}. The word ``dilute'' means that for all energy levels, the occupation numbers are very small compared with the available number of quantum states (most quantum states are empty). We assume that
+\begin{equation}
+N_j \ll g_j, \quad\text{for all $j$}. \eqn{13.42}
+\end{equation}
+This condition holds for real gases except at very low temperatures.
+
+% Source PDF 261
+\origpage{247}%
+If in this region very few states are occupied at all, it is extremely unlikely that more than one particle will occupy a given state. Thus it is irrelevant whether or not the particles obey the Pauli exclusion principle, and we might therefore expect Fermi-Dirac and Bose-Einstein statistics to be approximately identical in the dilute gas limit. This is indeed the case, as can easily be seen. Recall Equation~\er{13.26},
+\begin{equation}
+w_{\text{FD}} = \prod_j\frac{g_j!}{N_j!(g_j - N_j)!}. \eqn{13.43}
+\end{equation}
+Now
+\[
+\frac{g_j!}{(g_j - N_j)!} = \frac{g_j(g_j - 1)(g_j - 2)\ldots(g_j - N_j + 1)(g_j - N_j)!}{(g_j - N_j)!} \approx {g_j}^{N_j},
+\]
+so that
+\begin{equation}
+w_{\text{FD}} \approx \prod_j\frac{{g_j}^{N_j}}{N_j!}, \quad N_j \ll g_j. \eqn{13.44}
+\end{equation}
+The approximate value is slightly \textit{greater} than the exact value since factors such as $(g_j - 1)$, $(g_j - 2)$, etc.\ are written as $g_j$.
+
+Similarly, for Bose-Einstein statistics, Equation~\er{13.35} is
+\begin{equation}
+w_{\text{BE}} = \prod_j\frac{(g_j + N_j - 1)!}{N_j!(g_j - 1)!}, \eqn{13.45}
+\end{equation}
+where
+\[
+(g_j + N_j - 1)! = (g_j + N_j - 1)(g_j + N_j - 2)\ldots(g_j + N_j - N_j)(g_j - 1)!.
+\]
+We see that in the numerator of Equation~\er{13.45} there are $N_j$ terms ahead of $(g_j - 1)!$ so that for $N_j \ll g_j$,
+\[
+(g_j + N_j - 1)! \approx {g_j}^{N_j}(g_j - 1)!,
+\]
+which is slightly \textit{less} than the exact expression. Thus
+\begin{equation}
+w_{\text{BE}} \approx \prod_j\frac{{g_j}^{N_j}(g_j - 1)!}{N_j!(g_j - 1)!} \approx \prod_j\frac{{g_j}^{N_j}}{N_j!}, \quad N_j \ll g_j, \eqn{13.46}
+\end{equation}
+
+% Source PDF 262
+\origpage{248}%
+It is apparent that for a dilute gas, Fermi-Dirac and Bose-Einstein statistics give virtually the same thermodynamic probability. This ``classical limit,'' called \textit{Maxwell-Boltzmann statistics}, was investigated long before the development of quantum mechanics. Note the difference between Maxwell-Boltzmann statistics, Equation~\er{13.46}, and Boltzmann statistics, Equation~\er{13.3}:
+\begin{equation}
+w_{\text{B}} = N!\,w_{\text{MB}}, \quad w_{\text{MB}} = \prod_j\frac{{g_j}^{N_j}}{N_j!}. \eqn{13.47}
+\end{equation}
+The much larger Boltzmann probability includes the \textit{permutation} $N!$ of the $N$ identifiable particles, giving rise to additional microstates.
+
+The distribution of particles among energy levels can be found by the usual method of Lagrange multipliers. However, the result can be written down immediately by observing that $w_{\text{MB}}$ and $w_{\text{B}}$ differ only by a constant---the factor $N!$. Since maximizing the thermodynamic probability involves taking derivatives and the derivative of a constant is zero, we get precisely the Boltzmann distribution
+\begin{equation}
+f_j \equiv \frac{N_j}{g_j} = \frac{Ne^{-\varepsilon_j/kT}}{Z} \quad\text{(Maxwell-Boltzmann distribution)}. \eqn{13.48}
+\end{equation}
+This should not come as a surprise: two functions differing only by a constant will have maximum values at the same point.
+
+Because the two distributions are identical, Boltzmann statistics and Maxwell-Boltzmann statistics are frequently confused with each other. Boltzmann statistics assumes distinguishable (localizable) particles and therefore has limited application, largely to solids and some liquids. For gases, either Fermi-Dirac or Bose-Einstein statistics applies, depending on the spin of the particles. Maxwell-Boltzmann statistics is a very useful approximation for the special case of a dilute gas, which is a good model for a real gas under most conditions. It so happens that the corresponding distribution is the same as the Boltzmann distribution.
+
+\sect{The Connection Between Classical and Statistical Thermodynamics}{THE CONNECTION BETWEEN CLASSICAL AND STATISTICAL THERMODYNAMICS}
+
+The statistical expression for internal energy is
+\[
+U = \sum_j N_j\varepsilon_j.
+\]
+% Source PDF 263
+\origpage{249}%
+Taking the differential, we have
+\begin{equation}
+dU = \sum_j \varepsilon_j\,dN_j + \sum_j N_j\,d\varepsilon_j, \eqn{13.49}
+\end{equation}
+where $\varepsilon_j$ is some function of an extensive property $X$ such as the volume:
+\[
+\varepsilon_j = \varepsilon_j(X).
+\]
+Since $d\varepsilon_j = (d\varepsilon_j/dX)\,dX$, it follows that
+\[
+\sum_j N_j\,d\varepsilon_j = \biggl[\sum_j N_j\od{\varepsilon_j}{X}\biggr]dX.
+\]
+Let
+\[
+Y \equiv -\sum_j N_j\od{\varepsilon_j}{X}.
+\]
+Then
+\[
+dU = \sum_j \varepsilon_j\,dN_j - Y\,dX.
+\]
+For two states with $X$ the same, $dX = 0$ and
+\begin{equation}
+(dU)_X = \sum_j \varepsilon_j\,dN_j. \eqn{13.50}
+\end{equation}
+
+The classical analog to Equation~\er{13.49} is
+\[
+dU = T\,dS - Y\,dX,
+\]
+so that
+\begin{equation}
+(dU)_X = T\,dS. \eqn{13.51}
+\end{equation}
+Comparing Equations~\er{13.50} and \er{13.51}, we see that
+\[
+\sum \varepsilon_j\,dN_j = T\,dS.
+\]
+% Source PDF 264
+\origpage{250}%
+Accordingly,
+\[
+\sum N_j\,d\varepsilon_j = -Y\,dX.
+\]
+Furthermore, since $\dbar Q_r = T\,dS$ and $\dbar W_r = Y\,dX$, it follows that
+\begin{equation}
+\sum \varepsilon_j\,dN_j = \dbar Q_r \quad\text{and}\quad \sum N_j\,d\varepsilon_j = -\dbar W_r. \eqn{13.52}
+\end{equation}
+The first equation states that heat transfer is energy resulting in a net redistribution of particles among the available energy levels, involving no work. In Figure~\fr{13.4} heat added to a system shifts particles from lower to higher energy levels.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig13-04}
+\figcaption{13.4}{Heat added to a system moves particles from lower to higher energy levels.}
+\end{figure}
+
+The second part of Equation~\er{13.52} can be interpreted in terms of an adiabatic reversible process (no heat flow) in which work is done \textit{on} the system (note the negative sign). An increase in the system's internal energy could therefore be brought about by a decrease in volume with an associated increase in the $\varepsilon_j$'s. The energy levels are shifted to higher values with no redistribution of the particles among the levels (Figure~\fr{13.5}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig13-05}
+\figcaption{13.5}{Work done on a system moves energy levels to higher values.}
+\end{figure}
+
+The relationships of the two parts of Equation~\er{13.52} provide a deeper understanding of the fundamental concepts of thermodynamics.
+
+% Source PDF 265
+\origpage{251}%
+We turn our attention next to the chemical potential, the quantity appearing thus far in two of the distribution functions. In Chapter~\chr{9} we saw that when matter is added to or taken from an open system, the change in internal energy is
+\begin{equation}
+dU = T\,dS - P\,dV + \mu\,dN, \eqn{13.53}
+\end{equation}
+where $\mu$ is the chemical potential defined on a \textit{per particle} basis.\fn{Equation~\er{9.1} is $dU = T\,dS - P\,dV + \mu^*dn$, where $\mu^*$ is the chemical potential defined as energy per kilomole. But $n = N/N_A$, where $N_A$ is Avogadro's number. Thus, if we define $\mu$ as $\mu^*/N_A$, then $\mu^*dn = \mu\,dN$; $\mu$ is the chemical potential energy \textit{per particle}.} Now the Helmholtz function is defined as $F = U - TS$ so that
+\[
+dF = T\,dS - P\,dV + \mu\,dN - T\,dS - S\,dT,
+\]
+or
+\[
+dF = -S\,dT - P\,dV + \mu\,dN.
+\]
+Therefore,
+\begin{equation}
+\mu = \pdc{F}{N}{T,V}. \eqn{13.54}
+\end{equation}
+Let us calculate first $S$ and then $F$ for Maxwell-Boltzmann statistics:
+\begin{equation}
+w_{\text{MB}} = \prod_j\frac{{g_j}^{N_j}}{N_j!}, \quad\text{with}\quad \frac{N_j}{g_j} = \frac{N}{Z}e^{-\varepsilon_j/kT}. \eqn{13.55}
+\end{equation}
+Then
+\begin{align}
+S = k\ln w &= k\biggl[\sum_j N_j\ln g_j - \sum_j \ln N_j!\biggr]\notag\\
+&\approx k\biggl[\sum_j N_j\ln g_j - \sum_j N_j\ln N_j + \sum_j N_j\biggr]\notag\\
+&= k\biggl[N - \sum_j N_j\ln\left(\frac{N_j}{g_j}\right)\biggr]. \eqn{13.56}
+\end{align}
+Substituting the distribution function of Equation~\er{13.55} in Equation~\er{13.56}, we obtain
+\[
+S = k\biggl[N - \ln N\sum_j N_j + \ln Z\sum_j N_j + \frac{1}{kT}\sum_j N_j\varepsilon_j\biggr],
+\]
+% Source PDF 266
+\origpage{252}%
+or
+\begin{equation}
+S = \frac{U}{T} + Nk(\ln Z - \ln N + 1). \eqn{13.57}
+\end{equation}
+Then
+\begin{equation}
+F = U - TS = -NkT(\ln Z - \ln N + 1). \eqn{13.58}
+\end{equation}
+Using Equation~\er{13.54}, we find that
+\[
+\mu = -kT(\ln Z - \ln N + 1) + \frac{NkT}{N},
+\]
+or
+\begin{equation}
+\mu = kT\ln\left(\frac{N}{Z}\right). \eqn{13.59}
+\end{equation}
+For gases, the partition function $Z$ is proportional to the volume, as we shall see in Chapter~\chr{14}. Thus $\mu$ is an increasing function of both the number of particles per unit volume and the temperature. This makes sense since particles flow from higher to lower chemical potential and from higher to lower concentrations. The difference in chemical potential is a true potential energy: for two systems it is the potential barrier that will bring the systems into diffusive equilibrium.
+
+An example is the coexistence of two phases of the same substance---say, a liquid and its vapor at the same temperature. In Chapter~\chr{9}, we observed that the chemical potentials for two phases of a given constituent must be equal for the system to be in diffusive equilibrium. This means that there is no net transfer of particles from one phase to the other; the total number of particles $N$ is a constant. This is precisely the condition that allowed us to determine the Lagrange multiplier $\alpha$. Thus the association of $\alpha$ with $\mu/kT$ is completely plausible.
+
+Finally, we note that Equation~\er{13.59} can be written
+\begin{equation}
+\frac{N}{Z} = e^{\mu/kT}. \eqn{13.60}
+\end{equation}
+Substituting this in the Maxwell-Boltzmann distribution gives
+\begin{equation}
+\frac{N_j}{g_j} = \frac{1}{e^{(\varepsilon_j - \mu)/kT}}. \eqn{13.61}
+\end{equation}
+We are now in a position to summarize and compare the distribution functions we have derived in the previous sections of this chapter.
+
+% Source PDF 267
+\origpage{253}%
+\sect{Comparison of the Distributions}{COMPARISON OF THE DISTRIBUTIONS}
+
+The distribution functions for identical indistinguishable particles can be represented by the single equation
+\begin{equation}
+\frac{N_j}{g_j} = \frac{1}{e^{(\varepsilon_j - \mu)/kT} + a}, \eqn{13.62}
+\end{equation}
+where
+\[
+a = \left\{\begin{array}{@{\,}r@{\ }l@{}}
++1 & \text{for FD statistics}\\[.5ex]
+-1 & \text{for BE statistics}\\[.5ex]
+0 & \text{for MB statistics}
+\end{array}\right..
+\]
+For $N_j \ll g_j$, the denominator in Equation~\er{13.62} is very large compared with unity, and the MB distribution is an approximation to the FD and BE distributions, as we have seen. Plots of $y \equiv N_j/g_j$ versus $x \equiv (\varepsilon_j - \mu)/kT$ are shown in Figure~\fr{13.6}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig13-06}
+\figcaption{13.6}{Comparison of the FD, BE and MB distributions.}
+\end{figure}
+
+A word about the sign of $\mu$ is appropriate. The value of the chemical potential in some sense is arbitrary. When particles are being transferred from one system to another, it is important to establish a common zero-energy reference point from which all potential energies are measured. The problem is exactly analogous to defining a reference level for the gravitational potential in classical mechanics or for a potential well in quantum mechanics. Thus $\varepsilon_j - \mu$, the thermal energy of a particle, is the energy measured relative to the lowest point of the potential well. If a particle which itself has zero energy is inserted into a system, the ensuing interactions with its neighbors are most often attractive, in which case the chemical potential is negative. When
+% Source PDF 268
+\origpage{254}%
+systems are not exchanging particles, we can choose any convenient reference level, which is usually taken as zero.
+
+Examining the curves of Figure~\fr{13.6}, we note the following:
+\begin{enumerate}
+\item \textit{BE curve:} $y = 1/(e^x - 1)$; for $x \to 0$, $y \to \infty$, and for large $x$, $y \approx e^{-x}$. The distribution is undefined for $x < 0$. Particles tend to condense (concentrate) in regions where $\varepsilon_j$ is small, that is, in the lower energy states.
+\item \textit{FD curve:} $y = 1/(e^x + 1)$; for $x = 0$, $y = 1/2$, and for $x$ large, $y \approx e^{-x}$. For $x \to -\infty$, $y \to 1$. At the lower levels with $\varepsilon_j - \mu$ negative, the quantum states are nearly uniformly populated with one particle per state.
+\item \textit{MB curve:} The curve $y = e^{-x}$ lies between the BE and FD curves and is only valid for $y \ll 1$. This is the dilute gas region: many, many states are unoccupied. Note that\ednote{In the next formula, the denominator $N_j$ should be $N_i$ and the inequality should read $\varepsilon_i < \varepsilon_j$; similarly, $N_i > N_j$ is meant at the end of the paragraph.}
+\[
+\frac{N_j}{N_j} = \frac{g_j}{g_i}e^{-\frac{1}{kT}(\varepsilon_j - \varepsilon_i)}, \quad \varepsilon_j < \varepsilon_j.
+\]
+At \textit{high} temperatures, $\frac{1}{kT}(\varepsilon_j - \varepsilon_i) \ll 1$ and the exponential is approximately unity so that $N_j \approx g_j$. Since $g_j$ tends to increase with increasing energy, so does the occupation number. At \textit{low} temperatures, on the other hand, the population of the lower states is favored: for $g_i \approx g_j$, $N_j > N_j$, where $i < j$.
+\end{enumerate}
+
+Statistical equilibrium is a balance between the randomizing forces of thermal agitation, tending to produce a uniform population of the energy levels, and the tendency of mechanical systems to sink to the states of lowest energy, resulting in highly ordered populations. For a negative chemical potential, Equation~\er{13.60} gives
+\[
+Z = Ne^{-\mu/kT} = Ne^{+|\mu|/kT}.
+\]
+When many states are available to the system, $Z$ is large and $\mu$ is highly negative. A particle seeks a position of lowest potential energy, choosing to be where the chemical potential has its largest negative value.
+
+Having developed the statistics and equilibrium state distribution functions for all situations of physical interest, we are now in a position to apply the results to some specific problems in subsequent chapters.
+
+\sect{Alternative Statistical Models}{ALTERNATIVE STATISTICAL MODELS}
+
+The statistical approach discussed in the previous two chapters describes an assembly of $N$ particles with total energy $U$, where both $N$ and $U$ are fixed. The assembly is considered to be isolated in the sense that it does not exchange
+% Source PDF 269
+\origpage{255}%
+energy in any form with an external system. Such an assembly is known as a \textit{microcanonical ensemble}.
+
+In many experiments the system under investigation is not isolated. In chemical reactions, for example, the reaction vessel is often held at constant temperature by being kept in thermal contact with a heat reservoir such as a water bath that absorbs energy generated in the reaction. In this case it is convenient to consider an ensemble of a large number---say $N_A$---of identical assemblies in contact with a reservoir. The ensemble can be regarded as a single assembly in a heat reservoir provided by the remaining $N_A - 1$ assemblies. The reservoir fixes the temperature of the system rather than the energy. The individual members of this so-called \textit{canonical ensemble} can exchange heat and work with the reservoir and hence the energy of the system can fluctuate. This is in contrast with the microcanonical ensemble in which there is no interaction with a reservoir at all.
+
+In spite of this difference, the two ensembles give essentially the same results. The reason for this coincidence can be seen as follows. The assemblies of the canonical ensemble are separate macroscopic objects, like distinguishable particles, and can therefore be assumed to obey Boltzmann statistics, with the distribution
+\begin{equation}
+N_j = \frac{N}{Z}g_j e^{-\varepsilon_j/kT}, \quad Z = \sum_j g_j e^{-\varepsilon_j/kT}. \eqn{13.63}
+\end{equation}
+The corresponding distribution for the ensemble involves the energy states of a single sample assembly, which alone has a very large number of states with a given energy. The allowed values of the energy $E$ are extremely close together, so that the degeneracy $g_j$ can be replaced by a density of states $g(E)\,dE$, the number of one-assembly states (microstates) with energy between $E$ and $E + dE$. Sums can be replaced by integrals and $N_j/N$ becomes $N(E)/N_A = P(E)$, the probability that the sample assembly has an energy $E$. Thus
+\begin{equation}
+P(E) = \frac{g(E)e^{-E/kT}}{Z_A}, \quad Z_A = \int_0^\infty g(E)e^{-E/kT}\,dE. \eqn{13.64}
+\end{equation}
+
+The density of states $g(E)$ is a rapidly increasing function of $E$, whereas the exponential factor is a rapidly decreasing function. For definiteness, suppose that $g(E) \propto E^n$; then
+\begin{equation}
+P(E) \propto E^n e^{-E/kT}. \eqn{13.65}
+\end{equation}
+The maximum of $P(E)$ is found by setting its derivative equal to zero; the result gives $n = E/kT$ at the peak $E = U$. But $U = (3/2)NkT$ for an ideal monatomic gas, so $n = (3/2)N$, a very large number. Thus one factor in $P(E)$
+% Source PDF 270
+\origpage{256}%
+is large and increasing at an astronomically high rate and the other is extremely small and decreasing. As a result, $P(E)$ has an exceptionally sharp peak.
+
+We are interested in determining the probable fluctuation of $E$ around the mean value $U$. To do this, it is convenient to expand the logarithm of $P(E)$ in a Taylor series about $U$:
+\begin{align}
+\ln P(E) = \ln P(U) &+ \left(\od{\ln P(E)}{E}\right)_{\!E=U}(E - U)\notag\\
+&+ \frac{1}{2!}\left(\frac{d^2\ln P(E)}{dE^2}\right)_{\!E=U}(E - U)^2 + \ldots\;. \eqn{13.66}
+\end{align}
+Here
+\begin{align*}
+\ln P(E) &= n\ln E - E/kT,\\[.6ex]
+\od{\ln P(E)}{E} &= \frac{n}{E} - \frac{1}{kT},\\[.6ex]
+\frac{d^2\ln P(E)}{dE^2} &= -\frac{n}{E^2}.
+\end{align*}
+The first derivative is zero at $E = U$ and the second derivative is $-2/3Nk^2T^2$. Using these values and neglecting terms higher than second order, we find that
+\begin{equation}
+P(E) = P(U)e^{-(E - U)^2/2\sigma_E^2}, \eqn{13.67}
+\end{equation}
+where
+\begin{equation}
+{\sigma_E}^2 = \frac{3}{2}Nk^2T^2. \eqn{13.68}
+\end{equation}
+This is the usual form of the Gaussian distribution in terms of the standard deviation $\sigma_E$, which is a measure of the peak width of $P(E)$. More useful for our purpose is the fractional width
+\begin{equation}
+\frac{\sigma_E}{U} = \frac{1}{\left(\dfrac{3}{2}N\right)^{\!1/2}}. \eqn{13.69}
+\end{equation}
+Thus for a kilomole of an ideal gas, the deviation from the mean value $U$ is of the order of one part in $10^{13}$. It follows that predictions of the physical properties of a system using the canonical ensemble are virtually identical with those derived from the microcanonical ensemble in which the energy fluctuation is zero. When fluctuation effects are important, the canonical ensemble yields
+% Source PDF 271
+\origpage{257}%
+information not obtainable from the microcanonical ensemble. Otherwise the two are closely related and either one can be derived from the other.
+
+In the canonical ensemble we remove the restriction that the energy $U$ is fixed, but the assemblies are still assumed to have a fixed number $N$ of particles. As a further generalization, we can consider assemblies with an indefinite number of particles. The resulting \textit{grand canonical ensemble} is a system in contact with a reservoir with which it can exchange not only energy but particles as well. In this model only the mean number of particles is fixed. The grand canonical ensemble is useful when the constraint of a fixed number of particles is too restrictive, as in the problem of chemical equilibrium among a number of different species.
+
+Summarizing the three approaches, the microcanonical ensemble treats a single material sample of volume $V$ consisting of an assembly of $N$ particles with fixed total energy $U$. The independent variables are $V$, $N$, and $U$. The central concept is the distribution $N_j/N$, the fractional number of particles occupying the $j$th energy level. The method is the least abstract of the three. It is mathematically the simplest, but is completely adequate for solving the problems usually discussed in undergraduate texts.
+
+The canonical ensemble considers a collection of $N_A$ identical assemblies, each of volume $V$. A single assembly is assumed to be in contact through a diathermal wall with a heat reservoir of the remaining $N_A - 1$ assemblies. The independent variables are $V$, $N$, and $T$, where $T$ is the temperature of the reservoir. The averaging process involves the probability distribution function $P(E) = N(E)/N_A$. The approach is more mathematically abstract than the microcanonical ensemble, but one can be derived from the other.
+
+The most general and most abstract of the three models is the grand canonical ensemble, which consists of open assemblies that can exchange both energies and particles with a reservoir. The independent variables describing the ensemble are $V$, $T$, and $\mu$, where $\mu$ is the chemical potential. The grand canonical ensemble permits the treatment of more complicated problems than does either of the other methods and is correspondingly more mathematically demanding.
+
+\problems
+
+\begin{problem}{13-1}
+Use the method of Lagrange multipliers to solve the following problems:
+\begin{parts}
+\item A rectangle has a base $x$ and a height $y$, where $x + y = 8$. Find the values of $x$ and $y$ that give the maximum area.
+\item Find the area of the largest rectangle that can be inscribed in the ellipse
+\[
+\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1.
+\]
+What percentage of the area of the ellipse does the rectangle occupy?
+\end{parts}
+\end{problem}
+
+% Source PDF 272
+\origpage{258}%
+\begin{problem}{13-2}
+Five identical noninteracting particles occupy the $k$th energy level, which is tenfold degenerate. How many possible microstates are there if
+\begin{parts}
+\item the particles are bosons?
+\item the particles are fermions?
+\end{parts}
+\end{problem}
+
+\begin{problem}{13-3}
+A model thermodynamic system in which the allowed nondegenerate states have energies $0, \varepsilon, 2\varepsilon, 3\varepsilon, \ldots\,$, consists of \textit{four} particles with total energy $U = 6\varepsilon$. Identify the possible distributions of particles, evaluate $\Omega = \displaystyle\sum_k w_k$, and work out the average occupation numbers for the various energy levels
+\begin{parts}
+\item when the particles are gaseous bosons;
+\item when the particles are gaseous fermions.
+\end{parts}
+\end{problem}
+
+\begin{problem}{13-4}
+Show that for a system of $N$ particles obeying Maxwell-Boltzmann statistics, the occupation number for the $j$th energy level is given by
+\[
+N_j = -NkT\pdc{\ln Z}{\varepsilon_j}{T}.
+\]
+\end{problem}
+
+\begin{problem}{13-5}
+Show that it is possible to write the thermodynamic probability in the general form
+\[
+w = \prod_{j=1}^{n}\frac{g_j(g_j - a)(g_j - 2a)\ldots[g_j - (N_j - 1)a]}{N_j!},
+\]
+where\ednote{For FD statistics, $+$ stands for $+1$.}
+\[
+a = \left\{\begin{array}{@{\,}r@{\ }l@{}}
++\phantom{1} & \text{for FD statistics}\\[.5ex]
+-1 & \text{for BE statistics}\\[.5ex]
+0 & \text{for MB statistics}
+\end{array}\right.
+\]
+\end{problem}
+
+\begin{problem}{13-6}
+Substitute the Maxwell-Boltzmann distribution function into the equation
+\[
+\sum \varepsilon_j\,dN_j = T\,dS
+\]
+to obtain
+\[
+S = -k\sum N_j\ln\left(\frac{N_j}{g_j}\right).
+\]
+Hint: note that $\displaystyle\sum dN_j = 0$ and $dN_j\ln\left(\dfrac{N_j}{g_j}\right) = d\left[N_j\ln\left(\dfrac{N_j}{g_j}\right) - N_j\right]$.
+\end{problem}
+
+\begin{problem}{13-7}
+For the Fermi-Dirac distribution, sketch $N_j/g_j$ versus $\varepsilon_j$ for $T = 0$ and for $T$ slightly greater than zero.
+\end{problem}
+
+\begin{problem}{13-8}
+Show that for a system of a large number $N$ of bosons at very low temperature (such that they are all in the nondegenerate lowest energy state $\varepsilon = 0$), the chemical potential varies with temperature according to
+\[
+\mu \underset{T \to 0}{\longrightarrow} -\frac{kT}{N}.
+\]
+\end{problem}
+
+% Source PDF 273
+\origpage{259}%
+\begin{problem}{13-9}
+\begin{parts}
+\item At room temperature (300~K), what is the equilibrium number of bosons per state $(N_j/g_j)$ for an energy $\varepsilon_j$\\
+(1) 0.001~eV above the chemical potential $\mu$?\\
+(2) 0.1~eV above the chemical potential $\mu$?
+\item At room temperature (300~K), what is the equilibrium number of fermions per state $(N_j/g_j)$ for an energy $\varepsilon_j$\\
+(1) 0.1~eV below the chemical potential $\mu$?\\
+(2) 0.1~eV above the chemical potential $\mu$?
+\end{parts}
+\end{problem}
+
+\begin{problem}{13-10}
+\begin{parts}
+\item Using results from Chapter~\chr{9}, show that
+\[
+\mu = -T\pdc{S}{N}{U,V}.
+\]
+\item It follows from the statistical definition of the entropy that
+\[
+\Delta\ln w \approx -\frac{\mu}{kT}\Delta N.
+\]
+Consider a system with a chemical potential $\mu = -0.3$~eV. By what factor is the number of possible microstates of the system increased when a single particle is added to it at room temperature?
+\end{parts}
+\end{problem}
+
+\begin{problem}{13-11}
+A system has energy levels at $\varepsilon = 0$, $\varepsilon = 300k$, and $\varepsilon = 600k$, where $k$ is Boltzmann's constant. The degeneracies of the levels are 1, 3, and 5 respectively.
+\begin{parts}
+\item Calculate the partition function, the relative populations of the energy levels, and the average energy, all at a temperature of 300~K.
+\item At what temperature is the population of the energy level at $600k$ equal to the population of the energy level at $300k$?
+\end{parts}
+\end{problem}
+
+\begin{problem}{13-12}
+A system with two nondegenerate energy levels $\varepsilon_0$ and $\varepsilon_1$ ($\varepsilon_1 > \varepsilon_0 > 0$) is populated by $N$ distinguishable particles at temperature $T$.
+\begin{parts}
+\item Show that the average energy per particle is given by
+\[
+u \equiv \frac{U}{N} = \frac{\varepsilon_0 + \varepsilon_1 e^{-\beta\Delta\varepsilon}}{1 + e^{-\beta\Delta\varepsilon}}, \quad \Delta\varepsilon \equiv \varepsilon_1 - \varepsilon_0, \quad \beta \equiv 1/kT.
+\]
+\item Show that when $T \to 0$,
+\[
+u \approx \varepsilon_0 + \Delta\varepsilon e^{-\beta\Delta\varepsilon},
+\]
+and when $T \to \infty$,
+\[
+u \approx \frac{1}{2}(\varepsilon_0 + \varepsilon_1) - \frac{1}{4}\beta(\Delta\varepsilon)^2.
+\]
+\item Show that the specific heat at constant volume is
+\[
+c_v = k\left(\frac{\Delta\varepsilon}{kT}\right)^{\!2}\frac{e^{-\Delta\varepsilon/kT}}{(1 + e^{-\Delta\varepsilon/kT})^2}.
+\]
+\item Compute $c_v$ in the limits $T \to 0$ and $T \to \infty$ and make a careful sketch of $c_v$ versus $\Delta\varepsilon/kT$.
+\end{parts}
+\end{problem}
+% Source PDF 274
+\origpage{260}%

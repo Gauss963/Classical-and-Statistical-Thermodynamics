@@ -1,0 +1,10 @@
+% scan page 250
+\begin{tikzpicture}[scan]
+\foreach \y in {173,467} \draw (441.5,\y) -- (677,\y);
+\node[lab,anchor=base] at (490.5,154.5) {State a};
+\node[lab,anchor=base] at (626,154.5) {State b};
+\foreach \y/\a in {209/123,285/12,314.5/23,344/31,390.5/1,421/2,451.5/3}
+  \node[lab,anchor=base east] at (507,\y) {\a};
+\foreach \y/\b in {239.5/123,285/3,314.5/1,344/2,390.5/23,421/31,451.5/12}
+  \node[lab,anchor=base east] at (641,\y) {\b};
+\end{tikzpicture}

@@ -1,0 +1,16 @@
+% scan page 264
+% first distribution y=1000+1.2645(x-578.2), second distribution y=1080.6+.204(x-560)
+\begin{tikzpicture}[scan]
+\draw[axis] (474,1285.5) -- (474,945);
+\draw[axis] (474,1285.5) -- (932,1285.5);
+\foreach \x/\a/\b in {545.5/958.7/1077.6,594.6/1020.7/1087.7} {
+  \draw[curve] (\x,\a) -- (\x,1285.5);
+  \draw[curve,-{Latex[length=2.3mm,width=1.7mm]}] (\x,\a) -- (\x,\b);}
+\draw[curve] (643.7,1285.5) -- (643.7,1082.8);
+\foreach \x/\b in {692.8/1107.7,741.9/1117.7,791/1127.7}
+  \draw[curve,-{Latex[length=2.3mm,width=1.7mm]}] (\x,1285.5) -- (\x,\b);
+\draw[curve,dash pattern=on 3.6pt off 3.6pt] (545.5,958.7) -- (791,1269.1);
+\draw[curve,dash pattern=on 6.4pt off 3.6pt] (501,1068.6) -- (818,1133.2);
+\node[lab] at (451,1071) {$N_j$};
+\node[lab] at (953,1289) {$\varepsilon_j$};
+\end{tikzpicture}

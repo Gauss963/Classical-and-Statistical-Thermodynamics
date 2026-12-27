@@ -1,0 +1,21 @@
+% scan page 177
+\begin{tikzpicture}[scan]
+  % (a) initial state
+  \draw (441.3,1440.7) rectangle (678.4,1581.3);
+  \draw (560,1440.7) -- (560,1581.3);
+  \draw[pointer] (513,1602) .. controls (513,1570) and (531,1549) .. (560,1534);
+  \node[lab,anchor=base] at (560,1427) {initial state $i$};
+  \node[lab,anchor=base] at (500,1491) {$n_1$};
+  \node[lab,anchor=base] at (619,1491) {$n_2$};
+  \node[lab,anchor=base] at (501,1544) {$T$, $P$};
+  \node[lab,anchor=base] at (620,1544) {$T$, $P$};
+  \node[lab,anchor=base] at (513,1624) {diaphragm};
+  \node[lab,anchor=base] at (559.7,1694) {(a)};
+  % (b) final state
+  \draw (745.4,1440.7) rectangle (982.6,1581.3);
+  \node[lab,anchor=base] at (864,1427) {final state $f$};
+  \node[lab,anchor=base] at (864,1491) {$n = n_1 + n_2$};
+  \node[lab,anchor=base] at (864,1544) {$T$, $P = P_1 + P_2$};
+  \node[lab,anchor=base] at (864,1624) {(diaphragm removed)};
+  \node[lab,anchor=base] at (864,1694) {(b)};
+\end{tikzpicture}%

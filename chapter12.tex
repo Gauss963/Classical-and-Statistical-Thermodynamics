@@ -1,0 +1,606 @@
+% Source PDF 227
+\chapter{Statistical Thermodynamics}\label{ch:12}
+\origpage{213}%
+\begin{opening}
+\opensec{12.1}{Introduction}
+\opensec{12.2}{Coin-Tossing Experiment}
+\opensec{12.3}{Assembly of Distinguishable Particles}
+\opensec{12.4}{Thermodynamic Probability and Entropy}
+\opensec{12.5}{Quantum States and Energy Levels}
+\opensec{12.6}{Density of Quantum States}
+\end{opening}
+% Source PDF 228
+\origpage{214}%
+% Source PDF 229
+\origpage{215}%
+\sect{Introduction}{INTRODUCTION}
+
+The union of the energy and entropy concepts led to a science of thermodynamics that combines great generality with reliability of prediction. Classical thermodynamics, however, provides little insight into \emph{why} thermal phenomena occur the way they do.
+
+The object of statistical thermodynamics is to present a particle theory resulting in an interpretation of the equilibrium properties of macroscopic systems. The foundation upon which the theory rests is necessarily quantum mechanics. Fortunately, a satisfactory theory can be developed using only the quantum mechanical concepts of quantum states, energy levels, and intermolecular forces.
+
+The central idea is the probability density function applied to a large collection of identical particles. A thermodynamic system is regarded as an assembly of submicroscopic entities in an enormous number of ever-changing quantum states. The basic postulate of statistical thermodynamics is that all possible \emph{microstates} of an isolated assembly are \emph{equally probable.}
+
+A few new concepts are needed. We shall use the term \emph{assembly} to denote a number $N$ of identical entities, such as molecules, atoms, electrons, photons, oscillators, etc. The word \emph{system} is used synonymously.
+
+The \emph{macrostate} of a system, or \emph{configuration,} is specified by the number of particles in each of the \emph{energy levels} of the system. Thus $N_j$ is the number of particles that occupy the $j$th energy level. If there are $n$ energy levels, then
+\[
+\sum_{j=1}^{n} N_j = N.
+\]
+The macrostate of statistical thermodynamics is another word for the thermodynamic state of the classical theory, specified by a pair of state variables.
+
+A \emph{microstate} is specified by the number of particles in each \emph{energy state.} In general, there will be more than one energy state (i.e., quantum state) for each energy level, a situation called \emph{degeneracy.} A microstate is the most specific description one can get. In general, there will be many, many different
+% Source PDF 230
+\origpage{216}%
+microstates corresponding to a given macrostate. We will be interested in the number of microstates but not in their detailed specification.
+
+The number of microstates leading to a given macrostate is called the \emph{thermodynamic probability.} It is the number of ways in which a given configuration can be achieved. This is an ``unnormalized'' probability, an integer between zero and infinity, rather than a number between zero and one. For the $k$th macrostate, the thermodynamic probability is taken to be $w_k$. A \emph{true probability} $p_k$ could be obtained by dividing $w_k$ by the total number of microstates $\Omega$ available to the system. For much of what we shall do, the thermodynamic probability will be adequate.
+
+\sect{Coin-Tossing Experiment}{COIN-TOSSING EXPERIMENT}
+
+By way of introducing the central features of statistical thermodynamics, we shall apply some elementary concepts of probability theory to a coin-tossing experiment.
+
+We assume that we have $N$ coins that we toss on the floor and then examine to determine the number of \emph{heads} $N_1$ and the number of \emph{tails} $N_2 = N - N_1$. We consider the case of $N = 4$. Using the terms we last introduced, we can prepare a table listing the possible outcomes of the experiment (Table~\tr{12.1}).\ednote{The head $P_k$ of the last column of the table is the $p_k$ of the text.}
+
+\begin{table}[htbp]\centering
+\begin{minipage}{.94\linewidth}
+\tabcaption{12.1}{Possible outcomes of a coin-tossing experiment using four coins. We introduce the language of statistical thermodynamics.}
+\small
+\begin{tabular*}{\linewidth}{@{\hspace{.6em}\extracolsep{\fill}}ccccccccc@{\hspace{.6em}}}
+\toprule
+ & & & & & & & Thermo- & \\
+Macrostate & \multicolumn{2}{c}{Macrostate} & & & & & dynamic & True\\
+Label & \multicolumn{2}{c}{Specification} & \multicolumn{4}{c}{Microstate} & Probability & Probability\\
+\midrule
+$k$ & $N_1$ & $N_2$ & Coin 1 & Coin 2 & Coin 3 & Coin 4 & $w_k$ & $P_k$\\
+\midrule
+1 & 4 & 0 & H & H & H & H & 1 & 1/16\\
+\midrule
+2 & 3 & 1 & H & H & H & T & 4 & 4/16\\
+  &   &   & H & H & T & H & & \\
+  &   &   & H & T & H & H & & \\
+  &   &   & T & H & H & H & & \\
+\midrule
+3 & 2 & 2 & H & H & T & T & 6 & 6/16\\
+  &   &   & T & T & H & H & & \\
+  &   &   & H & T & H & T & & \\
+  &   &   & T & H & T & H & & \\
+  &   &   & H & T & T & H & & \\
+  &   &   & T & H & H & T & & \\
+\midrule
+4 & 1 & 3 & H & T & T & T & 4 & 4/16\\
+  &   &   & T & H & T & T & & \\
+  &   &   & T & T & H & T & & \\
+  &   &   & T & T & T & H & & \\
+\midrule
+5 & 0 & 4 & T & T & T & T & 1 & 1/16\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{table}
+
+Each macrostate is defined by the number of heads and the number of tails. There are five. For each macrostate there are one or more microstates. A microstate is specified by the state, heads or tails, of each coin; it is the most detailed description possible. We are interested in the \emph{number} of microstates for each macrostate, the thermodynamic probability. The true probability is the number divided by the total number of microstates. Thus
+\begin{equation}
+p_k = \frac{w_k}{\Omega}, \eqn{12.1}
+\end{equation}
+where
+\begin{equation}
+\Omega = \sum_{k=1}^{5} w_k = 16. \eqn{12.2}
+\end{equation}
+
+We might also wish to calculate the average occupation numbers---in this case, the average number of heads and tails. Let $j = 1$ or 2, where $N_1$ is the number of heads and $N_2$ the number of tails. Let $N_{jk}$ be the occupation number for the $k$th macrostate. Then the average occupation number is
+\begin{equation}
+\overline{N}_j = \frac{\displaystyle\sum_k N_{jk}w_k}{\displaystyle\sum_k w_k}
+ = \frac{\displaystyle\sum_k N_{jk}w_k}{\Omega} = \sum_k N_{jk}\,p_k. \eqn{12.3}
+\end{equation}
+% Source PDF 231
+\origpage{217}%
+The average number of heads is therefore
+\[
+\overline{N}_1 = \frac{1}{16}[(4 \times 1) + (3 \times 4) + (2 \times 6) + (1 \times 4) + (0 \times 1)] = 2.
+\]
+Similarly, $\overline{N}_2 = 2$, as we would expect. Then $\overline{N}_1 + \overline{N}_2 = 4 = N$.
+
+Figure~\fr{12.1} is a plot of the thermodynamic probability $w$ versus the number of heads $N_1$. The curve is symmetric about $N_1 = 2$, the most probable configuration.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig12-01}
+\figcaption{12.1}{Thermodynamic probability versus the number of heads for a coin-tossing experiment with \emph{four} coins.}
+\end{figure}
+
+Suppose now that we want to perform the coin-tossing experiment with a larger number of coins. We need a way of computing the thermodynamic probability without tabulating the actual state of each coin. We assume that we have $N$ distinguishable coins and ask: how many ways are there to select from the $N$ candidates $N_1$ heads and $N - N_1$ tails? The answer is given by the binomial coefficient
+\begin{equation}
+w = \binom{N}{N_1} = \frac{N!}{N_1!(N - N_1)!}. \eqn{12.4}
+\end{equation}
+% Source PDF 232
+\origpage{218}%
+This result can easily be seen by noting that there are $N$ ways to pick the first coin, leaving $(N - 1)$ for the second, $(N - 2)$ for the third, etc. Thus the total number of ways of picking $N_1$ heads is
+\[
+N(N - 1)(N - 2)\ldots(N - N_1 + 1) = \frac{N!}{(N - N_1)!}.
+\]
+However, this counts the $N_1!$ permutations of the $N_1$ coins separately. The ordering of the coins is not important, so we divide by this factor, giving Equation~\er{12.4}.
+
+If we increase the number of coins from four to eight, we obtain the plot of Figure~\fr{12.2}. We see that the smallest value of $w$ is again unity, but its maximum value has grown to 70; the peak has become considerably sharper.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig12-02}
+\figcaption{12.2}{Thermodynamic probability versus the number of heads for a coin-tossing experiment with \emph{eight} coins.}
+\end{figure}
+
+The maximum value of the thermodynamic probability is of paramount interest to us. Its calculation is straightforward for $N = 8$. We know that the peak occurs at $N_1 = N/2$. Thus, Equation~\er{12.4} gives
+\[
+w_{\text{max}} = \frac{8!}{4!\,4!} = 70.
+\]
+
+Suppose now that we perform a more ambitious experiment, with $N = 1000$. In this case,
+\begin{equation}
+w_{\text{max}} = \frac{1000!}{500!\,500!}, \eqn{12.5}
+\end{equation}
+and the computation becomes much more challenging. Fortunately, for such large numbers we can use Stirling's remarkable approximation (Appendix~\chr{B}) and write
+\[
+\ln n! \approx n \ln n - n.
+\]
+% Source PDF 233
+\origpage{219}%
+Taking the natural logarithm of both sides of Equation~\er{12.5}, we then obtain
+\[
+\ln w_{\text{max}} = \ln(1000!) - 2 \ln(500!) = 693.
+\]
+But
+\[
+\log_{10} x = (\log_{10} e)\ln x = 0.4343 \ln x,
+\]
+so
+\[
+\log_{10} w_{\text{max}} = (0.4343)(693) = 300.
+\]
+Thus
+\[
+w_{\text{max}} = 10^{300}.
+\]
+(The error in using Stirling's approximation here is extremely small: even for $n$ as small as 50, the error is less than 2 percent, and decreases rapidly as $n$ gets larger.)
+
+For $N = 1000$ we find that $w_{\text{max}}$ is an astronomically large number. We conclude, then, from our coin-tossing experiments that the peak in our curve of thermodynamic probability versus the number of heads always occurs at $N/2$ but grows rapidly and becomes much sharper as $N$ increases. Also, the tails of the curve always terminate at $w = 1$. The result is what we would expect: for ``honest'' coins, we get ever closer to an exact 50-50 split between heads and tails as the number of coins gets larger. In other words, the most probable configuration is that of total randomness.
+
+Conceptually, this behavior for $N = 1000$ is shown in Figure~\fr{12.3}. The most nearly random configuration (macrostate) $N_1 = N_2$ is the one that \emph{almost always} occurs.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig12-03}
+\figcaption{12.3}{Thermodynamic probability versus the number of heads for a coin-tossing experiment with 1000 coins.}
+\end{figure}
+
+% Source PDF 234
+\origpage{220}%
+The ``ordered regions'' almost never occur; $w$ is extremely small compared with $w_{\text{max}}$. We are led to a very important conclusion---namely, that the total number of microstates is very nearly equal to the maximum number:
+\begin{equation}
+\Omega = \sum w_k \approx w_{\text{max}}. \eqn{12.6}
+\end{equation}
+The figure also suggests a method for finding $w_{\text{max}}$. At the peak the slope of the curve is zero. Thus we need to find $w(N_1)$, take the derivative of the function with respect to $N_1$, and set the result equal to zero. This will give $N_1$ at $w = w_{\text{max}}$ and hence $N_2$. The outcomes will then be known for the most probable state.
+
+For the thermodynamic problem, the ``outcomes'' are the occupation numbers for each of $n$ energy levels. Our task is to find $w(N_1, N_2, \ldots\, N_j, \ldots\, N_n)$, possibly subject to constraints, and set its derivative equal to zero. In this way we will obtain the particular set $\{N_j\}$ of occupation numbers corresponding to the \emph{most probable macrostate.} The most probable macrostate is the \emph{equilibrium state} of the assembly. This is the fundamental problem of statistical thermodynamics---to determine the equilibrium state of the system.
+
+Before proceeding, we need to extend our ``counting formula'' of Equation~\er{12.4} from two ``levels'' (heads and tails) to $n$ levels. We ask: in how many ways can $N$ distinguishable objects be arranged if they are divided into $n$ groups with $N_1$ objects in the first group, $N_2$ in the second, etc.? The answer is
+\begin{equation}
+w = \frac{N!}{N_1!N_2!\ldots N_n!} = \frac{N!}{\displaystyle\prod_{j=1}^{n} N_j!}. \eqn{12.7}
+\end{equation}
+% Source PDF 235
+\origpage{221}%
+Here the symbol $\prod$ represents the extended product, analogous to the summation sign $\sum$.
+
+Equation~\er{12.7} can be easily understood. Suppose we want to place $N$ distinguishable objects in \emph{three} boxes, with $N_1$ in the first box, $N_2$ in the second, and $N_3$ in the third. The number of ways of selecting $N_1$ (out of $N$) for box 1 is
+\[
+\binom{N}{N_1} = \frac{N!}{N_1!(N - N_1)!}.
+\]
+We are left with $N - N_1$ objects. We can choose $N_2$ of them for box 2 in
+\[
+\binom{N - N_1}{N_2} = \frac{(N - N_1)!}{N_2!(N - N_1 - N_2)!} = \frac{(N - N_1)!}{N_2!N_3!}
+\]
+ways. The number of ways of putting the remaining $N_3$ objects in box 3 is one. Thus the number of ways $w$ of selecting objects to occupy the three boxes is the product of the three factors:
+\[
+w = \frac{N!}{N_1!(N - N_1)!} \times \frac{(N - N_1)!}{N_2!N_3!} \times 1 = \frac{N!}{N_1!N_2!N_3!}.
+\]
+Equation~\er{12.7} follows by induction.
+
+One additional important point: the coin-tossing model assumes that the coins are \emph{distinguishable} (by a date, perhaps, or a mint mark). The thermodynamic analogy is with particles in a lattice, whose location distinguishes them. This would be the case for a crystalline solid, as an example. But for other cases, such as molecules in a gas, the particles are identical and indistinguishable and the number of microstates available to the assembly will be correspondingly fewer. We need to develop statistics for both situations.
+
+\sect{Assembly of Distinguishable Particles}{ASSEMBLY OF DISTINGUISHABLE PARTICLES}
+
+The constituents of the system under study (a gas, liquid, or solid, for example) are considered to be a fixed number $N$ of distinguishable particles, occupying a fixed volume $V$. We limit ourselves to isolated systems that do not exchange energy in any form with the surroundings. This implies that the internal energy $U$ is also fixed. The macrostate in which the system finds itself is defined by ($N$, $V$, $U$), in correspondence with a classical thermodynamic state defined by ($n$, $V$, $T$), say, where $n$ is the mass in kilomoles. Note that the temperature $T$ is simply a measure of the internal energy for a system in thermal equilibrium.
+
+% Source PDF 236
+\origpage{222}%
+We assume that the particles are \emph{weakly interacting.} By this we mean that they interact sufficiently so that the system is in thermal equilibrium, but do not experience strong coupling through electromagnetic or nuclear forces.
+
+We seek the distribution among energy levels $\{N_j\}$ for an equilibrium state of the system. That is, we want to determine the number of particles $N_j$ with energy $\varepsilon_j$ for all $n$ energy levels of the system, subject to the restrictive conditions
+\begin{align}
+&\sum_{j=1}^{n} N_j = N \quad\text{(conservation of particles)}, \eqn{12.8}\\
+&\sum_{j=1}^{n} N_j\varepsilon_j = U \quad\text{(conservation of energy)}, \eqn{12.9}
+\end{align}
+where $N$ and $U$ are constants.
+
+As with our coin-tossing experiments, we can clarify these ideas with a simple example. Consider three particles, labeled A, B, and C, distributed among four energy levels, 0, $\varepsilon$, $2\varepsilon$, and $3\varepsilon$, such that the total energy is $3\varepsilon$. Thus
+\[
+\sum_{j=0}^{3} N_j = 3 \quad\text{and}\quad \sum_{j=0}^{3} N_j\varepsilon_j = 3\varepsilon.
+\]
+
+The possible microstates and macrostates are listed in Table~\tr{12.2}. The occupation numbers are: $N_0$ particles with energy 0, $N_1$ with energy $\varepsilon$, $N_2$ with
+% Source PDF 237
+\origpage{223}%
+energy $2\varepsilon$, and $N_3$ with energy $3\varepsilon$. The total number of microstates is 10 and the number of possible macrostates is 3. For the most probable macrostate, the number of available microstates is 6. Another way of displaying the results is given in Table~\tr{12.3}, where the occupation numbers are listed for each of the energy levels.
+
+\begin{table}[htbp]\centering
+\begin{minipage}{.94\linewidth}
+\tabcaption{12.2}{Microstates and macrostates for $N = 3$, $U = 3\varepsilon$ with $\varepsilon_j = j\varepsilon$, $j = 0, 1, 2, 3$.}
+\small
+\begin{tabular*}{\linewidth}{@{\hspace{.6em}\extracolsep{\fill}}cccccccccc@{\hspace{.6em}}}
+\toprule
+ & & & & & & & & Thermo- & \\
+Macrostate & \multicolumn{4}{c}{Macrostate} & \multicolumn{3}{c}{Microstate} & dynamic & True\\
+Label & \multicolumn{4}{c}{Specification} & \multicolumn{3}{c}{Specification} & Probability & Probability\\
+\midrule
+$k$ & $N_0$ & $N_1$ & $N_2$ & $N_3$ & A & B & C & $w_k$ & $p_k$\\
+\midrule
+1 & 2 & 0 & 0 & 1 & 0 & 0 & $3\varepsilon$ & & \\
+  &   &   &   &   & 0 & $3\varepsilon$ & 0 & 3 & 0.3\\
+  &   &   &   &   & $3\varepsilon$ & 0 & 0 & & \\
+\midrule
+2 & 1 & 1 & 1 & 0 & 0 & $\varepsilon$ & $2\varepsilon$ & & \\
+  &   &   &   &   & 0 & $2\varepsilon$ & $\varepsilon$ & & \\
+  &   &   &   &   & $\varepsilon$ & 0 & $2\varepsilon$ & 6 & 0.6\\
+  &   &   &   &   & $\varepsilon$ & $2\varepsilon$ & 0 & & \\
+  &   &   &   &   & $2\varepsilon$ & 0 & $\varepsilon$ & & \\
+  &   &   &   &   & $2\varepsilon$ & $\varepsilon$ & 0 & & \\
+\midrule
+3 & 0 & 3 & 0 & 0 & $\varepsilon$ & $\varepsilon$ & $\varepsilon$ & 1 & 0.1\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{table}
+
+\begin{table}[htbp]\centering
+\begin{minipage}{.4\linewidth}
+\tabcaption{12.3}{Distribution of three particles among four energy levels with total energy $U = 3\varepsilon$.}
+\small
+\begin{tabular*}{\linewidth}{@{\hspace{1em}\extracolsep{\fill}}cccc@{\hspace{1em}}}
+\toprule
+$3\varepsilon$ & 1 & & \\
+$2\varepsilon$ & & 1 & \\
+$\varepsilon$ & & 1 & 3\\
+0 & 2 & 1 & 0\\
+\midrule
+$k$ & 1 & 2 & 3\\
+$w_k$ & 3 & 6 & 1\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{table}
+
+While the numbers here are small, it is evident that the most ``disordered'' macrostate is the state of highest probability. For the very large number of particles in a physically meaningful assembly, this state will be sharply defined and will be the observed equilibrium state of the system.
+
+In classical thermodynamics we have seen that as a system proceeds toward a state of equilibrium the entropy increases, and \emph{at} equilibrium attains its maximum value. Similarly, our statistical model suggests that systems tend to change spontaneously from states with low thermodynamic probability to states with high thermodynamic probability (large number of microstates). Thus the second law of thermodynamics is a consequence of the theory of probability: the world changes the way it does because it seeks a state of higher probability!
+
+\sect{Thermodynamic Probability and Entropy}{THERMODYNAMIC PROBABILITY AND ENTROPY}
+
+It was Boltzmann who made the connection between the classical concept of entropy and the thermodynamic probability. His argument is as follows. Assume that the entropy is some function of $w$, that is,
+\begin{equation}
+S = f(w). \eqn{12.10}
+\end{equation}
+Here $S$ and $w$ are properties of the state of the system (state variables). To be physically useful, $f(w)$ must be a single-valued, monotonically increasing function.
+
+Consider two subsystems, A and B (Figure~\fr{12.4}). The entropy is an \emph{extensive} property; like the volume, it is doubled when the mass or number of
+% Source PDF 238
+\origpage{224}%
+particles is doubled. Thus the combined entropy of the two subsystems is simply the \emph{sum} of the entropies of each subsystem:
+\[
+S_{\text{total}} = S_{\text{A}} + S_{\text{B}},
+\]
+or
+\begin{equation}
+f(w_{\text{total}}) = f(w_{\text{A}}) + f(w_{\text{B}}). \eqn{12.11}
+\end{equation}
+However, one subsystem configuration can be combined with the other to give the configuration of the total system. That is,
+\begin{equation}
+w_{\text{total}} = w_{\text{A}}w_{\text{B}}. \eqn{12.12}
+\end{equation}
+This follows from the fact that independent probabilities are multiplicative. To return to our coin-tossing experiment, suppose that the two subsystems each consist of two distinguishable coins. The possible configurations of the subsystems are listed in Table~\tr{12.4}. The probability of two heads in subsystem A is clearly 1/4, as it is in subsystem B. From Table~\tr{12.1}, the probability of obtaining all heads when \emph{four} coins are tossed is $1/16$, which is equal to $1/4 \times 1/4$. Thus Equation~\er{12.12} holds, and therefore
+\begin{equation}
+f(w_{\text{total}}) = f(w_{\text{A}}w_{\text{B}}). \eqn{12.13}
+\end{equation}
+% Source PDF 239
+\origpage{225}%
+Combining Equations \er{12.11} and \er{12.13}, we obtain
+\begin{equation}
+f(w_{\text{A}}) + f(w_{\text{B}}) = f(w_{\text{A}}w_{\text{B}}). \eqn{12.14}
+\end{equation}
+The only function for which this statement is true is the logarithm. Therefore
+\begin{equation}
+S = k \ln w, \eqn{12.15}
+\end{equation}
+where $k$ is a constant with the units of entropy. It is, in fact, Boltzmann's constant:
+\[
+k = 1.38 \times 10^{-23}\unit{J\,K^{-1}}.
+\]
+Boltzmann's tombstone in Vienna bears this fundamental relation as its inscription (Figure~\fr{12.5}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig12-04}
+\figcaption{12.4}{Two systems with entropies $S_A$ and $S_B$.}
+\end{figure}
+
+\begin{table}[htbp]\centering
+\begin{minipage}{.42\linewidth}
+\tabcaption{12.4}{Possible configurations of tossed coins for subsystems A and B, each consisting of two coins.}
+\small
+\begin{tabular*}{\linewidth}{@{\hspace{3em}\extracolsep{\fill}}cc@{\hspace{3em}}}
+\toprule
+A & B\\
+\midrule
+HH & HH\\
+HT & HT\\
+TH & TH\\
+TT & TT\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=7.4cm]{figures/fig12-05.jpg}
+\figcaption{12.5}{Ludwig Boltzmann's tombstone, showing his famous equation. (Institut fur Theoretische Physik der Universitat Wien/Central Library for Physics in Vienna.)}
+\end{figure}
+
+\sect{Quantum States and Energy Levels}{QUANTUM STATES AND ENERGY LEVELS}
+
+We have tacitly assumed that the energy levels of our assembly of particles form a discrete set rather than a continuum. This is a consequence of the particles' confinement in a container of finite volume. Only in the case of completely
+% Source PDF 240
+\origpage{226}%
+``free'' particles can a continuous spectrum of energy exist. To understand how the discreteness arises, we must resort to quantum mechanics.
+
+In quantum theory, to each energy level there corresponds one or more quantum states described by a wave function $\Psi$. For so-called stationary states, $\Psi$ will be a function dependent on the position coordinates and the time.\fn{Although $\Psi$ is time-dependent, the observable quantity $\Psi^*\Psi$ is constant in time. $\Psi^*$ is the complex conjugate of $\Psi$.} When there are several quantum states that have the same energy, the states are said to be \emph{degenerate.} The quantum state associated with the lowest energy level is called the \emph{ground state} of the system; those that correspond to higher energies are called \emph{excited states.}
+
+The energy levels can be thought of as a set of shelves at different heights, while the quantum states correspond to a set of boxes on each shelf (Figure~\fr{12.6}). For each energy level $\varepsilon_j$ the number of quantum states is given by the degeneracy $g_j$.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig12-06}
+\figcaption{12.6}{Energy levels and quantum states. The degeneracy $g_j$ is the number of quantum states whose energy level is $\varepsilon_j$.}
+\end{figure}
+
+As an instructive example, consider a basic problem in quantum mechanics, that of a particle of mass $m$ in a one-dimensional box with infinitely high walls. (The particle is confined within the region $0 \le x \le L$.) Within the box the particle is free, subjected to no forces except those associated with the walls of the container (Figure~\fr{12.7}).
+
+\begin{figure}[htbp]\centering
+\input{figures/fig12-07}
+\figcaption{12.7}{A one-dimensional potential well.}
+\end{figure}
+
+The time-independent part of the wave function $\psi(x)$ is a measure of the probability of finding the particle at a position $x$ in the box. The problem of finding $\psi(x)$ is analogous to the classical problem of transverse waves on a string with both ends fixed. The wave function satisfying the boundary conditions $\psi(0) = 0$ and $\psi(L) = 0$ is
+\begin{equation}
+\psi(x) = A \sin kx, \quad 0 \le x \le L, \eqn{12.16}
+\end{equation}
+with
+\begin{equation}
+k = n\frac{\pi}{L}, \quad n = 1, 2, 3, \ldots\,. \eqn{12.17}
+\end{equation}
+% Source PDF 241
+\origpage{227}%
+The boundary conditions simply state that the wave function must vanish outside the box. The probability of finding the particle there is zero.
+
+Now, the de Broglie relation of wave mechanics is
+\[
+p = \hbar k,
+\]
+where $p$ is the momentum of the particle, $k$ is the wavenumber, and $\hbar$ is Planck's constant divided by $2\pi$. The particle's kinetic energy is therefore
+\begin{equation}
+\varepsilon = \frac{1}{2}mv^2 = \frac{p^2}{2m} = \frac{\hbar^2k^2}{2m}. \eqn{12.18}
+\end{equation}
+Substituting Equation~\er{12.17} in Equation~\er{12.18}, we obtain
+\begin{equation}
+\varepsilon = \frac{\pi^2\hbar^2}{2mL^2}n^2. \eqn{12.19}
+\end{equation}
+Here the integer $n$ is the quantum number of the one-dimensional box. The important result is that the energy is proportional to the \emph{square} of the quantum number.
+
+We can easily extend this result to the case of a three-dimensional box with dimensions $L_x$, $L_y$, and $L_z$, for which the energy becomes
+\[
+\frac{\pi^2\hbar^2}{2m}\left(\frac{n_x^2}{L_x^2} + \frac{n_y^2}{L_y^2} + \frac{n_z^2}{L_z^2}\right).
+\]
+In this case, any particular quantum state is designated by \emph{three} quantum numbers $n_x$, $n_y$, and $n_z$. If $L_x = L_y = L_z = L$, then
+\begin{equation}
+\varepsilon_j \propto (n_x^2 + n_y^2 + n_z^2) = n_j^2, \eqn{12.20}
+\end{equation}
+where $n_j$ is the total quantum number for states whose energy level is $\varepsilon_j$. The energy levels depend only on the values of $n_j^2$ and not on the individual values of the integers $(n_x, n_y, n_z)$.
+
+% Source PDF 242
+\origpage{228}%
+The volume $V$ of a cubical box equals $L^3$, so $L^2 = V^{2/3}$ and hence
+\begin{equation}
+\varepsilon_j = n_j^2\frac{\pi^2\hbar^2}{2m}V^{-2/3}. \eqn{12.21}
+\end{equation}
+This result applies to a container of any shape whose dimensions are large compared with the de Broglie wavelength $2\pi\hbar/p$. We observe that as the volume decreases, the value of the $j$th energy level increases.
+
+The lowest energy level, $j = 1$, is that for which $n_x = n_y = n_z = 1$. Then $n_1^2 = 3$ and
+\[
+\varepsilon_1 = 3\frac{\pi^2\hbar^2}{2m}V^{-2/3}.
+\]
+This is the ground state. There is only one set of quantum numbers $(n_x, n_y, n_z)$ that has this energy. Thus, the lowest level is nondegenerate and $g_1 = 1$. The degeneracy for the first three states is shown in Table~\tr{12.5}. As a general rule, the degeneracy increases fairly rapidly with increasing $j$.
+
+\begin{table}[htbp]\centering
+\begin{minipage}{.84\linewidth}
+\tabcaption{12.5}{First three states of a three-dimensional infinite potential well.}
+\small
+\begin{tabular*}{\linewidth}{@{\hspace{1em}\extracolsep{\fill}}lllcc@{\hspace{1em}}}
+\toprule
+Level & Energy State & $(n_x, n_y, n_z)$ & $n_j^2$ & $g_j$\\
+\midrule
+$j = 1$ & Ground state & (1,1,1) & 3 & 1\\
+$j = 2$ & First excited state & (1,1,2); (1,2,1); (2,1,1) & 6 & 3\\
+$j = 3$ & Second excited state & (1,2,2); (2,1,2); (2,2,1) & 9 & 3\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{table}
+
+Now, each energy level is occupied by a number of particles $N_j$. Returning to our analogy of shelves with boxes on them, the degeneracy $g_j$ of level $j$ is the number of boxes on the $j$th shelf. The number of particles in any one box is the number in a particular quantum state. Those particles on any one shelf are in different states but have the same energy. Our interest is in the total number of particles in the boxes at the various levels, that is, in the occupation numbers $N_j$. The set of numbers $\{N_j\}$ then defines a macrostate of the system. A fictitious example is shown in Figure~\fr{12.8}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig12-08}
+\figcaption{12.8}{Distribution of eleven particles among three energy levels.}
+\end{figure}
+
+It is instructive to estimate the quantum number $n_j$ for a one-liter volume of helium gas at room temperature. The mass of a helium atom is $6.65 \times 10^{-27}\unit{kg}$, and 1~liter${} = 10^{-3}\unit{m^3}$. Also, $\hbar = 1.054 \times 10^{-34}\unit{Js}$. Thus
+\[
+\frac{\pi^2\hbar^2}{2m}V^{-2/3} = \frac{\pi^2(1.054 \times 10^{-34})^2}{2(6.65 \times 10^{-27})}\cdot(10^{-3})^{-2/3} = 8.24 \times 10^{-40}\unit{J} \approx 5 \times 10^{-21}\unit{eV}.
+\]
+At room temperature the mean kinetic energy of a helium gas atom is
+\[
+\varepsilon_j \approx kT = (1.38 \times 10^{-23})(293) = 4.04 \times 10^{-21}\unit{J} \approx 2.5 \times 10^{-2}\unit{eV}.
+\]
+% Source PDF 243
+\origpage{229}%
+Then
+\[
+n_j \approx \left(\frac{2.5 \times 10^{-2}}{5 \times 10^{-21}}\right)^{1/2} \approx 2 \times 10^9.
+\]
+Thus, for the vast majority of the molecules of a gas at ordinary temperatures, the quantum numbers $n_j$ are large indeed. In other words, most of the molecules occupy highly excited states. This means that the energy levels are very closely spaced and that the discrete spectrum may be treated as an energy continuum. That is the subject of the next section.
+
+\sect{Density of Quantum States}{DENSITY OF QUANTUM STATES}
+
+Under the conditions that the quantum numbers are large and the energy levels are very close together, we can regard the $n$'s and the $\varepsilon$'s as forming a continuous function rather than a discrete set of values. We are interested in finding the density of states $g(\varepsilon)$.
+
+Dropping the subscripts in Equation~\er{12.21}, using $\hbar = h/2\pi$, and solving for $n^2$, we obtain
+\begin{equation}
+n^2 = n_x^2 + n_y^2 + n_z^2 = \left(\frac{8mV^{2/3}}{h^2}\right)\varepsilon \equiv R^2. \eqn{12.22}
+\end{equation}
+The possible values of $n_x$, $n_y$, $n_z$---all positive integers---correspond to points in a cubic lattice in $(n_x, n_y, n_z)$ space. According to Equation~\er{12.22}, for a given value of $\varepsilon$, the values of $n_x$, $n_y$, $n_z$ that satisfy this equation lie on a sphere of radius $R$. A cross-section through the positive octant is shown in Figure~\fr{12.9}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig12-09}
+\figcaption{12.9}{A cross-section through the positive octant of radius $R$ showing lattice points corresponding to the quantum numbers $n_x$ and $n_y$.}
+\end{figure}
+
+We let $g(\varepsilon)d\varepsilon$ be the number of quantum states whose energy lies in the range $\varepsilon$ to $\varepsilon + d\varepsilon$. This is the number of states whose quantum numbers $(n_x, n_y, n_z)$ lie within the infinitesimally thin shell of the octant of a sphere with radius proportional to the square root of the energy (Figure~\fr{12.10}). Evidently,
+\begin{equation}
+g(\varepsilon)d\varepsilon = n(\varepsilon + d\varepsilon) - n(\varepsilon) \approx \od{n(\varepsilon)}{\varepsilon}d\varepsilon. \eqn{12.23}
+\end{equation}
+% Source PDF 244
+\origpage{230}%
+Here we have expanded the function $n(\varepsilon + d\varepsilon)$ in a Taylor series and retained only the first two terms. Now $n(\varepsilon)$ is the number of states contained within the octant of the sphere of radius $R$; that is,
+\begin{equation}
+n(\varepsilon) = \frac{1}{8}\cdot\frac{4}{3}\pi R^3 = \frac{\pi}{6}V\left(\frac{8m}{h^2}\right)^{3/2}\varepsilon^{3/2}, \eqn{12.24}
+\end{equation}
+so that
+\begin{equation}
+g(\varepsilon)d\varepsilon = \od{n(\varepsilon)}{\varepsilon}d\varepsilon = \frac{4\sqrt{2}\pi V}{h^3}m^{3/2}\varepsilon^{1/2}d\varepsilon. \eqn{12.25}
+\end{equation}
+Equation~\er{12.25} is not quite the result we seek. It takes into account the translational motion only of a particle of the assembly. But quantum particles may have spin as well. The result for $g(\varepsilon)d\varepsilon$ is valid for bosons of zero spin (bosons are particles with integer spin). For fermions of spin one-half (fermions are particles with half-integer spin), there are \emph{two} spin states for each translational state. Thus we must multiply Equation~\er{12.25} by a spin factor $\gamma_s$:
+\begin{equation}
+g(\varepsilon)d\varepsilon = \gamma_s\frac{4\sqrt{2}\pi V}{h^3}m^{3/2}\varepsilon^{1/2}d\varepsilon, \eqn{12.26}
+\end{equation}
+where $\gamma_s = 1$ for spin zero bosons and $\gamma_s = 2$ for spin one-half fermions.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig12-10}
+\figcaption{12.10}{Shell enclosing quantum states with energies between $\varepsilon$ and $\varepsilon + d\varepsilon$.}
+\end{figure}
+
+For molecules, states associated with rotation and vibration may exist in addition to translation and spin. We shall consider such cases in later chapters.
+
+% Source PDF 245
+\origpage{231}%
+\problems
+
+\begin{problem}{12-1}
+Suppose that you flip 50 ``honest'' coins.
+\begin{parts}
+\item How many microstates are there? Give your answer as a factor of the order of unity times an integral power of 10.
+\item How many microstates are there corresponding to the most probable macrostate?
+\item What is the true probability of achieving the most probable macrostate?
+\end{parts}
+\smallskip
+Note: Use a calculator that gives you $n!$ or a table of gamma functions ($\varGamma(n + 1) = n!$). Stirling's approximation will not give you sufficient accuracy.
+\end{problem}
+
+\begin{problem}{12-2}
+Do Problem~\probr{12-1} for the case of 100 coins.
+\end{problem}
+
+\begin{problem}{12-3}
+Using whatever computing means you have at your disposal, investigate the error in Stirling's approximation
+\[
+\ln n! \approx n \ln n - n.
+\]
+(You might display the percentage error as a functionof\ednote{Read ``function of''.} $n$ for $n > 10$, say. Be creative.) For what value of $n$ is the error less than 2 percent (approximately)?
+\end{problem}
+
+\begin{problem}{12-4}
+Suppose you flip 1000 coins. We found that the thermodynamic probability of getting 500 heads and 500 tails is $w = 10^{300}$. Show that for the case of 600 heads and 400 tails $w$ is smaller by a factor of $10^9$.
+\end{problem}
+
+\begin{problem}{12-5}
+For $N$ distinguishable coins the thermodynamic probability is
+\[
+w = \frac{N!}{N_1!(N - N_1)!},
+\]
+where $N_1$ is the number of heads and $N - N_1$ the number of tails.
+\begin{parts}
+\item Assume that $N$ is large enough that Stirling's approximation is valid. Show that $\ln w$ is a maximum for $N_1 = N/2$.
+\item Show that $w_{\text{max}} \approx e^{N\ln 2}$.
+\end{parts}
+\end{problem}
+
+% Source PDF 246
+\origpage{232}%
+\begin{problem}{12-6}
+Consider a model thermodynamic assembly in which the allowed (nondegenerate) states have energies 0, $\varepsilon$, $2\varepsilon$, $3\varepsilon$. The assembly has \emph{four distinguishable} (localized) particles and a total energy $U = 6\varepsilon$.
+\begin{parts}
+\item Tabulate the nine possible distributions of the four particles among the energy levels $n\varepsilon$, where $n = 0, 1, \ldots\,.$
+\item Evaluate $w_k$ for each of the macrostates and calculate $\Omega = \displaystyle\sum_k w_k$.
+\item Calculate the \emph{average} occupation numbers
+\[
+\overline{N}_j = \sum_k N_{jk}w_k/\Omega
+\]
+of the four particles in the energy states.
+\end{parts}
+\end{problem}
+
+\begin{problem}{12-7}
+Six \emph{distinguishable} particles are to be distributed among energy levels 0, $\varepsilon$, $2\varepsilon$, $3\varepsilon$ $\ldots$\,, each with a degeneracy of \emph{three.} The total energy is $U = 6\varepsilon$.
+\begin{parts}
+\item Tabulate the 11 possible macrostates of the assembly.
+\item Calculate $w_k$ (the number of microstates) for each of the 11 macrostates as a factor times $3^6$.
+\item What is the total number of available microstates $\Omega$ for the assembly?
+\item Find the \emph{average} occupation number for each energy level.
+\item What is the \emph{sum} of the average occupation numbers (it should be six)?
+\end{parts}
+\end{problem}
+
+\begin{problem}{12-8}
+Two \emph{distinguishable} particles are to be distributed among nondegenerate energy levels 0, $\varepsilon$, and $2\varepsilon$ such that the total energy $U = 2\varepsilon$.
+\begin{parts}
+\item What is the entropy of the assembly?
+\item If a distinguishable particle with zero energy is added to the system, show that the entropy of the assembly is increased by a factor of 1.63.
+\end{parts}
+\end{problem}
+
+\begin{problem}{12-9}
+In reference to Equation~\er{12.14}, prove that if
+\[
+f(xy) = f(x) + f(y),
+\]
+where $x$ and $y$ are independent variables, then $f(x) = C \ln x$, $C = \text{constant}$. (Hint: Take partial derivatives of the equation.)
+\end{problem}
+
+\begin{problem}{12-10}
+\begin{parts}
+\item Tabulate the values of the quantum numbers $n_x$, $n_y$, $n_z$ for the 12 lowest energy levels of a particle in a container of volume $V = L^3$.
+\item What is the degeneracy $g$ of each level?
+\item Find the energy of each level in units of $\pi^2\hbar^2/2mL^2$.
+\item Are the energy levels equally spaced?
+\end{parts}
+\end{problem}
+
+\begin{problem}{12-11}
+Calculate the value of $n_j$ in which an oxygen atom confined to a cubical box 1~cm on each side will have the same energy as the lowest energy available to a helium atom confined to a cubical box $2 \times 10^{-10}\unit{m}$ on each side.
+\end{problem}
+
+\begin{problem}{12-12}
+Consider a gas consisting of one kilomole of helium atoms at standard temperature and pressure. Calculate the degeneracy $g(\varepsilon)$ for the energy level $\varepsilon = (3/2)kT$ (take $\gamma_s = 1$). What is the approximate ratio of $g(\varepsilon)$ to the number of atoms $N$?
+\end{problem}

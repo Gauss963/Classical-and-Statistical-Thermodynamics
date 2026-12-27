@@ -1,0 +1,11 @@
+% scan page 243
+\begin{tikzpicture}[scan]
+\foreach \y/\X in {164.8/{115.4,268,420.5,573.2,725.8},271.8/{115.4,268,420.5},380/{115.4}}
+  \foreach \x in \X \draw (\x,\y-27) -- (\x,\y) -- (\x+101.2,\y) -- (\x+101.2,\y-27);
+\foreach \x/\y in {166.4/151.8,471.3/151.8,624/151.8,148.9/258.6,182.7/258.6,318/258.6,%
+  137.4/365.9,151.1/353.6,165.1/365.9,179.2/353.6,193/365.9} \node[dot,minimum size=1.5mm] at (\x,\y) {};
+\foreach \n/\g/\N/\y in {3/5/3/158.5,2/3/3/265.5,1/1/5/372.7} {
+  \node[lab,anchor=base] at (84,\y) {$\varepsilon_{\n}$};
+  \node[lab,anchor=base west] at (851,\y) {$g_{\n} = \g$};
+  \node[lab,anchor=base west] at (951,\y) {$N_{\n} = \N$};}
+\end{tikzpicture}

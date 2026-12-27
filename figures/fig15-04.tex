@@ -1,0 +1,23 @@
+% scan page 301
+\begin{tikzpicture}[scan]
+  \draw[axis] (566,502) -- (566,140);
+  \draw[axis] (566,502) -- (987,502);
+  \foreach \x in {734.5,904} \draw[thinline] (\x,502) -- +(0,-17);
+  \draw[dashes,line cap=butt,dash pattern=on 6.6pt off 2.85pt] (566,254.3) -- (909,254.3);
+  \draw[curve,line width=1.6pt] (566.0,501.6)
+      .. controls (575.4,501.5) and (584.0,496.6) .. (590.9,490.4)
+      .. controls (606.1,476.8) and (612.7,457.0) .. (617.8,437.2)
+      .. controls (625.0,409.3) and (629.4,381.3) .. (633.5,353.1)
+      .. controls (637.4,326.8) and (641.2,300.4) .. (648.4,274.8)
+      .. controls (652.1,261.6) and (656.6,248.7) .. (665.3,237.8)
+      .. controls (669.8,232.2) and (675.3,227.2) .. (681.4,224.4)
+      .. controls (691.0,220.0) and (702.1,221.2) .. (713.1,222.5)
+      .. controls (736.3,225.3) and (758.7,228.9) .. (781.3,231.9)
+      .. controls (823.2,237.6) and (865.8,241.3) .. (908.3,241.0);
+  \node[lab] at (539,255) {$Nk$};
+  \node[lab] at (474,322) {$C_{V,\,\text{rot}}$};
+  \node[lab] at (566,526) {0};
+  \node[lab] at (734.5,528) {$\theta_{\text{rot}}$};
+  \node[lab] at (904,528) {$2\theta_{\text{rot}}$};
+  \node[lab] at (1002,504) {$T$};
+\end{tikzpicture}%

@@ -1,0 +1,18 @@
+% scan page 245
+\begin{tikzpicture}[scan]
+% semi-axes 285.3, 295.3 and 304.8, 316, as printed
+\fill[Fluid] (737.2,586.3) arc[start angle=0,end angle=-90,x radius=285.3,y radius=295.3] -- (451.9,270.3)
+  arc[start angle=-90,end angle=0,x radius=304.8,y radius=316] -- cycle;
+\draw[axis] (451.9,586.3) -- (451.9,188);
+\draw[axis] (451.9,586.3) -- (811,586.3);
+\draw[curve] (737.2,586.3) arc[start angle=0,end angle=-90,x radius=285.3,y radius=295.3];
+\draw[curve] (756.7,586.3) arc[start angle=0,end angle=-90,x radius=304.8,y radius=316];
+\draw[pointer] (451.9,586.3) -- (675.4,371.5);
+\draw[pointer] (451.9,586.3) -- (683.3,413.5);
+\node[lab,anchor=base east] at (586,443) {$\varepsilon + d\varepsilon$};
+\node[lab,anchor=base] at (607,497) {$\varepsilon$};
+\node[lab,anchor=base west] at (693,267) {$R \propto \varepsilon^{1/2}$};
+\node[lab,anchor=base] at (449,168) {$n_y$};
+\node[lab,anchor=base west] at (821,591) {$n_x$};
+\node[lab,anchor=base] at (452,618) {0};
+\end{tikzpicture}

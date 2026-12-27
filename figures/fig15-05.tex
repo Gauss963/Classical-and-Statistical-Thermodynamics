@@ -1,0 +1,46 @@
+% scan page 303
+% The print is turned by half a degree; drawn upright here.
+% One unit of C_V/nR = 94.5 px, one decade of T = 178.5 px.
+\begin{tikzpicture}[scan]
+  % grid
+  \draw[line width=.95pt] (148.8,148) rectangle (684.2,526);
+  \begin{scope}[line width=.5pt]
+    \foreach \y in {195.25,242.5,...,478.75} \draw (148.8,\y) -- (684.2,\y);
+    \foreach \x in {213.5,271,303.5,327.3,397.5,452.5,487.8,505.8,576.2,631.4,664} \draw (\x,148) -- (\x,526);
+  \end{scope}
+  % curve: broken, continuous and broken again
+  \draw[curve,line width=1.6pt,line cap=butt] (149.2,384.2) -- (166.5,384.2) (170.5,384.2) -- (188,384.2);
+  \draw[curve,line width=1.6pt,line cap=butt] (192.5,384.2) -- (236.0,384.2)
+      .. controls (241.0,384.2) and (252.1,384.5) .. (260.1,384.0)
+      .. controls (273.9,383.2) and (286.9,379.0) .. (299.5,374.3)
+      .. controls (309.6,370.6) and (319.4,366.4) .. (329.1,361.0)
+      .. controls (335.8,357.3) and (342.5,352.9) .. (347.4,347.3)
+      .. controls (352.9,341.1) and (356.2,333.4) .. (361.0,326.5)
+      .. controls (365.0,320.7) and (370.0,315.6) .. (375.7,311.3)
+      .. controls (382.9,305.9) and (391.1,301.9) .. (399.5,298.7)
+      .. controls (407.5,295.7) and (415.6,293.3) .. (424.0,292.0)
+      .. controls (440.7,289.5) and (458.3,291.2) .. (475.0,288.4)
+      .. controls (485.2,286.7) and (495.0,283.3) .. (504.3,278.8)
+      .. controls (515.0,273.7) and (524.9,267.3) .. (534.3,260.2)
+      .. controls (546.2,251.3) and (557.4,241.3) .. (569.0,231.7);
+  \draw[curve,line width=1.6pt,line cap=butt] (574.5,227.3)
+        .. controls (578.9,223.8) and (583.5,220.4) .. (588.2,217.4);
+  \draw[curve,line width=1.6pt,line cap=butt] (593.2,214.3)
+        .. controls (597.8,211.6) and (602.6,209.2) .. (607.6,207.2);
+  \draw[curve,line width=1.6pt,line cap=butt] (613.6,205.0)
+        .. controls (618.8,203.2) and (624.1,201.8) .. (629.4,200.6);
+  \draw[curve,line width=1.6pt,line cap=butt] (635.6,199.3)
+        .. controls (640.9,198.3) and (646.3,197.5) .. (651.6,196.9);
+  \draw[curve,line width=1.6pt,line cap=butt] (657.6,196.3)
+        .. controls (663.2,195.7) and (668.9,195.4) .. (674.6,195.3);
+  \draw[curve,line width=1.6pt,line cap=butt] (680.0,195.2)
+        .. controls (681.4,195.2) and (682.8,195.2) .. (684.2,195.2);
+  \foreach \k in {1,...,4} \node[lab,anchor=east] at (140.5,526.5-94.5*\k) {\k};
+  \foreach \x/\t in {148.8/10,270/50,328/100,450.5/500,505/1000,630/5000} \node[lab] at (\x,549) {\t};
+  \draw[pointer] (303.5,556) -- (303.5,527);
+  \draw[pointer] (664,556) -- (664,527);
+  \node[lab] at (301.5,577) {$\theta_{\text{rot}}$};
+  \node[lab] at (662,577) {$\theta_{\text{vib}}$};
+  \node[lab] at (415,585.5) {Temperature (K)};
+  \node[lab] at (88,338) {$\dfrac{C_V}{nR}$};
+\end{tikzpicture}%

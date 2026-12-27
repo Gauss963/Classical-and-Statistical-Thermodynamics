@@ -1,0 +1,41 @@
+% scan page 295
+\begin{tikzpicture}[scan]
+  % 0.2 in N_j/N = 63.2 px, unit of j = 61.1 px
+  % (a) T = theta/2
+  \draw[axis] (156.5,1509.3) -- (156.5,1152);
+  \draw[axis] (156.5,1509.3) -- (465,1509.3);
+  \foreach \k/\t in {1/0.2,2/0.4,3/0.6,4/0.8,5/1.0} {
+    \draw (156.5,1509.3-63.2*\k) -- +(17,0);
+    \node[lab,anchor=east] at (144.5,1510.8-63.2*\k) {\t};
+  }
+  \node[lab,anchor=east] at (144.5,1510.5) {0};
+  \begin{scope}[line width=1.8pt,line cap=butt]
+    \draw (218.3,1509.3) -- (218.3,1220);
+    \draw (279.4,1509.3) -- (279.4,1471);
+    \draw (340.5,1509.3) -- (340.5,1497);
+  \end{scope}
+  \foreach \j in {0,...,3} \node[lab] at (218.3+61.1*\j,1532) {\j};
+  \node[lab,anchor=west] at (471,1509) {$j$};
+  \node[lab] at (83,1352) {$\dfrac{N_j}{N}$};
+  \node[lab] at (354,1232) {$T = \dfrac{\theta}{2}$};
+  \node[lab] at (304.5,1602) {(a)};
+  % (b) T = 2 theta
+  \draw[axis] (633,1509.3) -- (633,1152);
+  \draw[axis] (633,1509.3) -- (941,1509.3);
+  \foreach \k/\t in {1/0.2,2/0.4,3/0.6,4/0.8,5/1.0} {
+    \draw (633,1509.3-63.2*\k) -- +(17,0);
+    \node[lab,anchor=east] at (621,1510.8-63.2*\k) {\t};
+  }
+  \node[lab,anchor=east] at (621,1510.5) {0};
+  \begin{scope}[line width=1.8pt,line cap=butt]
+    \draw (694.5,1509.3) -- (694.5,1377);
+    \draw (755.6,1509.3) -- (755.6,1426);
+    \draw (816.7,1509.3) -- (816.7,1456);
+    \draw (877.8,1509.3) -- (877.8,1476);
+  \end{scope}
+  \foreach \j in {0,...,3} \node[lab] at (694.5+61.1*\j,1532) {\j};
+  \node[lab,anchor=west] at (947,1509) {$j$};
+  \node[lab] at (560,1352) {$\dfrac{N_j}{N}$};
+  \node[lab] at (834,1231) {$T = 2\theta$};
+  \node[lab] at (779.5,1602) {(b)};
+\end{tikzpicture}%

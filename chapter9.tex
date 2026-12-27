@@ -1,0 +1,633 @@
+% Source PDF 163
+\chapter{The Chemical Potential and Open Systems}\label{ch:9}
+\origpage{149}%
+\begin{opening}
+\opensec{9.1}{The Chemical Potential}
+\opensec{9.2}{Phase Equilibrium}
+\opensec{9.3}{The Gibbs Phase Rule}
+\opensec{9.4}{Chemical Reactions}
+\opensec{9.5}{Mixing Processes}
+\end{opening}
+% Source PDF 164
+\origpage{150}%
+% Source PDF 165
+\origpage{151}%
+\sect{The Chemical Potential}{THE CHEMICAL POTENTIAL}
+
+Until now we have confined our discussion to closed physical systems, which cannot exchange matter with their surroundings. We turn our attention in this chapter to \emph{open} systems, in which the quantity of matter is not fixed.
+
+Suppose that $dn$ kilomoles of matter are introduced into a system. Each kilomole of added matter has its own internal energy that is released to the rest of the system, possibly in a chemical reaction. The added energy is proportional to $dn$ and may be written as $\mu dn$. The quantity $\mu$ is called the \emph{chemical potential.}
+
+The chemical potential is associated with intermolecular forces. An electrically polarized molecule experiences a Coulomb attraction when it is brought into the vicinity of another such molecule.\fn{See Section~\sr{11.1} for a discussion of the molecular interaction potential.} This force is expressed as a negative potential energy, a sort of ``potential well.'' As the new particle approaches its neighbor, it gains kinetic energy while losing potential energy. The kinetic energy is imparted to other particles through collisions, so the system gains internal energy in the process.
+
+Consider a motionless molecule infinitely distant from other molecules. Its kinetic energy and potential energy are both zero. The molecule is moved into the force field of a second molecule. This can, in principle, be done slowly so that the kinetic energy is negligibly small. Left by itself, however, the molecule picks up kinetic energy equal in magnitude to the depth of the potential well (Figure~\fr{9.1}). Quantitatively,
+\[
+E = K + V(r),
+\]
+where $E$ is the total energy, $K$ is the kinetic energy, and $V(r)$ is the potential energy; $r$ is the distance between the molecule and its neighbor. At $r = \infty$, $K = 0$, and $V = 0$, so $E = 0$ everywhere. At $r = r_o$,
+\[
+K - |V(r_o)| = 0, \quad\text{so}\quad K = |V(r_o)| > 0.
+\]
+% Source PDF 166
+\origpage{152}%
+Energy is conserved, but a conversion from potential energy to kinetic energy takes place. The kinetic energy is added to the internal energy of the system.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig9-01}
+\figcaption{9.1}{Schematic diagram of a potential well due to intermolecular forces. A more descriptive graph is given in Section~\sr{11.1}.}
+\end{figure}
+
+It is reasonable to ask what the magnitude of $\mu$ is. In a standard laboratory experiment, sulfuric acid is added to water, producing an increase in temperature. Imagine that $10^{-5}$ kilomoles of acid at room temperature are added to a liter of water ($5.56 \times 10^{-2}$ kilomoles), also at room temperature. The temperature is observed to rise 0.1\degC. We wish to determine the chemical potential of acid in water.
+
+We shall assume that the interaction among the acid molecules is small compared with their interaction with the water molecules (both acid and water molecules are electrically polarized). The specific heat capacity of water is $7.52 \times 10^4\unit{J\,kilomole^{-1}\,K^{-1}}$. Thus the heat gained by the water through the addition of the acid is
+\[
+Q = mc_p\Delta T = (5.56 \times 10^{-2})(7.52 \times 10^4)(0.1) = 418\unit{J}.
+\]
+Since the mass of the water is more than $10^3$ times the mass of the acid, we can ignore the heat capacity of the latter. The chemical potential, then, is
+\[
+\mu = -\frac{Q}{\Delta n} = -\frac{418}{10^{-5}} = -4.18 \times 10^7\unit{J\,kilomole^{-1}}.
+\]
+The sign is negative because heat is transferred \emph{from} the acid to the water.
+
+We are interested in the chemical energy \emph{per particle}, which is essentially the depth of the potential well. Since a kilomole has $6.02 \times 10^{26}$ molecules, this value is $-6.94 \times 10^{-20}\unit{J}$ or $-0.43$~\textit{eV}. (One electron volt is equal to $1.6 \times 10^{-19}$ joules.) Most chemical potentials are of this order of magnitude.
+
+To account for the effect of adding mass to a system, we need to add a term to our fundamental equation of thermodynamics:
+\begin{equation}
+dU = TdS - PdV + \mu dn. \eqn{9.1}
+\end{equation}
+% Source PDF 167
+\origpage{153}%
+Here $dn$ is the increment of mass added (in kilomoles) and $\mu$ is the chemical potential in joules per kilomole. If, in an open system, $U = U(S, V, n)$ and
+\begin{equation}
+dU = \pdc{U}{S}{V,n}dS + \pdc{U}{V}{S,n}dV + \pdc{U}{n}{S,V}dn, \eqn{9.2}
+\end{equation}
+then
+\begin{equation}
+\mu = \pdc{U}{n}{S,V}. \eqn{9.3}
+\end{equation}
+That is, the chemical potential is defined as the internal energy per kilomole added under conditions of constant entropy and volume.
+
+If there is more than one type of particle added to the system (say $m$ types), then Equation~\er{9.1} becomes
+\begin{equation}
+dU = TdS - PdV + \sum_{j=1}^{m} \mu_j\,dn_j, \eqn{9.4}
+\end{equation}
+with
+\begin{equation}
+\mu_j = \pdc{U}{n_j}{S,V,n_k}. \eqn{9.5}
+\end{equation}
+The subscript $n_k$ means that all other $n$'s except $n_j$ are held constant.
+
+Another way of seeing the relationship between $U$ and $\mu_j$ is to integrate Equation~\er{9.4}. This can be done by using Euler's theorem for homogenous functions. Euler's theorem states that if
+\begin{equation}
+\lambda f(x, y, z) = f(\lambda x, \lambda y, \lambda z), \eqn{9.6}
+\end{equation}
+then
+\begin{equation}
+f = x\pd{f}{x} + y\pd{f}{y} + z\pd{f}{z}. \eqn{9.7}
+\end{equation}
+The theorem can be easily proved by differentiating Equation~\er{9.6} with respect to $\lambda$ and then setting $\lambda$ equal to unity. Now $U = U(S, V, n_1 \ldots n_m)$. Suppose the amounts of all the types of substance, called \emph{constituents,} in the system were doubled or halved or, more generally, changed by the factor $\lambda$ without changing any of the fundamental state variables. Then the extensive variable $U$ would be changed by $\lambda$ and all the independent, extensive state
+% Source PDF 168
+\origpage{154}%
+variables would also be changed by the factor $\lambda$. Thus $U$ is a homogeneous function and Euler's theorem can be applied to it:
+\begin{equation}
+U = S\pdc{U}{S}{V,n_k} + V\pdc{U}{V}{S,n_k} + \sum_{j=1}^{m} n_j\pdc{U}{n_j}{S,V,n_k}. \eqn{9.8}
+\end{equation}
+From the differential of $U$ we know that
+\begin{equation}
+\pdc{U}{S}{V,n_k} = T, \quad \pdc{U}{V}{S,n_k} = -P, \quad \pdc{U}{n_j}{S,V,n_k} = \mu_j. \eqn{9.9}
+\end{equation}
+Substituting the relations of Equation~\er{9.9} in Equation~\er{9.8}, we have
+\begin{equation}
+U = ST - PV + \sum_{j=1}^{m} \mu_j n_j. \eqn{9.10}
+\end{equation}
+
+Recall that the Gibbs function is defined as $G = U - ST + PV$. It is therefore immediately clear that
+\begin{equation}
+G = \sum_{j=1}^{m} \mu_j n_j. \eqn{9.11}
+\end{equation}
+If only one constituent is present, then $G = \mu n$ or $\mu = G/n$; so $\mu$ in this case is simply the Gibbs function per kilomole of the substance.
+
+Finally, if we take the differential of Equation~\er{9.10}, we obtain
+\begin{equation}
+dU = TdS + SdT - PdV - VdP + \sum_j \mu_j dn_j + \sum_j n_j d\mu_j. \eqn{9.12}
+\end{equation}
+Equating Equations \er{9.4} and \er{9.12}, we have
+\begin{equation}
+SdT - VdP + \sum_{j=1}^{m} n_j d\mu_j = 0, \eqn{9.13}
+\end{equation}
+a relation known as the Gibbs-Duhem equation. Taking the differential of Equation~\er{9.11} gives
+\begin{equation}
+dG = \sum_j \mu_j dn_j + \sum_j n_j d\mu_j. \eqn{9.14}
+\end{equation}
+Note that $G = G(T, P, n_1 \ldots n_m)$. Thus if we have a process that takes place at constant temperature and pressure, the first two terms of Equation~\er{9.13}
+% Source PDF 169
+\origpage{155}%
+vanish so the sum also vanishes. Equation~\er{9.14} then yields the important result
+\begin{equation}
+(dG)_{T,P} = \sum_j \mu_j dn_j. \eqn{9.15}
+\end{equation}
+We now have the mathematical tools to look at some applications.
+
+\sect{Phase Equilibrium}{PHASE EQUILIBRIUM}
+
+We wish to find the condition of equilibrium for two subsystems under particle exchange where the subsystems are two phases of the same substance. An example would be ice melting in liquid water; an exchange of $\mathrm{H_2O}$ molecules occurs between the two subsystems. We assume that the total system is enclosed in a rigid adiabatic wall (Figure~\fr{9.2}). Since there can be heat and particle flow across the boundary between the two phases, the boundary will move as the process evolves. The various interactions are subject to the following conditions:
+\begin{gather}
+n_A + n_B = n = \text{constant} \quad \text{(conservation of mass),} \eqn{9.16}\\
+V_A + V_B = V = \text{constant} \quad \text{(conservation of volume),} \eqn{9.17}\\
+U_A + U_B = U = \text{constant} \quad \text{(conservation of energy).} \eqn{9.18}
+\end{gather}
+The total internal energy is constant, according to the first law, since no heat flows into or out of the combined system and no work is done. At equilibrium, the entropy of the combined system will be a maximum:
+\begin{equation}
+S_A + S_B = S \quad \text{(maximum).} \eqn{9.19}
+\end{equation}
+Let all the quantities $n$, $V$, $U$, and $S$ change by infinitesimal amounts. Then
+\begin{equation}
+dS = dS_A + dS_B = 0. \eqn{9.20}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig9-02}
+\figcaption{9.2}{Two phases of a substance in thermal equilibrium.}
+\end{figure}
+
+% Source PDF 170
+\origpage{156}%
+\noindent But
+\begin{equation}
+dS_A = \frac{1}{T_A}(dU_A + P_A\,dV_A - \mu_A dn_A), \eqn{9.21}
+\end{equation}
+and
+\begin{equation}
+dS_B = \frac{1}{T_B}(dU_B + P_B\,dV_B - \mu_B dn_B). \eqn{9.22}
+\end{equation}
+We can eliminate three infinitesimals by invoking Equations \er{9.16}, \er{9.17}, and \er{9.18}:
+\[
+dn_B = -dn_A, \quad dV_B = -dV_A, \quad dU_B = -dU_A.
+\]
+Combining these expressions with Equations \er{9.21} and \er{9.22}, and substituting in Equation~\er{9.20} gives the result
+\begin{equation}
+\left(\frac{1}{T_A} - \frac{1}{T_B}\right)dU_A + \left(\frac{P_A}{T_A} - \frac{P_B}{T_B}\right)dV_A - \left(\frac{\mu_A}{T_A} - \frac{\mu_B}{T_B}\right)dn_A = 0. \eqn{9.23}
+\end{equation}
+Since Equation~\er{9.23} must be true for arbitrary increments $dU_A$, $dV_A$, $dn_A$, all of the coefficients must be zero:
+\begin{gather}
+T_A = T_B \quad \text{(thermal equilibrium),} \eqn{9.24}\\
+P_A = P_B \quad \text{(mechanical equilibrium),} \eqn{9.25}\\
+\mu_A = \mu_B \quad \text{(diffusive equilibrium).} \eqn{9.26}
+\end{gather}
+
+We conclude that if we have two phases or subsystems in thermal and mechanical equilibrium, then they will also be in \emph{diffusive} equilibrium (equilibrium against particle exchange) if their chemical potentials are equal.
+
+Suppose that the two interacting systems are not yet in equilibrium. Then the entropy of the combined system will not have reached its maximum value but will still be increasing:
+\begin{equation}
+\Delta S = \Delta S_A + \Delta S_B > 0. \eqn{9.27}
+\end{equation}
+Consider a state very close to an equilibrium state and differing from it only in that there is a small excess of mass $\Delta n_A({>}\,0)$ in subsystem $A$ over the equilibrium value $n_A$, and a corresponding deficit of mass $-\Delta n_A$ in subsystem $B$. As
+% Source PDF 171
+\origpage{157}%
+the combined system moves toward equilibrium, subsystem $A$ will give up its excess mass with an accompanying entropy change
+\begin{equation}
+\Delta S_A = -\frac{\mu_A}{T}(-\Delta n_A). \eqn{9.28}
+\end{equation}
+Simultaneously, the entropy change of subsystem $B$ as a result of acquiring the additional mass will be
+\begin{equation}
+\Delta S_B = -\frac{\mu_B}{T}(+\Delta n_A). \eqn{9.29}
+\end{equation}
+The temperature is the same in both expressions. Substituting Equations \er{9.28} and \er{9.29} in Equation~\er{9.27} gives
+\[
+\frac{\Delta n_A}{T}(\mu_A - \mu_B) > 0,
+\]
+or
+\begin{equation}
+\mu_A > \mu_B. \eqn{9.30}
+\end{equation}
+
+Thus, in the approach to equilibrium, heat energy must flow from the hotter to the cooler body, volume will be gained by the body under lower pressure at the expense of the other, and mass will tend to flow from the body of higher chemical potential toward the one of lower chemical potential. All of these tendencies follow from the second law of thermodynamics.
+
+\sect{The Gibbs Phase Rule}{THE GIBBS PHASE RULE}
+
+Consider a system in equilibrium with $k$ constituents in $\pi$ phases.\fn{The symbol $\pi$, traditionally used to denote the number of phases, is not to be confused here with $3.14\ldots\,$.} We note the following:
+\begin{enumerate}
+\item Only one gaseous phase can exist because of diffusion.
+\item Several liquids can coexist in equilibrium if they are immiscible.
+\item Several solids can coexist.
+\item Only rarely do more than three phases of a given constituent coexist.
+\end{enumerate}
+
+% Source PDF 172
+\origpage{158}%
+\noindent Let $\mu_i^\gamma$ be the chemical potential of the $i$th constituent in the $\gamma$th phase. According to Equation~\er{9.11} the Gibbs function is
+\begin{equation}
+G = \sum_{i=1}^{k}\sum_{\gamma=1}^{\pi} \mu_i^\gamma n_i^\gamma, \eqn{9.31}
+\end{equation}
+where $n_i^\gamma$ is the number of kilomoles of the $i$th constituent in the $\gamma$th phase. For equilibrium, $(dG)_{T,P} = 0$, so Equation~\er{9.15} gives
+\begin{equation}
+\sum_{i=1}^{k}\sum_{\gamma=1}^{\pi} \mu_i^\gamma\,dn_i^\gamma = 0, \quad \text{$T$ and $P$ fixed.} \eqn{9.32}
+\end{equation}
+It also follows from the Gibbs-Duhem equation (Equation~\er{9.13}) that for constant temperature and pressure,
+\begin{equation}
+\sum_{i=1}^{k}\sum_{\gamma=1}^{\pi} n_i^\gamma\,d\mu_i^\gamma = 0. \eqn{9.33}
+\end{equation}
+If we consider the special case of a closed system in which mass $dn_i$ of the $i$th constituent is transferred from one phase to another with the total mass of the constituent unchanged, then
+\begin{equation}
+\sum_{\gamma=1}^{\pi} dn_i^\gamma = 0, \quad i = 1, 2, \ldots k. \eqn{9.34}
+\end{equation}
+This equation is simply a statement of the conservation of mass: No constituent is created or destroyed.
+
+Suppose that there are two constituents ($i = 1, 2$) and two phases ($\gamma = \alpha, \beta$). Then Equation~\er{9.32} becomes
+\begin{equation}
+\mu_1^\alpha\,dn_1^\alpha + \mu_2^\alpha\,dn_2^\alpha + \mu_1^\beta\,dn_1^\beta + \mu_2^\beta\,dn_2^\beta = 0, \eqn{9.35}
+\end{equation}
+and Equation~\er{9.34} gives
+\begin{equation}
+dn_1^\alpha + dn_1^\beta = 0, \quad dn_2^\alpha + dn_2^\beta = 0. \eqn{9.36}
+\end{equation}
+Combining these equations gives
+\begin{equation}
+(\mu_1^\alpha - \mu_1^\beta)dn_1^\alpha + (\mu_2^\alpha - \mu_2^\beta)dn_2^\alpha = 0. \eqn{9.37}
+\end{equation}
+Since the differentials $dn_1^\alpha$ and $dn_2^\alpha$ are arbitrary, the coefficients must vanish. Hence
+\begin{equation}
+\mu_1^\alpha = \mu_1^\beta \quad\text{and}\quad \mu_2^\alpha = \mu_2^\beta. \eqn{9.38}
+\end{equation}
+% Source PDF 173
+\origpage{159}%
+In other words, the equality of the chemical potentials for the two phases of each of the constituents is the condition for equilibrium with $T$ and $P$ fixed.
+
+From the conservation of mass it follows that the number of kilomoles of each constituent is fixed provided no chemical reaction occurs. Thus
+\begin{equation}
+n_1^\alpha + n_1^\beta = n_1 \quad\text{and}\quad n_2^\alpha + n_2^\beta = n_2, \eqn{9.39}
+\end{equation}
+where $n_1$ and $n_2$ are the given number of kilomoles of constituents 1 and 2, respectively. It is convenient to introduce for each constituent the concept of the kilomole fraction, the ratio of the number of kilomoles of a given phase to the total number of kilomoles of all constituents in that phase:
+\begin{alignat}{2}
+x_1^\alpha &= \frac{n_1^\alpha}{n_1}, &\quad x_1^\beta &= \frac{n_1^\beta}{n_1}, \eqn{9.40}\\
+x_2^\alpha &= \frac{n_2^\alpha}{n_2}, &\quad x_2^\beta &= \frac{n_2^\beta}{n_2}. \notag
+\end{alignat}
+From Equations \er{9.39} and \er{9.40}, it is evident that
+\begin{equation}
+x_1^\beta = 1 - x_1^\alpha, \quad\text{and}\quad x_2^\beta = 1 - x_2^\alpha. \eqn{9.41}
+\end{equation}
+Therefore, in our example of $k = 2$, $\pi = 2$, the state of the system is determined by four independent variables: $T$, $P$, $x_1^\alpha$, and $x_2^\alpha$. However, since there are two equilibrium conditions (Equation~\er{9.38}), the number of variables is reduced to two.
+
+The generalization of this special case leads to the so-called Gibbs phase rule. For a multiconstituent, multiphase system with $T$ and $P$ fixed, the condition for equilibrium is
+\begin{equation}
+\mu_i^\alpha = \mu_i^\beta = \mu_i^\gamma \ldots = \mu_i^\pi, \quad i = 1, 2, \ldots k. \eqn{9.42}
+\end{equation}
+The kilomole fractions are:
+\begin{equation}
+x_i^\gamma = \frac{n_i^\gamma}{\displaystyle\sum_{i=1}^{k} n_i^\gamma}, \quad i = 1, 2 \ldots k; \quad \gamma = 1, 2 \ldots \pi. \eqn{9.43}
+\end{equation}
+Thus, there would be $k\pi$ kilomole fractions were it not for the identity
+\begin{equation}
+\sum_{i=1}^{k} x_i^\gamma = 1, \eqn{9.44}
+\end{equation}
+which subtracts $\pi$ kilomole fractions from the total. Counting the two prescribed quantities, $T$ and $P$, there are therefore $2 + k\pi - \pi$ independent variables
+% Source PDF 174
+\origpage{160}%
+and $k(\pi - 1)$ equilibrium conditions (Equation~\er{9.42}). The number of remaining ``degrees of freedom,'' called the variance $f$, is
+\[
+f = [2 + k\pi - \pi] - [k(\pi - 1)],
+\]
+or
+\begin{equation}
+f = k - \pi + 2 \quad \text{(no chemical reaction).} \eqn{9.45}
+\end{equation}
+This is the usual form of the Gibbs phase rule.
+
+If $f = 0$, the system has zero variance and is completely determined. If $f = 1$, the system is monovariant and is not determined until one additional variable is specified.
+
+Consider the following examples:
+\begin{enumerate}
+\item A homogeneous fluid with one constituent and one phase. Here $k = 1$, $\pi = 1$, $f = 2$. Thus we can choose $T$ and $P$ arbitrarily. This is the case of an ideal gas, for instance.
+\item A homogeneous system consisting of two chemically different gases in the same phase. Here $k = 2$, $\pi = 1$, $f = 3$. Here we can choose $T$, $P$, and one kilomole fraction.
+\item Water in equilibrium with its saturated vapor. In this case $k = 1$, $\pi = 2$, $f = 1$. Thus we can choose only the temperature (\emph{or} the pressure) arbitrarily. Equilibrium is defined by a point on the vaporization curve for water; specification of either $T$ or $P$ gives the value of the other variable.
+\item Ice, liquid water, and water vapor in equilibrium. Here $k = 1$, $\pi = 3$, $f = 0$. The three phases can coexist in equilibrium only for the fixed set of values $T$ and $P$ defining the triple point.
+\end{enumerate}
+
+\sect{Chemical Reactions}{CHEMICAL REACTIONS}
+
+As we have noted, the chemical potential is a measure of the chemical energy per kilomole that a substance can generate in a reaction. Chemical thermodynamics involves, in part, the measurement of the chemical potentials of compounds.
+
+A chemical reaction is usually described by an equation, such as
+\begin{equation}
+\mathrm{2H_2 + O_2 \rightarrow 2H_2O}. \eqn{9.46}
+\end{equation}
+Such an equation can be generalized as
+\begin{equation}
+\sum_{j=1}^{m} \nu_j M_j = 0, \eqn{9.47}
+\end{equation}
+% Source PDF 175
+\origpage{161}%
+which states that a certain number of molecules of the initial reactants will combine to yield a certain number of final product molecules. Here the $M_j$ denote chemical symbols and the $\nu_j$ are so-called \emph{stoichiometric coefficients.} The coefficients are positive or negative integers; negative values represent initial reactants and positive values correspond to final products. Thus, in the previous example,
+\[
+\nu_{\mathrm{H_2}} = -2, \quad \nu_{\mathrm{O_2}} = -1 \quad\text{and}\quad \nu_{\mathrm{H_2O}} = +2.
+\]
+
+For a chemical reaction to occur, more than one substance must be present either initially or finally. The number of kilomoles $n_j$ of each of the constituents will change in a manner consistent with the conservation of atomic species. In the example, for every two kilomoles of hydrogen and one kilomole of oxygen that disappear, two kilomoles of water will appear. The change in the number of kilomoles will therefore be proportional to the stoichiometric coefficients:
+\[
+dn_{\mathrm{H_2}}\colon dn_{\mathrm{O_2}}\colon dn_{\mathrm{H_2O}} = \nu_{\mathrm{H_2}}\colon \nu_{\mathrm{O_2}}\colon \nu_{\mathrm{H_2O}} = -2\colon {-1}\colon {+2}.
+\]
+
+Suppose that a chemical reaction takes place under conditions of constant temperature and pressure. This would occur when, say, the reactants are immersed in a water bath at atmospheric pressure. However, it is not necessary that the temperature and pressure be constant throughout the process. It is sufficient that they return to their initial values after the reaction happens, which is virtually always the case. Under these conditions, the Gibbs-Duhem equation (Equation~\er{9.13}) states that the chemical potentials of the reactants are fixed. Then, at equilibrium $(dG)_{T,P} = 0$, so that
+\[
+\sum_j \mu_j dn_j = 0,
+\]
+where the $\mu_j$'s are constants. Finally, since $dn_j \propto \nu_j$, we can write
+\begin{equation}
+\sum_j \mu_j \nu_j = 0 \eqn{9.48}
+\end{equation}
+for \emph{chemical equilibrium} in a reaction. Once initiated, most chemical reactions proceed spontaneously either until some reactant runs out or until the reaction arrives at equilibrium. If the reaction is being used to determine the chemical potentials of the constituents, the experiment will be designed to reach equilibrium. In the reaction of Equation~\er{9.46}, we obtain the useful result
+\begin{equation}
+\mu_{\mathrm{H_2O}} = \frac{1}{2}(2\mu_{\mathrm{H_2}} + \mu_{\mathrm{O_2}}). \eqn{9.49}
+\end{equation}
+This relation can serve as a check on the measured values of the individual $\mu$'s.
+
+% Source PDF 176
+\origpage{162}%
+\sect{Mixing Processes}{MIXING PROCESSES}
+
+In Section~\sr{9.2} we considered the problem of particle exchange between two phases of a given substance. Here we shall address the phenomenon of the mixing or \emph{interdiffusion} of two different gases. We assume that the mixing takes place at constant temperature and pressure, so that the Gibbs function is again a central concept in the description of the process.
+
+Dalton's law of partial pressures states that the pressure $P_j$ of the $j$th constituent gas of a mixture of gases is given by
+\begin{equation}
+P_j = x_j P, \eqn{9.50}
+\end{equation}
+where $x_j$ is the kilomole fraction of the $j$th constituent gas defined in Section~\sr{9.3}, and $P$ is the pressure of the mixture.\fn{We omit the superscript on the kilomole fraction because there is only one phase in this process. Here $\sum\limits_j n_j = n$, the total number of kilomoles of the system.} Equation~\er{9.50} is a definition of the partial pressure; the relation follows immediately from the ideal gas law for which
+\[
+P_j = \frac{n_j RT}{V}, \quad P = \frac{nRT}{V},
+\]
+since then
+\[
+\sum_j P_j = \frac{P}{n}\sum_j n_j = P\sum_j x_j = P.
+\]
+The Gibbs function for a mixture is
+\begin{equation}
+G = \sum_j n_j g_j, \eqn{9.51}
+\end{equation}
+where $g_j$ is the specific Gibbs function for the $j$th constituent. To calculate the specific Gibbs function for an ideal gas we start with the first law expressed in the form
+\[
+Tds = c_P dT - vdP.
+\]
+With $v = RT/P$, we obtain
+\[
+ds = c_P\frac{dT}{T} - R\frac{dP}{P}.
+\]
+% Source PDF 177
+\origpage{163}%
+Integration gives
+\[
+s = c_P \ln T - R \ln P + s_0.
+\]
+Since
+\[
+g = u + Pv - Ts = h - Ts,
+\]
+and
+\[
+h = c_P T + h_0,
+\]
+it follows that
+\[
+g = c_P T - c_P T \ln T + RT \ln P - Ts_0 + h_0,
+\]
+or
+\begin{equation}
+g = RT(\ln P + \phi), \eqn{9.52}
+\end{equation}
+where $\phi$ is a function that depends on $T$ only.
+
+We can now calculate the change in the Gibbs function as a result of the mixing of two ideal gases (Figure~\fr{9.3}). The initial Gibbs function (before mixing) is
+\begin{equation}
+G_i = n_1 g_{1i} + n_2 g_{2i}, \eqn{9.53}
+\end{equation}
+where
+\[
+g_{1i} = RT(\ln P + \phi_1), \quad g_{2i} = RT(\ln P + \phi_2),
+\]
+so that
+\begin{equation}
+G_i = n_1 RT(\ln P + \phi_1) + n_2 RT(\ln P + \phi_2). \eqn{9.54}
+\end{equation}
+% Source PDF 178
+\origpage{164}%
+Although $\phi_1$ and $\phi_2$ are functions of the same temperature $T$, the functions themselves are different because $c_P$ will in general not have the same value for the two gases.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig9-03}
+\figcaption{9.3}{The mixing of two ideal gases. (a) The initial state; the gases are at the same temperature and pressure and are separated by a diaphragm. (b) The final state; the diaphragm has been removed, allowing the gases to mix. The final temperature is $T$ and the final pressure is the sum of the partial pressures.}
+\end{figure}
+
+The final value of the Gibbs function is
+\[
+G_f = n_1 g_{1f} + n_2 g_{2f},
+\]
+with
+\[
+g_{1f} = RT(\ln P_1 + \phi_1), \quad g_{2f} = RT(\ln P_2 + \phi_2).
+\]
+Since $T$ doesn't change in the mixing process, $\phi_1$ and $\phi_2$ will be the same for the final state as for the initial state. Using $P_1 = x_1 P$ and $P_2 = x_2 P$, we obtain
+\[
+g_{1f} = RT(\ln P + \phi_1 + \ln x_1), \quad g_{2f} = RT(\ln P + \phi_2 + \ln x_2),
+\]
+so
+\begin{equation}
+G_f = n_1 RT(\ln P + \phi_1 + \ln x_1) + n_2 RT(\ln P + \phi_2 + \ln x_2). \eqn{9.55}
+\end{equation}
+Suppose that we define
+\begin{align*}
+\mu &\equiv RT(\ln P + \phi + \ln x)\\
+&= g + RT \ln x.
+\end{align*}
+Then
+\[
+G_f = n_1 \mu_1 + n_2 \mu_2.
+\]
+Comparing this with Equation~\er{9.11} we see that $\mu$ is the chemical potential! Since $g_1$ and $g_2$ are characteristics of the constituents, they are the same for the initial and final states and we can drop the subscripts on $g$ in Equation~\er{9.53}, which becomes
+\begin{equation}
+G_i = n_1 g_1 + n_2 g_2. \eqn{9.56}
+\end{equation}
+Our final result is therefore
+\begin{align*}
+\Delta G &= G_f - G_i = n_1(\mu_1 - g_1) + n_2(\mu_2 - g_2)\\
+&= RT(n_1 \ln x_1 + n_2 \ln x_2),
+\end{align*}
+or
+\begin{equation}
+\Delta G = nRT(x_1 \ln x_1 + x_2 \ln x_2). \eqn{9.57}
+\end{equation}
+% Source PDF 179
+\origpage{165}%
+We note that since $x_1$ and $x_2$ are both positive numbers less than unity, $\Delta G < 0$. Also, since $\mu = g + RT \ln x$, $\mu = g$ for one constituent ($x = 1$).
+
+Using Equation~\er{9.57}, one can immediately calculate the entropy change for the mixing process. From the reciprocity relation $S = -\spdc{G}{T}{P}$, it is also true that
+\[
+\Delta S = -\left[\pd{(\Delta G)}{T}\right]_P.
+\]
+Hence
+\begin{equation}
+\Delta S = -nR(x_1 \ln x_1 + x_2 \ln x_2). \eqn{9.58}
+\end{equation}
+Clearly $\Delta S > 0$, as must be the case.
+
+Entropy increase is to be expected when two different gases are mixed. But what if the two gases are the same? Does the removal of a diaphragm separating the two halves of a volume $V$ filled with one kind of gas change its entropy or not? Then
+\[
+x_1 = \frac{n_1}{n_1 + n_2}, \quad x_2 = \frac{n_2}{n_1 + n_2},
+\]
+with
+\[
+n_1 = \frac{P(V/2)}{RT} = n_2,
+\]
+so that
+\[
+x_1 = \frac{1}{2} = x_2
+\]
+and
+\begin{equation}
+\Delta S = nR \ln 2 > 0. \eqn{9.59}
+\end{equation}
+
+Suppose that the properties of gas 1 approach those of gas 2. The previous result gives a finite entropy increase. However, if the two gases are identical there can be no change in entropy when the diaphragm is removed ($\Delta S = 0$). This is the \emph{Gibbs paradox.}
+
+The resolution will be fully discussed when we treat statistical thermodynamics. Suffice it to say now that there is a positive change in entropy when different, \emph{distinguishable} gases are mixed. The transition from different to identical gases is not a continuous change, so Equation~\er{9.59} does not apply to the case where the gases are the same.
+
+% Source PDF 180
+\origpage{166}%
+\problems
+
+\begin{problem}{9-1}
+For a one-component open system,
+\[
+dU = TdS - PdV + \mu\,dn.
+\]
+\begin{parts}
+\item Use Euler's theorem for homogeneous functions to show that
+\[
+U = TS - PV + \mu n.
+\]
+\item Prove that $(dG)_{T,P} = \mu dn$ or, equivalently,
+\[
+\mu = \pdc{G}{n}{T,P}.
+\]
+\item Prove the alternative definition of the chemical potential
+\[
+\mu = \pdc{F}{n}{T,V}.
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{9-2}
+\begin{parts}
+\item Express the chemical potential of an ideal gas in terms of the temperature $T$ and the volume~$V$:
+\[
+\mu = c_P T - c_v T \ln T - RT \ln V - s_0 T + \text{constant}.
+\]
+(Hint: find the entropy $S = S(T, V)$; use $G = U - TS + PV$ and write $\mu = G/n$.)
+\item Similarly, find $\mu$ in terms of $T$ and $P$. Show that the chemical potential at the fixed temperature $T$ varies with pressure as
+\[
+\mu = \mu_0 + RT \ln\left(\frac{P}{P_0}\right),
+\]
+where $\mu_0$ is the value of $\mu$ at the reference point $(P_0, T)$. This expression is of great use in chemistry.
+\end{parts}
+\end{problem}
+
+\begin{problem}{9-3}
+A container of volume $V$ is divided by partitions into three parts containing one kilomole of helium gas, two kilomoles of neon gas, and three kilomoles of argon gas, respectively. The temperature of each gas is initially 300~K and the pressure is 2~atm. The partitions are removed and the gases diffuse into one another.
+\begin{parts}
+\item Calculate the kilomole fraction and the partial pressure of each gas in the mixture.
+\item Calculate the change of the Gibbs function and the change of the entropy of the system in the mixing process.
+\end{parts}
+\end{problem}
+
+\begin{problem}{9-4}
+Show that for a closed system consisting of two phases coexisting in equilibrium at a temperature $T$ and under a pressure $P$,
+\[
+\pdc{P}{V}{S} = -\frac{T}{C_v}\left(\od{P}{T}\right)^2.
+\]
+Here $dP/dT$ is the slope of the phase equilibrium curve.
+\end{problem}
+
+% Source PDF 181
+\origpage{167}%
+\begin{problem}{9-5}
+A mixture of gold and thallium can exist in equilibrium with four phases present: solution, vapor, solid gold, and solid thallium. What is the variance? (This point is known as the \emph{eutectic point.})
+\end{problem}
+
+\begin{problem}{9-6}
+The Gibbs phase rule can be generalized to systems in which there occur $r$ chemical reactions:
+\[
+f = k - \pi - r + 2.
+\]
+Determine the number of degrees of freedom at equilibrium of a chemically reactive system containing solid sulfur S and the three gases $\mathrm{O_2}$, $\mathrm{SO_2}$, and $\mathrm{SO_3}$. The elements S and $\mathrm{O_2}$ appear in the reactions
+\[
+\mathrm{S + O_2 \rightarrow SO_2} \quad\text{and}\quad S + \frac{3}{2}\mathrm{O_2 \rightarrow SO_3}.
+\]
+\end{problem}
+
+\begin{problem}{9-7}
+\begin{parts}
+\item Show that\ednote{The denominator of the derivative is printed $dP$; $\partial P$ is meant.}
+\[
+\left(\frac{\partial S}{dP}\right)_{\!H,n} = \frac{-V}{T}.
+\]
+\item For an ideal gas, the entropy $\mathrm{S}(H, P, n)$ has the form
+\[
+\mathrm{S}(H, P, n) = nR \ln\left[\frac{\Phi(H, n)}{P}\right],
+\]
+where $\Phi(H, n)$ is a function of the enthalpy and the number of kilomoles. Use the result of part (a) to derive the equation of state.
+\end{parts}
+\end{problem}
+
+\begin{problem}{9-8}
+A container is initially separated by a diathermal wall into two compartments of equal volume. The left compartment is filled with 1 kilomole of neon gas at a pressure of 4 atmospheres and the right with argon gas at 1 atmosphere. The gases may be considered ideal. The whole system is initially at temperature $T = 300$K, and is thermally insulated from the outside world. Suppose that the diathermal wall is removed.
+\begin{parts}
+\item What is the new temperature of the system? The new pressure?
+\item What is the change in the Gibbs function of the system?
+\item What is the change in the entropy of the system?
+\end{parts}
+\end{problem}
+
+\begin{problem}{9-9}
+\begin{parts}
+\item Show that for an open system with one component,
+\[
+dG = -SdT + VdP + \mu dn.
+\]
+\item Using this result, calculate $G$ for a van der Waals gas, assuming a fixed amount of material at a given, fixed temperature. Show that
+\[
+G = -nRT \ln(V - nb) + \frac{n^2 bR}{V - nb} - \frac{2n^2 a}{V} + C(T),
+\]
+where\ednote{A factor $T$ is missing in the second term, which should read $n^2 bRT/(V - nb)$.} the integration constant $C(T)$ is, in general, different for different temperatures.
+\end{parts}
+\end{problem}
+
+\begin{problem}{9-10}
+Show that, during a first-order phase transition:
+\begin{parts}
+\item The change of entropy of the system undergoing the transition is a linear function of the volume change.
+% Source PDF 182
+\origpage{168}%
+\item The change of internal energy is given by
+\[
+\Delta U = L\left(1 - \frac{d \ln T}{d \ln P}\right),
+\]
+where $L$ is the latent heat of transformation.
+\end{parts}
+\end{problem}
+
+\begin{problem}{9-11}
+\begin{parts}
+\item Show that the Gibbs-Duhem equation leads to the relation
+\[
+\sum_i x_i d\mu_i = 0 \quad (T, P~\text{constant}),
+\]
+where $x_i$ is the kilomole fraction of the $i$th component.
+\item Show that for a two-component system
+\[
+\left(\frac{d\mu_1}{d \ln x_1}\right)_{\!T,P} = \left(\frac{d\mu_2}{d \ln x_2}\right)_{\!T,P}.
+\]
+\item Show that for a two-component liquid phase whose vapor can be treated as an ideal gas mixture,
+\[
+\left(\frac{d \ln P_1}{d \ln x_1}\right)_{\!T,P} = \left(\frac{d \ln P_2}{d \ln x_2}\right)_{\!T,P},
+\]
+where $P_1$ and $P_2$ are the partial pressures of the components of the vapor, and $x_1$ and $x_2$ are the kilomole fractions of the liquid. (This is known as the Duhem-Margules equation.)
+\end{parts}
+\end{problem}

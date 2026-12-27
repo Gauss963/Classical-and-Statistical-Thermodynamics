@@ -1,0 +1,313 @@
+% Source PDF 183
+\chapter{The Third Law of Thermodynamics}\label{ch:10}
+\origpage{169}%
+\begin{opening}
+\opensec{10.1}{Statements of the Third Law}
+\opensec{10.2}{Methods of Cooling}
+\opensec{10.3}{Equivalence of the Statements}
+\opensec{10.4}{Consequences of the Third Law}
+\end{opening}
+% Source PDF 184
+\origpage{170}%
+% Source PDF 185
+\origpage{171}%
+\sect{Statements of the Third Law}{STATEMENTS OF THE THIRD LAW}
+
+The third law of thermodynamics is concerned with the behavior of systems in equilibrium as their temperature approaches zero. The definition of entropy given by
+\begin{equation}
+S = \int_0^T \frac{\dbar Q_r}{T} + S_0 \eqn{10.1}
+\end{equation}
+is incomplete because of the undetermined additive constant $S_0$, the entropy at absolute zero. In this short chapter we shall introduce a principle that will enable us to determine $S_0$. The principle, which was discovered by Nernst in 1906, is often referred to as Nernst's postulate or the third law of thermodynamics.
+
+As long as we deal only with differences of the entropy, a knowledge of $S_0$ is unnecessary. However, the absolute entropy is by no means unimportant. Suppose, for example, that we wish to determine the change in the Gibbs function. Since $dG = -SdT + PdV$,\ednote{Printed so; $dG = -S\,dT + V\,dP$ is meant, as in Equation~\er{8.15}.} it is not sufficient to know $dS$; we must know $S$ itself. In chemistry, moreover, knowing the absolute entropy makes it possible to calculate the equilibrium constants of a chemical reaction from the thermal properties of the reactants.
+
+We have seen that a spontaneous process can occur in a system at constant temperature and pressure if the Gibbs function decreases. The Gibbs function is related to the enthalpy by the equation $G = H - TS$. Using the reciprocity relation $S = -\spdc{G}{T}{P}$, we obtain an expression known as the Gibbs-Helmholtz equation:
+\begin{equation}
+G = H + T\pdc{G}{T}{P}. \eqn{10.2}
+\end{equation}
+If this relation is applied to the initial and final states of a system undergoing an isothermal process, it takes the form
+\begin{equation}
+\Delta G = \Delta H + T\left[\pd{(\Delta G)}{T}\right]_P, \eqn{10.3}
+\end{equation}
+% Source PDF 186
+\origpage{172}%
+which shows that the change in enthalpy and the change in the Gibbs function are equal at $T = 0$ for an isobaric process. Based on the results of experiments, Nernst postulated that as the temperature tends to zero, not only do $\Delta G$ and $\Delta H$ become equal, but their temperature rates of change approach zero as well:
+\begin{equation}
+\lim_{T\to0}\left[\pd{(\Delta G)}{T}\right]_P = 0, \qquad
+\lim_{T\to0}\left[\pd{(\Delta H)}{T}\right]_P = 0. \eqn{10.4}
+\end{equation}
+This behavior is illustrated in Figure~\fr{10.1}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig10-01}
+\figcaption{10.1}{Variation of $\Delta G$ and $\Delta H$ in the vicinity of absolute zero.}
+\end{figure}
+
+We may write the first of the two equations as
+\begin{equation}
+\lim_{T\to0}\left[\pd{(G_2 - G_1)}{T}\right]_P
+ = \lim_{T\to0}\left[\pdc{G_2}{T}{P} - \pdc{G_1}{T}{P}\right] = 0, \eqn{10.5}
+\end{equation}
+where the subscripts 1 and 2 refer to the initial and final states, respectively. From the reciprocity relation, we have
+\begin{equation}
+\lim_{T\to0}(S_1 - S_2) = 0. \eqn{10.6}
+\end{equation}
+This is the Nernst formulation of the third law:
+\begin{statement}
+All reactions in a liquid or solid in thermal equilibrium take place with no change of entropy in the neighborhood of absolute zero.
+\end{statement}
+Although the Nernst theorem is quoted for solids and liquids, it is believed to hold for all systems in equilibrium states. (There are certain quantum systems that constitute gas-like aggregations at absolute zero.)
+
+In 1911 Planck extended Nernst's hypothesis by assuming that it holds for $G_1$ and $G_2$ separately. Specifically, he proposed that
+\begin{equation}
+\lim_{T\to0} G(T) = \lim_{T\to0} H(T), \eqn{10.7}
+\end{equation}
+% Source PDF 187
+\origpage{173}%
+and
+\begin{equation}
+\lim_{T\to0}\pdc{G}{T}{P} = \lim_{T\to0}\pdc{H}{T}{P}. \eqn{10.8}
+\end{equation}
+These statements lead to an important conclusion. For convenience, we temporarily introduce a variable $\Phi \equiv G - H$. Equation~\er{10.2} then becomes
+\begin{equation}
+T\pdc{G}{T}{P} - \Phi = 0. \eqn{10.9}
+\end{equation}
+By Equations \er{10.7} and \er{10.8}, we have in the limit when $T = 0$,
+\begin{equation}
+\Phi = 0 \quad\text{and}\quad \pdc{\Phi}{T}{P} = 0. \eqn{10.10}
+\end{equation}
+Adding the term $-T\spdc{H}{T}{P}$ to both sides of Equation~\er{10.9}, we get
+\[
+T\pdc{\Phi}{T}{P} - \Phi = -T\pdc{H}{T}{P},
+\]
+or
+\begin{equation}
+\pdc{\Phi}{T}{P} - \frac{\Phi}{T} = -\pdc{H}{T}{P}. \eqn{10.11}
+\end{equation}
+By L'H\^opital's rule, the limit of $\Phi/T$ for $T = 0$ is the same as the limit of $\spdc{\Phi}{T}{P}$, which is zero, according to Equation~\er{10.10}. Therefore,
+\begin{equation}
+\lim_{T\to0}\pdc{H}{T}{P} = 0. \eqn{10.12}
+\end{equation}
+Finally, by Equation~\er{10.8}, we obtain the result
+\begin{equation}
+\lim_{T\to0}\pdc{G}{T}{P} = 0. \eqn{10.13}
+\end{equation}
+Since $\spdc{G}{T}{P} = -S$, it follows that
+\begin{equation}
+\lim_{T\to0} S = 0. \eqn{10.14}
+\end{equation}
+This is Planck's statement of the third law. In words:
+\begin{statement}
+The entropy of a true equilibrium state of a system at absolute zero is zero.
+\end{statement}
+% Source PDF 188
+\origpage{174}%
+This statement, stronger than the Nernst theorem, needs qualification. Certain glasses have a nonvanishing entropy as the temperature tends to absolute zero. This makes sense, since statistical thermodynamics associates entropy with disorder, and glass is a disordered structure. The Planck statement can be shown to be valid for every pure crystalline solid. Quantum statistics is necessary for a complete understanding of the absolute entropy of a system.
+
+Still another statement of the third law is:
+\begin{statement}
+It is impossible to reduce the temperature of a system to absolute zero using a finite number of processes.
+\end{statement}
+In Section~\sr{10.3} this so-called unattainability principle will be shown to be equivalent to Nernst's postulate.
+
+\sect{Methods of Cooling}{METHODS OF COOLING}
+
+A widely used method for cooling a substance is to isolate it from its surroundings (with no heat flow in or out) and reduce its temperature in an adiabatic reversible process. Then work is done by the system solely at the expense of its internal energy. This can be accomplished by varying some parameter such as the magnetic field. The process is called adiabatic demagnetization and is discussed in Chapter~\chr{17}.
+
+In the 1970s \emph{laser cooling} was proposed, a process in which the deceleration of a beam of atoms is accomplished by directing a laser beam so as to oppose the atomic beam. Under the action of the laser beam, momentum is transferred to an atom by absorption of a photon. The laser light frequency is chosen to excite the lowest order atomic transition. If the laser frequency is lower than the atomic resonant frequency and the atom is moving against the laser beam, the laser frequency in the rest frame of the atom is Doppler shifted toward resonance. The key point is that the laser light ``pushes on'' only those atoms that are moving into the laser beam.
+
+Following absorption, the atom spontaneously emits the photon in a random direction. This absorption and isotropic reradiation result in an average driving force in the direction of the incident light. Since the force is proportional to the velocity, the atomic motion is slowed and the atoms are thereby cooled. In this process, the atomic vapor is cooled without becoming a liquid or a solid.
+
+Various methods, including laser detuning, have been used to compensate the changing Doppler shift as the atoms decelerate so as to keep them near resonance. Three-dimensional cooling results if orthogonal pairs of laser beams are used in a so-called ``optical molasses'' configuration.
+
+A thorough understanding of the cooling mechanisms involved has made it possible to conduct novel experiments on cooled atoms and to achieve temperatures of a fraction of a microkelvin, the lowest ever measured.
+
+% Source PDF 189
+\origpage{175}%
+\sect{Equivalence of the Statements}{EQUIVALENCE OF THE STATEMENTS}
+
+By considering the adiabatic reversible process, we can show in a few steps the equivalence of two statements of the third law. We assume that absolute zero is unattainable and prove that in a change from equilibrium state 1 to equilibrium state 2,
+\begin{equation}
+\Delta S_0 \equiv S_{02} - S_{01} = 0, \eqn{10.15}
+\end{equation}
+where the naught subscript refers to $T = 0$. We can examine the process in the entropy-temperature plane. The shape of the $S$ versus $T$ curve can be found from the relation
+\begin{equation}
+S = S_0 + \int_0^T \frac{\dbar Q_r}{T}. \eqn{10.16}
+\end{equation}
+Now $C_v = (\dbar Q/dT)_V$ and $C_P = (\dbar Q/dT)_P$. We assume that either $P$ or $V$ is held constant and drop the subscript. Thus
+\begin{equation}
+S = S_0 + \int_0^T C\frac{dT}{T}. \eqn{10.17}
+\end{equation}
+We note that the Debye law for the heat capacity of a solid gives $C_V \propto T^3$. In this case, $S$ increases with $T$ according to some power law, as Figure~\fr{10.2} reflects. The curve $S_1$ applies to an initial value of the variable parameter and $S_2$ to some final value.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig10-02}
+\figcaption{10.2}{Entropy-temperature diagram for a hypothetical cooling process in which $S_1 < S_2$. (The entropy curve for the initial value of the varied parameter lies below that of the final value.)}
+\end{figure}
+
+% Source PDF 190
+\origpage{176}%
+Cooling from $T_1$ to $T_2$ by an adiabatic (and isentropic) reversible process occurs along the horizontal line connecting the $S_1$ and $S_2$ curves. Then $S_2 = S_1$ gives
+\begin{equation}
+S_{02} + \int_0^{T_2} C_2\frac{dT}{T} = S_{01} + \int_0^{T_1} C_1\frac{dT}{T}. \eqn{10.18}
+\end{equation}
+Transposing terms, we have
+\begin{equation}
+\int_0^{T_2} C_2\frac{dT}{T} = -(S_{02} - S_{01}) + \int_0^{T_1} C_1\frac{dT}{T}. \eqn{10.19}
+\end{equation}
+Now, $C$ is always positive; if it were negative, a heat gain would result in a lowering of the temperature, and the attainment of absolute zero would be trivially easy!
+
+If $(S_{02} - S_{01}) > 0$, as shown in Figure~\fr{10.2}, and because $C > 0$, there must be some temperature $T_1'$ for which the right-hand side of Equation~\er{10.19} is zero. Then
+\begin{equation}
+\int_0^{T_2'} C_2\frac{dT}{T} = 0, \eqn{10.20}
+\end{equation}
+where $T_2'$ is the final temperature corresponding to $T_1'$. But $T_2'$ must be zero if Equation~\er{10.20} is to hold. Thus absolute zero could be achieved through the adiabatic change from state 1 to state 2 if $S_{02} > S_{01}$. This violates the unattainability principle. We conclude that
+\begin{equation}
+S_{02} \leq S_{01}. \eqn{10.21}
+\end{equation}
+Thus we need to redraw the $S$-$T$ diagram with $S_{02} < S_{01}$ (Figure~\fr{10.3}). The adiabat $S_2 = S_1$ gives Equation~\er{10.18} as before, which can be rewritten as
+\begin{equation}
+-(S_{01} - S_{02}) + \int_0^{T_2} C_2\frac{dT}{T} = \int_0^{T_1} C_1\frac{dT}{T}. \eqn{10.22}
+\end{equation}
+If $(S_{01} - S_{02}) > 0$, there is some value of $T_2$---say ${T_2}''$---such that the left-hand side of Equation~\er{10.22} is zero. Then
+\[
+\int_0^{{T_1}''} C_1\frac{dT}{T} = 0,
+\]
+% Source PDF 191
+\origpage{177}%
+requiring that ${T_1}'' = 0$. This also violates the unattainability principle and we conclude that for this case
+\begin{equation}
+S_{02} \geq S_{01}. \eqn{10.23}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig10-03}
+\figcaption{10.3}{Entropy-temperature diagram for a hypothetical cooling process in which $S_1 > S_2$.}
+\end{figure}
+
+\noindent
+The only way that Equations \er{10.21} and \er{10.23} can both be true is if
+\begin{equation}
+S_{02} = S_{01}. \eqn{10.24}
+\end{equation}
+which is the Nernst postulate. According to Equation~\er{10.24}, the curves of $S_2$ and $S_1$ versus $T$ must come together at $T = 0$. The final sketch, Figure~\fr{10.4}, nicely illustrates the equivalence of the two statements of the third law. The curves have been drawn to reflect the Planck statement, though the proof does not place the entropy at absolute zero.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig10-04}
+\figcaption{10.4}{Entropy-temperature diagram for an actual cooling process. The unattainability of absolute zero is illustrated by the indefinitely increasing number of steps required to achieve a given temperature reduction as absolute zero is approached.}
+\end{figure}
+
+A series of isothermal and adiabatic processes (demagnetizations) are represented by the zigzag path in the figure. Each successive process reduces the temperature. It is clear, however, that because the curves intersect at
+% Source PDF 192
+\origpage{178}%
+$T = 0$, an infinite number of steps would be required to reach absolute zero. We conclude that it is impossible to achieve a temperature of absolute zero by any practical method. This fundamental fact of nature should not be especially disquieting, however, given that cryogenics has enabled us to get extremely close to $T = 0$.
+
+\sect{Consequences of the Third Law}{CONSEQUENCES OF THE THIRD LAW}
+
+\begin{enumerate}
+\item \emph{Expansivity}\\
+The expansivity (coefficient of volume expansion) is defined as
+\[
+\beta = \frac1V\pdc{V}{T}{P}.
+\]
+From Section~\sr{8.5}\ednote{Printed so; the Maxwell relations are in Section~\sr{8.4} (Table~\tr{8.1}).} we have the Maxwell relation
+\[
+\pdc{V}{T}{P} = -\pdc{S}{P}{T}.
+\]
+The Nernst postulate implies that the change in entropy is zero in any process at absolute zero; that is,
+\[
+\lim_{T\to0}\pdc{S}{P}{T} = 0.
+\]
+Since the volume $V$ remains finite as $T \to 0$, it is therefore true that
+\begin{equation}
+\lim_{T\to0}\beta = 0. \eqn{10.25}
+\end{equation}
+We conclude that in the case of all known solids, the expansivity approaches zero as the temperature approaches absolute zero.
+\item \emph{Slope of the phase transformation curves}\\
+In connection with any phase change that takes place at low temperature we can invoke the Clausius-Clapeyron equation (Section~\sr{8.7}):
+\[
+\od{P}{T} = \frac{\Delta S}{\Delta V}
+\]
+The Nernst theorem states that
+\[
+\lim_{T\to0}\Delta S = 0.
+\]
+Since $\Delta V$ is not zero for so-called first-order transitions, it follows that
+% Source PDF 193
+\origpage{179}%
+\begin{equation}
+\lim_{T\to0}\od{P}{T} = 0. \eqn{10.26}
+\end{equation}
+The slope of the boundary between two phases is zero at absolute zero. This has been verified for all known sublimation curves, for the vaporization curve of Helium~II, and for the fusion curve of solid helium. Experimental results show that for solid helium, $dP/dT \propto T^7$, which approaches zero at a very fast rate indeed.
+\item \emph{Heat Capacity}\\
+From the definitions of the heat capacities at constant volume and constant pressure, we have
+\[
+C_V = T\pdc{S}{T}{V}, \qquad C_P = T\pdc{S}{T}{P}.
+\]
+Integrating, we obtain
+\[
+S - S_0 = \int_0^T C_V\frac{dT}{T}, \qquad S - S_0 = \int_0^T C_P\frac{dT}{T}.
+\]
+The left-hand sides of the equations will remain finite down to absolute zero, where, by the third law, they will vanish. The right-hand sides must behave in the same way. The integrals show that the heat capacities must decrease to zero at least as rapidly as $T$. Otherwise the integrals would diverge because of the lower limit of $T = 0$. We conclude that
+\begin{equation}
+\lim_{T\to0} C_V = 0, \qquad \lim_{T\to0} C_P = 0. \eqn{10.27}
+\end{equation}
+That is, the heat capacities approach zero as the temperature approaches absolute zero. With respect to this behavior, extensive experiments provide a full confirmation of the third law.
+\end{enumerate}
+
+\problems
+
+\begin{problem}{10-1}
+Show that the heat capacity at constant volume can be written
+\[
+C_V = \pdc{S}{\ln T}{V}.
+\]
+It follows that as $T \to 0$, $\ln T \to -\infty$ and $S \to 0$, so that $C_V \to 0$, in confirmation of Equation~\er{10.18}.\ednote{Printed so; Equation~\er{10.27} is meant.} By the same argument, $C_P \to 0$ as $T \to 0$.
+\end{problem}
+
+% Source PDF 194
+\origpage{180}%
+\begin{problem}{10-2}
+Show that, in view of the third law, neither the ideal gas equation nor the van der Waals equation can hold at $T = 0$.
+\end{problem}
+
+\begin{problem}{10-3}
+\begin{parts}
+\item Show that the third law cannot predict the value of the isothermal compressibility $\kappa$ at absolute zero. (It remains finite.)
+\item The isothermal bulk modulus $B$ is the reciprocal of $\kappa$.
+\[
+B \equiv -V\pdc{P}{V}{T}.
+\]
+Show that\ednote{The $dT$ in the denominator is printed so; $\partial T$ is meant.}
+\[
+\lim_{T\to0}\left(\frac{\partial B}{dT}\right)_{\!V} = 0.
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{10-4}
+According to Debye's theory of heat capacities, to be discussed in Chapter~\chr{16}, the specific heat capacity of an insulating solid at very low temperatures is given by
+\[
+c_v = \frac{12}{5}\pi^4 R\left(\frac{T}{\theta_{\text{D}}}\right)^{\!3},
+\]
+where $c_v$ is in the usual units of $\mathrm{J\,kilomole^{-1}\,K^{-1}}$. Find the specific entropy of such a solid at $T = 0.01$~K and $T = 10$~K, given that $\theta_{\text{D}} = 300$~K.
+\end{problem}
+
+\begin{problem}{10-5}
+\begin{parts}
+\item Show that if $C_V = bT^\alpha$ at low temperatures, the third law requires that $\alpha > 0$.
+\item If $C_V = aT + bT^3$ at low temperatures, calculate the variation of the entropy with temperature.
+\end{parts}
+\end{problem}
+
+\begin{problem}{10-6}
+Consider a solid whose equation of state is
+\[
+PV + f(V) = AU,
+\]
+where $f(V)$ is a function of the volume only and $A$ is a constant. Show that $C_V \to 0$ as $T \to 0$.
+\end{problem}
+
+\begin{problem}{10-7}
+A low-temperature physicist wishes to publish his experimental result that the heat capacity of a nonmagnetic dielectric material between 0.05~K and 0.5~K varies as $AT^{1/2} + BT^3$. As editor of the journal, should you accept the paper for publication?
+\end{problem}
